@@ -11,7 +11,7 @@ fonte: "https://www.semfaz.saoluis.ma.gov.br/arquivos/1759851482.pdf"
 coletado_em: "2027-01-01"
 trechos_jsonl: 4
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "81db0863ad48ae6d59a1ce0e61c214f39e44286d873318c451945e670700e06f"
+sha256_conteudo: "eae227f446b639751e76e56f9ef404b6bd9aa24b6084541bebf8fff8ef42ff8f"
 ---
 
 # Altera o art. 408 do Código Tributário de São Luís: deduções do ISSQN na empreitada
@@ -25,6 +25,8 @@ sha256_conteudo: "81db0863ad48ae6d59a1ce0e61c214f39e44286d873318c451945e670700e0
 LEI Nº 7.793, DE 01 DE OUTUBRO DE 2025.
 
 Dispõe sobre a alteração do art. 408 da Lei nº 6.289, de 26 de dezembro de 2017, que consolida a legislação tributária do Município de São Luís, e revoga o Decreto nº 55.733, de 11 de setembro de 2020.
+
+[nota da transcrição: a ementa e o art. 1º trazem "26 de dezembro de 2017", mas a Lei nº 6.289 é de 28 de dezembro de 2017]
 
 O PREFEITO MUNICIPAL DE SÃO LUÍS, Estado do Maranhão.
 

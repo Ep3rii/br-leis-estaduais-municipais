@@ -11,7 +11,7 @@ fonte: "https://www.semfaz.saoluis.ma.gov.br/arquivos/1609417976.pdf"
 coletado_em: "2027-01-01"
 trechos_jsonl: 8
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "eb47360c4107e6735be6a55aad1544117b0631eeba1797e1e4dc2a82f18e4280"
+sha256_conteudo: "3739ecf68b2eb1b31af3da7070e70df4a7e98ef05b11920774cb11319fe89080"
 ---
 
 # Altera o Código Tributário de São Luís: composição do Tribunal Administrativo de Recursos Fiscais
@@ -25,6 +25,8 @@ sha256_conteudo: "eb47360c4107e6735be6a55aad1544117b0631eeba1797e1e4dc2a82f18e42
 LEI Nº 6.864, DE 23 DE DEZEMBRO DE 2020.
 
 Altera e acrescenta dispositivo à Lei nº 6.289, de 28 de setembro de 2017, que instituiu o Código Tributário do Município de São Luís e dá outras providências.
+
+[nota da transcrição: a ementa traz "28 de setembro de 2017", mas a Lei nº 6.289 é de 28 de dezembro de 2017, como dizem os artigos]
 
 O PREFEITO MUNICIPAL DE SÃO LUÍS, Estado do Maranhão.
 
@@ -46,6 +48,8 @@ Ficam acrescentados os parágrafos § 4º e § 5º ao art. 230 da Lei nº 6.289,
 
 "§ 4º Os conselheiros, o representante da Procuradoria Geral do Município e seus respectivos suplentes, membros do Conselho de Cop0ntribuintes do Município -CCG, integrarão o Tribunal Administrativo de Recursos Fiscais do Município de São Luís - TARF.
 
+[nota da transcrição: "Cop0ntribuintes" está assim no original; possível grafia: "Contribuintes"]
+
 § 5º O mandato dos conselheiros, do representante da Procuradoria Geral do Município e de seus suplentes fica prorrogado até 31 de dezembro de 2020".
 
 ###### Art. 3º
@@ -57,6 +61,8 @@ O art. 562 da Lei nº 6.289, de 28 de dezembro de 2017, passa a vigorar acrescid
 "Art. 562. (...)
 
 § 1º O disposto no Capítulo IX do Título XIV e no Capítulo V do Título VII desta Lei entra em vigor 24 (vinte e quatro) meses da data de sua publicação, até quando permanecem vigentes os artigos 275 a 290 da Lei Munici9pal nº 3.758, de 30 dezembro de 1998.
+
+[nota da transcrição: "Munici9pal" está assim no original; possível grafia: "Municipal"]
 
 § 2º A exclusividade de indicação da Autoridade Julgadora de Primeira Instância dentre os Auditores Fiscais de Tributos da Secretaria Municipal da Fazenda entra em vigor 36 (trinta e seis) meses após a publicação desta Lei."
 
@@ -84,4 +90,6 @@ EDIVALDO DE HOLANDA BRAGA JÚNIOR
 
 Prefeito
 
-(Originária do Projeto de Lei nº 015/2020 de autoria do Executivo Municipal)
+(Originária do Projeto de Lei nº 015,/2020 de autoria do Executivo Municipal)
+
+[nota da transcrição: "015,/2020" está assim no original; possível grafia: "015/2020"]

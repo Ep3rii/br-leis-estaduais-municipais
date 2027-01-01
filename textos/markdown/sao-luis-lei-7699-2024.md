@@ -11,7 +11,7 @@ fonte: "https://www.semfaz.saoluis.ma.gov.br/arquivos/1735304358.pdf"
 coletado_em: "2027-01-01"
 trechos_jsonl: 12
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "507362efec7bd05267702edac6b582c199f6d6e81bb4ef8c8ccbba887eede37a"
+sha256_conteudo: "e2401e4a58995465daf12dc38ddad4b12262a7551a79ae67875fb086c7861725"
 ---
 
 # Regras de lançamento do IPTU de São Luís
@@ -64,6 +64,8 @@ Será concedida isenção para o IPTU:
 
 - I - ao contribuinte proprietário, titular de domínio útil ou possuidor, a qualquer título, de um único imóvel e que nele resida, desde que o imóvel seja construído, de uso exclusivamente residencial, localizado neste Município e de valor venal até 53.500,00 (cinquenta e três mil e quinhentos reais);
 
+[nota da transcrição: o valor "53.500,00" está sem "R$" no original]
+
 - II - ao contribuinte proprietário de um único imóvel e que nele resida, que tenha idade igual ou superior a 60 (sessenta) anos, desde que sua renda familiar não seja superior a 03 (três) salários mínimos, e o imóvel objeto da isenção seja utilizado para fins exclusivamente residenciais;
 
 - III - ao contribuinte proprietário de único imóvel e que nele resida, que seja portador de doença grave incapacitante, doença em estágio terminal irreversível e doenças raras, e que o imóvel objeto da isenção seja utilizado para fins exclusivamente residenciais;
@@ -73,6 +75,8 @@ Será concedida isenção para o IPTU:
 § 1º As isenções mencionadas nos incisos I, III e IV deste artigo se darão no percentual de 100% (cem por cento) e a isenção mencionada no inciso II se dará no percentual de 50% (cinquenta por cento).
 
 § 2º Para fins do disposto no inciso III deste artigo, entende-se como doenças incapacitantes as seguintes moléstias: câncer, síndrome da imunodeficiência adquirida (AIDS), tuberculose ativa, alienação mental, esclerose múltipla, neoplasia maligna, cegueira, hanseníase, paralisia irreversível, cardiopatia grave, doença de Parkinson, espondiloartrose anquilosante, nefropatia grave, hepatopatia grave, estados avançados da doença de Paget (osteíte deformante), contaminação por radiação, fibrose cística (muscoviscidose), síndromes da Trombofolia, Charcot-Marie-Tooth, Down, Arterite Takayasu (AT), hipertensão arterial pulmonar, Acidente Vascular Cerebral com comprometimento motor ou neurológico, doença de Alzheimer, portadores de esclerose lateral amiotrófica e esclerodermia, distrofia muscular progressiva e outras em estágio terminal. No quadro de doenças raras entende-se as que possam ser degenerativas e proliferativas, tais como esclerose múltipla, hemofilia, neuromielite óptica, autismo, acromegalia, doença de Cushing, tireoidite autoimune, doença de Addison, hipopituitarismo, anemia de Fanconi, demência vascular, doença de Hodgkin, encefalite, fibrose cística, hiperidrose, malformação de Arnold-Chiari, mucopolissacaridose, osteogênese imperfeita, síndrome de Guillain-Barré, síndrome de Pierre Robin, hipotireoidismo congênito e hiperplasia adrenal congênita, dentre outras previstas na portaria nº 199, de 30 de janeiro de 2014, do Ministério da Saúde.
+
+[nota da transcrição: "Trombofolia" está assim no original; possível grafia: "Trombofilia"]
 
 § 3º A isenção do inciso III também se estende aos pais de crianças com transtorno do espectro autista (TEA), desde que fique comprovado que a criança se encontra sob sua guarda e resida no imóvel objeto do pedido.
 

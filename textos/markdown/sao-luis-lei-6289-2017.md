@@ -9,9 +9,9 @@ versao_texto: "original"
 lido_por_ocr: true
 fonte: "https://www.semfaz.saoluis.ma.gov.br/arquivos/1560868523.pdf"
 coletado_em: "2027-01-01"
-trechos_jsonl: 791
+trechos_jsonl: 800
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "b73509b84252089c3d6b73279716f038a0c126c5b83d5ad42bd22b5c983b4061"
+sha256_conteudo: "44f48c41d0cb52e33afc5134a7bbdc194b4dd61d849f5bdf827c5e471078f880"
 ---
 
 # Código Tributário do Município de São Luís
@@ -76,7 +76,7 @@ São objetivos do presente Código:
 
 ###### Art. 5º
 
-Integram o Sistema Tributário do Município os seguintes tributos: SÃO LUÍS - MA dezembro de 2017 Nº 242 - 96 Páginas
+Integram o Sistema Tributário do Município os seguintes tributos:
 
 - I - os Impostos sobre:
 
@@ -286,7 +286,7 @@ Parágrafo único. A Administração Tributária Municipal é atividade essencia
 
 São deveres da Administração Tributária Municipal:
 
-- I - imprimir ao órgão de Auditoria Fiscal planos de trabalho focados no combate à evasão e à inadimplência tributária, bem como no incremento sustentável da arrecadação tributária, priorizando aquelas atividades que possuem notória capacidade contributiva e as situações que acarretem desequilíbrio na concorrência, delegando-se às divisões de apoio os processos e procedimentos meramente burocráticos, operacionais c/ou de menor expressão econômico-financeira;
+- I - imprimir ao órgão de Auditoria Fiscal planos de trabalho focados no combate à evasão e à inadimplência tributária, bem como no incremento sustentável da arrecadação tributária, priorizando aquelas atividades que possuem notória capacidade contributiva e as situações que acarretem desequilíbrio na concorrência, delegando-se às divisões de apoio os processos e procedimentos meramente burocráticos, operacionais e/ou de menor expressão econômico-financeira;
 
 - II - aplicar a fiscalização orientadora em toda e qualquer ação fiscal, inclusive no âmbito do regime tributário especial do Simples Nacional, criado pela Lei Complementar nº 123, de 14 de dezembro de 2006, consistindo tal sistemática em conceder ao contribuinte a possibilidade de corrigir obrigação tributária sem a aplicação de penalidades, salvo a regular incidência de atualização monetária, multa moratória e juros de mora aplicáveis à mera inadimplência;
 
@@ -320,7 +320,7 @@ São deveres da Administração Tributária Municipal:
 
 - XV - em caso de mudança de interpretação e aplicação da legislação tributária ou da jurisprudência, o novo critério jurídico somente poderá ser adotado para os fatos geradores ocorridos posteriormente à sua introdução;
 
-- XVI - cobrar com rapidez e eficiência os seus créditos tributários, valendo- se dos seguintes critérios, dentre outros:
+- XVI - cobrar com rapidez e eficiência os seus créditos tributários, valendo-se dos seguintes critérios, dentre outros:
 
   - a) utilização de meios extrajudiciais de cobrança, inclusive o protesto extrajudicial da certidão da dívida ativa;
 
@@ -402,7 +402,7 @@ São direitos do contribuinte:
 
 - X - a presunção relativa da verdade nos lançamentos contidos em seus livros e documentos contábeis ou fiscais, quando fundamentados em documentação hábil e idônea;
 
-- XI - a obediência aos princípios do contraditório, da ampla defesa, da motivação das decisões e da duplicidade de instância no contencioso administrativo-tributário, assegurados ainda o julgamento de primeiro grau por servidor integrante de carreira de Auditor Fiscal de Tributos e a participação paritária dos contribuintes no julgamento do processo na instância colegiada;
+- XI - a obediência aos princípios do contraditório, da ampla defesa, da motivação das decisões e da duplicidade de instância no contencioso administrativotributário, assegurados ainda o julgamento de primeiro grau por servidor integrante de carreira de Auditor Fiscal de Tributos e a participação paritária dos contribuintes no julgamento do processo na instância colegiada;
 
 - XII - o recebimento de comprovante descritivo dos bens, mercadorias, livros, documentos, impressos, papéis, programas de computador ou arquivos eletrônicos entregues à fiscalização ou por ela apreendidos;
 
@@ -508,7 +508,7 @@ O crédito a que se refere o artigo 25 poderá ser utilizado para abatimento do 
 
 O valor do crédito indicado pelo tomador de serviços será utilizado para abatimento do valor do IPTU lançado para o exercício seguinte, devendo o valor restante ser recolhido na forma da legislação vigente.
 
-Parágrafo único. A não quitação integral do 1PTU, dentro do respectivo exercício de cobrança, implicará a inscrição do débito na Dívida Ativa, desconsiderando-se qualquer abatimento obtido com o crédito indicado pelo tomador.
+Parágrafo único. A não quitação integral do IPTU, dentro do respectivo exercício de cobrança, implicará a inscrição do débito na Dívida Ativa, desconsiderando-se qualquer abatimento obtido com o crédito indicado pelo tomador.
 
 ###### Art. 28
 
@@ -734,7 +734,7 @@ A pessoa natural ou jurídica de direito privado que adquirir de outra, por qual
 
 - I - sócio da sociedade falida ou em recuperação judicial, ou sociedade controlada pelo devedor falido ou em recuperação judicial;
 
-- II - parente, em linha reta ou colateral até o 4" (quarto) grau, consanguíneo ou afim, do devedor falido ou em recuperação judicial ou de qualquer de seus sócios; ou
+- II - parente, em linha reta ou colateral até o 4º (quarto) grau, consanguíneo ou afim, do devedor falido ou em recuperação judicial ou de qualquer de seus sócios; ou
 
 - III - identificado como agente do falido ou do devedor em recuperação judicial com o objetivo de fraudar a sucessão tributária.
 
@@ -870,7 +870,7 @@ Compete privativamente à autoridade administrativa constituir o crédito tribut
 
 ###### Art. 62
 
-O lançamento reporta-sc à data da ocorrência do fato gerador da obrigação e rege-se pela lei então vigente, ainda que posteriormente modificada ou revogada.
+O lançamento reporta-se à data da ocorrência do fato gerador da obrigação e rege-se pela lei então vigente, ainda que posteriormente modificada ou revogada.
 
 § 1º Aplica-se ao lançamento a legislação que, posteriormente à ocorrência do fato gerador da obrigação tributária, tenha instituído novos critérios de apuração ou processos de fiscalização, ampliado os poderes de investigação das autoridades administrativas, ou outorgado ao crédito maiores garantias ou privilégios, exceto, neste último caso, para o efeito de atribuir responsabilidade tributária a terceiros.
 
@@ -904,6 +904,8 @@ O lançamento compreende as seguintes modalidades:
 
 § 9º O valor do tributo declarado à Administração Tributária pelo contribuinte por meio da emissão de Nota Fiscal de Serviços eletrônica (NFS-e), da entrega de Declaração Eletrônica de Serviços de Instituições Financeiras (DESIF) ou de outra declaração exigida pelo Fisco, e não pago ou pago a menor, configura confissão de dívida e equivale à constituição de crédito tributário, para os efeitos do § 7º
 
+[nota da transcrição: a sigla aparece "DESIF" aqui e "DES-IF" no restante do Código]
+
 § 10 O imposto confessado, na forma do § 9º, será objeto de cobrança e inscrição em Dívida Ativa do Município, independentemente da realização de procedimento fiscal externo e sem prejuízo da revisão posterior do lançamento pela autoridade fiscal competente e da aplicação das penalidades legais cabíveis, se for o caso.
 
 ###### Art. 64
@@ -914,7 +916,7 @@ As alterações e substituições dos lançamentos originais serão feitas atrav
 
   - a) quando não for prestada declaração por quem de direito, na forma e nos prazos da legislação tributária;
 
-  - b) quando a pessoa legalmente obrigada, embora tenha prestado declaração nos termos da alínea anterior, deixar de atender, no prazo e na forma da legislação tributária, a pedido de esclarecimento formulado pela autoridade administrativa, recusar-se a prestá-lo ou não o preste satisfatoriamente, a juízo daquela autoridade:
+  - b) quando a pessoa legalmente obrigada, embora tenha prestado declaração nos termos da alínea anterior, deixar de atender, no prazo e na forma da legislação tributária, a pedido de esclarecimento formulado pela autoridade administrativa, recusar-se a prestá-lo ou não o preste satisfatoriamente, a juízo daquela autoridade;
 
   - c) quando se comprovar falsidade, erro ou omissão a qualquer elemento definido na legislação tributária como sendo de declaração obrigatória; quando se comprove omissão ou inexatidão, por parte da pessoa legalmente obrigada, nos casos de lançamento por homologação;
 
@@ -924,7 +926,7 @@ As alterações e substituições dos lançamentos originais serão feitas atrav
 
   - f) quando deva ser apreciado fato não conhecido ou não provado por ocasião do lançamento anterior;
 
-  - g) quando se comprove que no lançamento anterior ocorreu fraude ou falta funcional da autoridade que o efetuou, ou a omissão pela mesma autoridade, de ato ou formalidade essencial:
+  - g) quando se comprove que no lançamento anterior ocorreu fraude ou falta funcional da autoridade que o efetuou, ou a omissão pela mesma autoridade, de ato ou formalidade essencial;
 
   - h) nos demais casos expressamente designados em lei.
 
@@ -982,7 +984,7 @@ Com a finalidade de obter elementos que lhe permitam verificar a exatidão das d
 
 § 3º A fiscalização poderá requisitar, para exame na repartição fiscal, ou ainda apreender, para fins de prova, livros, documentos e quaisquer outros elementos vinculados à obrigação tributária.
 
-§ 4º A Administração Tributária se limitará a examinar os documentos tãosomente acerca dos pontos objetos da investigação tributária.
+§ 4º A Administração Tributária se limitará a examinar os documentos tão-somente acerca dos pontos objetos da investigação tributária.
 
 § 5º Os livros obrigatórios de escrituração comercial e fiscal e os comprovantes dos lançamentos neles efetuados serão conservados até que ocorra a prescrição ou decadência dos créditos tributários decorrentes das operações a que se refiram.
 
@@ -1014,7 +1016,7 @@ Mediante intimação escrita, são obrigados a prestar à Fazenda Municipal toda
 
 - XII - os prestadores de serviços de intermediação, corretagem ou agenciamento;
 
-- XIII - quaisquer outras entidades ou pessoas que, em razão de seu cargo e ofício, função, ministério, atividade ou profissão, detenham em seu poder, a qualquer título e de qualquer forma, informações sobre bens, negócios on atividades de terceiros.
+- XIII - quaisquer outras entidades ou pessoas que, em razão de seu cargo e ofício, função, ministério, atividade ou profissão, detenham em seu poder, a qualquer título e de qualquer forma, informações sobre bens, negócios ou atividades de terceiros.
 
 § 1º A obrigação prevista neste artigo não abrange a prestação de informações quanto a fatos sobre os quais o informante esteja constitucional ou legalmente obrigado a observar segredo em razão de cargo, ofício, função, ministério, atividade ou profissão.
 
@@ -1030,7 +1032,7 @@ Mediante intimação escrita, são obrigados a prestar à Fazenda Municipal toda
 
 Sem prejuízo do disposto na legislação criminal, é vedada a divulgação por qualquer meio para qualquer fim, por parte do Fisco ou de seus funcionários, de qualquer informação obtida em razão do ofício, sobre a situação econômica ou financeira dos sujeitos passivos ou de terceiros e sobre a natureza e o estado dos seus negócios ou atividades.
 
-§ Iº Excetuam-se do disposto neste artigo:
+§ 1º Excetuam-se do disposto neste artigo:
 
 - I - os casos de requisição regular de autoridade judiciária, no interesse da Justiça.
 
@@ -1174,7 +1176,7 @@ A concessão da moratória em caráter individual não gera direito adquirido e 
 
 - II - sem imposição de penalidades, nos demais casos.
 
-Parágrafo único. No caso do inciso í deste artigo, o tempo decorrido entre a concessão da moratória e sua revogação não se computa para o efeito de prescrição do direito à cobrança do crédito.
+Parágrafo único. No caso do inciso I deste artigo, o tempo decorrido entre a concessão da moratória e sua revogação não se computa para o efeito de prescrição do direito à cobrança do crédito.
 
 ###### Seção II - Da Cessação do Efeito Suspensivo
 
@@ -1344,7 +1346,7 @@ Parágrafo único. O direito a que se refere este artigo extingue-se definitivam
 
 ###### Art. 100
 
-A ação para a cobrança do crédito tributário prescreve cm 5 (cinco) anos, contados da data de sua constituição definitiva.
+A ação para a cobrança do crédito tributário prescreve em 5 (cinco) anos, contados da data de sua constituição definitiva.
 
 § 1º A prescrição se interrompe:
 
@@ -1468,7 +1470,7 @@ A lei que conceder anistia poderá fazê-lo:
 
 § 1º A anistia, quando não concedida em caráter geral, é efetivada, em cada caso, por despacho da autoridade competente nos termos do processo administrativo fiscal, em requerimento no qual o interessado faça prova do preenchimento das condições e do cumprimento dos requisitos previstos em lei para a sua concessão.
 
-§ 2º O despacho referido neste artigo não gera direito adquirido, aplicando- se, no que couber, o disposto no § 3º do art. 1 06 deste Código.
+§ 2º O despacho referido neste artigo não gera direito adquirido, aplicando-se, no que couber, o disposto no § 3º do art. 106 deste Código.
 
 ###### Art. 113
 
@@ -1824,9 +1826,7 @@ Os contribuintes infratores, após o devido processo fiscal administrativo, pode
 
 O contribuinte que, repetidamente, cometer infração às disposições do presente Código poderá ser submetido, por ato do Secretário Municipal da Fazenda, a sistema especial de controle e fiscalização, conforme definido em regulamento.
 
-##### CAPÍTULO II - DO PROGRAMA PERMANENTE DE COMBATE AOS CRIMES CONTRA A ORDEM
-
-TRIBUTÁRIA MUNICIPAL
+##### CAPÍTULO II - DO PROGRAMA PERMANENTE DE COMBATE AOS CRIMES CONTRA A ORDEM TRIBUTÁRIA MUNICIPAL
 
 ###### Art. 162
 
@@ -1834,11 +1834,11 @@ A Secretaria Municipal de Fazenda, em conjunto com a Procuradoria Geral do Munic
 
 ###### Art. 163
 
-As autoridades fiscais que, no transcurso da ação fiscal ou durante a tramitação do processo administrativo fiscal, constatarem indícios de atos ou fatos que possam configurar crime contra a ordem tributária, conforme previsto nos arts. 1º e 2º da Lei nº 8.1 37, de 27 de dezembro de 1990, deverão formalizar uma Notícia- Crime Contra a Ordem Tributária - NCCOT, a ser regulamentada por decreto.
+As autoridades fiscais que, no transcurso da ação fiscal ou durante a tramitação do processo administrativo fiscal, constatarem indícios de atos ou fatos que possam configurar crime contra a ordem tributária, conforme previsto nos arts. 1º e 2º da Lei nº 8.137, de 27 de dezembro de 1990, deverão formalizar uma Notícia- Crime Contra a Ordem Tributária - NCCOT, a ser regulamentada por decreto.
 
 § 1º A Notícia-Crime somente será elaborada e encaminhada ao Ministério Público após o trânsito em julgado do processo administrativo tributário que julgou o auto de infração, ressalvado o disposto no § 2º.
 
-§ 2º Não se aplica o disposto no § 1º, cabendo a elaboração imediata da Notícia-Crime e seu encaminhamento ao Ministério Público quando se tratar de recusa na entrega de documentos ou embaraço à fiscalização por parte do sujeito passivo, que configure, em tese, as práticas tipificadas no art. 1º, inciso V e parágrafo único, da Lei Federal nº 8.1 37, de 27 de dezembro de 1990.
+§ 2º Não se aplica o disposto no § 1º, cabendo a elaboração imediata da Notícia-Crime e seu encaminhamento ao Ministério Público quando se tratar de recusa na entrega de documentos ou embaraço à fiscalização por parte do sujeito passivo, que configure, em tese, as práticas tipificadas no art. 1º, inciso V e parágrafo único, da Lei Federal nº 8.137, de 27 de dezembro de 1990.
 
 § 3º Nas notificações dos autos de infração, a autoridade fiscal poderá informar o sujeito passivo autuado que os fatos apurados podem configurar, em tese, a prática de crime contra a ordem tributária, ensejando a elaboração da notícia-crime contra a ordem tributária para o Ministério Público Estadual, na hipótese de a autuação ser mantida no processo tributário administrativo, e não haver o pagamento ou parcelamento do crédito tributário constituído.
 
@@ -1862,13 +1862,13 @@ A Notícia-Crime contra a Ordem Tributária deverá conter:
 
   - c) que direta ou indiretamente, participem ou tenham participado do capital;
 
-  - d) que, comprovadamente ou por indícios veementes, ao tempo da infração tributária cometida, administrem ou tenham administrado de fato a empresa, bem como exerçam ou tenham exercido a atividade econômica, ainda que formalmente os fatos e negócios aparentem terem sido realizados por terceiros:
+  - d) que, comprovadamente ou por indícios veementes, ao tempo da infração tributária cometida, administrem ou tenham administrado de fato a empresa, bem como exerçam ou tenham exercido a atividade econômica, ainda que formalmente os fatos e negócios aparentem terem sido realizados por terceiros;
 
   - e) que de qualquer forma, tenham tirado proveito da infração tributária praticada;
 
   - f) que possam testemunhar sobre os fatos descritos, com nome, endereço, número da cédula de identidade, do CPF e profissão;
 
-- VI - relação discriminada dc todos os documentos juntados ao processo de auto de infração correspondente;
+- VI - relação discriminada de todos os documentos juntados ao processo de auto de infração correspondente;
 
 - VII - valor do crédito tributário relativo às infrações cometidas, com referência expressa ao período de apuração e respectivo exercício diligenciado ou fiscalizado;
 
@@ -1928,7 +1928,7 @@ Os atos processuais realizar-se-ão nos seguintes prazos:
 
   - f) recurso de revista.
 
-Parágrafo único. Não havendo prazo expressamente previsto, o ato do sujeito passivo será praticado naquele fixado pela Autoridade Julgadora, observando o prazo máximo dc 10 (dez) dias.
+Parágrafo único. Não havendo prazo expressamente previsto, o ato do sujeito passivo será praticado naquele fixado pela Autoridade Julgadora, observando o prazo máximo de 10 (dez) dias.
 
 #### TÍTULO XIII - DA ATUALIZAÇÃO DOS CRÉDITOS MUNICIPAIS
 
@@ -1940,7 +1940,7 @@ Parágrafo único. Os juros de mora equivalentes à taxa referencial SELIC, acum
 
 ###### Art. 170
 
-Os valores utilizados como elementos para a quantificação de tributos, bem como os que sirvam de parâmetros para a concessão de benesses e para a cobrança de créditos de qualquer natureza, inclusive os fiscais e tributários, a Planta Genérica de Valores, os preços financeiros, as multas isoladas e específicas e demais valores de créditos municipais a constituir, serão corrigidos anualmente com base no índice Nacional de Preços ao Consumidor Amplo - IPCA, do Instituto Brasileiro de Geografia e Estatística - IBGE.
+Os valores utilizados como elementos para a quantificação de tributos, bem como os que sirvam de parâmetros para a concessão de benesses e para a cobrança de créditos de qualquer natureza, inclusive os fiscais e tributários, a Planta Genérica de Valores, os preços financeiros, as multas isoladas e específicas e demais valores de créditos municipais a constituir, serão corrigidos anualmente com base no Índice Nacional de Preços ao Consumidor Amplo - IPCA, do Instituto Brasileiro de Geografia e Estatística - IBGE.
 
 ###### Art. 171
 
@@ -2294,7 +2294,7 @@ O auto de infração e imposição de multa, lavrado com precisão e clareza, se
 
 - IV - a citação expressa do dispositivo legal infringido, inclusive do que estabelece a respectiva sanção;
 
-- V - a determinação da exigência e a intimação para cumpri-la ou impugná- la;
+- V - a determinação da exigência e a intimação para cumpri-la ou impugná-la;
 
 - VI - a assinatura do agente autuante e a indicação do seu cargo ou função; e
 
@@ -2318,7 +2318,7 @@ As incorreções ou omissões verificadas no auto de infração não constituem 
 
 ###### Art. 209
 
-Nenhum auto de infração será arquivado, nem cancelada a multa fiscal, sem despacho da autoridade administrativa e autorização do titular da Secretaria Municipal de Fazenda, em processo regular,
+Nenhum auto de infração será arquivado, nem cancelada a multa fiscal, sem despacho da autoridade administrativa e autorização do titular da Secretaria Municipal de Fazenda, em processo regular.
 
 ###### Seção IV - Das Impugnações do Lançamento
 
@@ -2392,9 +2392,7 @@ O Conselho de Contribuintes do Município de São Luís - CCM, criado pela Lei n
 
 ###### Seção I - Da Estrutura
 
-Subseção 1
-
-Finalidade e Composição
+###### Subseção I - Finalidade e Composição
 
 ###### Art. 223
 
@@ -2452,7 +2450,7 @@ O TARF compõe-se em Primeira Instância de no mínimo 6 (seis) julgadores, deno
 
 ###### Art. 230
 
-O TARF compõe-se em Segunda Instância dc 9 (nove) membros titulares e 9 (nove) suplentes, denominados igualmente de Conselheiros, nomeados pelo Chefe do Poder Executivo Municipal para um mandato de 3 (três) anos, permitida a recondução e observada a paridade, distribuídos da seguinte forma:
+O TARF compõe-se em Segunda Instância de 9 (nove) membros titulares e 9 (nove) suplentes, denominados igualmente de Conselheiros, nomeados pelo Chefe do Poder Executivo Municipal para um mandato de 3 (três) anos, permitida a recondução e observada a paridade, distribuídos da seguinte forma:
 
 - I - 5 (cinco) representantes efetivos da Administração Tributária e 5 (cinco) suplentes, todos indicados pelo Secretário Municipal da Fazenda e nomeados pelo Chefe do Poder Executivo Municipal, dentre os servidores ativos da carreira de Auditor Fiscal de Tributos da Secretaria Municipal da Fazenda, com nível superior;
 
@@ -2544,7 +2542,7 @@ A proposta de Resolução Interpretativa será apreciada, de forma preferencial,
 
 A representação da Procuradoria Geral do Município será integrada por 2 (dois) Procuradores de carreira e 2 (dois) suplentes, que emitirão parecer escrito nos processos submetidos ao Tribunal, objetivando a fiel aplicação da legislação tributária e fiscal.
 
-§ 1º Os Procuradores e suplentes serão designados pelo Procurador-Geral do Município e comporão o Pleno,
+§ 1º Os Procuradores e suplentes serão designados pelo Procurador-Geral do Município e comporão o Pleno.
 
 § 2º Junto a cada Câmara Julgadora funcionará um Procurador.
 
@@ -2722,7 +2720,7 @@ Considera-se realizada a intimação:
 
 ###### Art. 261
 
-A intimação por via eletrônica, quando implantada, considerar- se-á realizada na data do registro da comunicação na caixa postal eletrônica do sujeito passivo ou do seu representante legal, independentemente da abertura ou não da notificação/intimação enviada.
+A intimação por via eletrônica, quando implantada, considerar-se-á realizada na data do registro da comunicação na caixa postal eletrônica do sujeito passivo ou do seu representante legal, independentemente da abertura ou não da notificação/intimação enviada.
 
 ###### Art. 262
 
@@ -2772,7 +2770,7 @@ Sendo o caso, as decisões definitivas serão cumpridas também pela liberação
 
 ###### Art. 270
 
-A posse de Conselheiro e de Julgador de Primeira Instância dar- se-á mediante a apresentação do ato de nomeação e assinatura do Termo de Posse.
+A posse de Conselheiro e de Julgador de Primeira Instância dar-se-á mediante a apresentação do ato de nomeação e assinatura do Termo de Posse.
 
 ###### Art. 271
 
@@ -2854,7 +2852,7 @@ Não será conhecida a impugnação em qualquer das seguintes hipóteses:
 
 - IV - quando através da peça de impugnação não se possa identificar o impugnante ou determinar o objeto recorrido.
 
-§ Iº Na hipótese de devolução do prazo para impugnação, em virtude do agravamento da exigência inicial ou sua retificação, decorrente de decisão de primeira instância, o prazo para apresentação de nova impugnação começará a fluir da ciência dessa decisão.
+§ 1º Na hipótese de devolução do prazo para impugnação, em virtude do agravamento da exigência inicial ou sua retificação, decorrente de decisão de primeira instância, o prazo para apresentação de nova impugnação começará a fluir da ciência dessa decisão.
 
 § 2º A autoridade julgadora poderá relevar o prazo e apreciar a impugnação intempestiva sempre que verificar a verossimilhança das alegações de fato e de direito produzidas pelo impugnante.
 
@@ -2866,7 +2864,7 @@ As impugnações deverão ser apresentadas separadamente, uma para cada document
 
 ###### Art. 284
 
-E facultado ao sujeito passivo da obrigação tributária municipal depositar administrativamente o montante do crédito tributário, em moeda corrente no País, sempre que preferir discutir a legitimidade de sua cobrança em:
+É facultado ao sujeito passivo da obrigação tributária municipal depositar administrativamente o montante do crédito tributário, em moeda corrente no País, sempre que preferir discutir a legitimidade de sua cobrança em:
 
 - I - reclamações e recursos contra lançamentos;
 
@@ -2948,7 +2946,7 @@ O acordo de parcelamento deverá ser rescindido de ofício, sem necessidade de i
 
 - I - quando se tratar de créditos não inscritos na Dívida Ativa, a inscrição na Dívida Ativa do saldo remanescente com a imediata cobrança executiva judicial.
 
-- II -quando se tratar de créditos inscritos na Dívida Ativa e em cobrança judicial, será dada sequência ao processo de execução, prosseguindo-se a execução com a apresentação do saldo remanescente do crédito tributário.
+- II - quando se tratar de créditos inscritos na Dívida Ativa e em cobrança judicial, será dada sequência ao processo de execução, prosseguindo-se a execução com a apresentação do saldo remanescente do crédito tributário.
 
 § 2º O acordo de parcelamento não cumprido de créditos quando inscritos na Dívida Ativa, observadas as demais disposições da legislação, à critério da Fazenda Municipal, poderá ser encaminhado para a cobrança executiva judicial na forma consolidada de seus créditos ou na forma originária.
 
@@ -3062,7 +3060,7 @@ O imóvel oferecido em dação em pagamento será previamente avaliado pelo seto
 
 § 1º Se o valor do bem for no mínimo igual ao do crédito tributário, será analisada pelo Prefeito ou por quem este designar por ato administrativo, a oportunidade e a conveniência da aceitação do referido imóvel.
 
-§ 2º Na hipótese de proposta dc dação de bem imóvel declarado como patrimônio histórico ou área de preservação ecológica e/ou ambiental, a avaliação deverá levar em consideração os preços dos imóveis localizados na mesma região e sem as restrições impostas às respectivas áreas.
+§ 2º Na hipótese de proposta de dação de bem imóvel declarado como patrimônio histórico ou área de preservação ecológica e/ou ambiental, a avaliação deverá levar em consideração os preços dos imóveis localizados na mesma região e sem as restrições impostas às respectivas áreas.
 
 ###### Art. 304
 
@@ -3160,7 +3158,7 @@ A autoridade administrativa dará solução à consulta no prazo de 60 (sessenta
 
 A autoridade administrativa, ao homologar a solução dada à consulta, fixará ao sujeito passivo o prazo de 30 (trinta) dias para o cumprimento de eventual obrigação tributária, principal ou acessória, sem prejuízo da aplicação das penalidades cabíveis.
 
-§ Iº Não ocorrendo o cumprimento da obrigação tributária definida na consulta dentro do prazo estabelecido no caput deste artigo, compete à Administração Tributária efetuar o imediato lançamento dos créditos correspondentes.
+§ 1º Não ocorrendo o cumprimento da obrigação tributária definida na consulta dentro do prazo estabelecido no caput deste artigo, compete à Administração Tributária efetuar o imediato lançamento dos créditos correspondentes.
 
 § 2º O consultante poderá fazer cessar, no todo ou em parte, a oneração do eventual débito, efetuando o respectivo depósito, cuja importância, se indevida, será restituída dentro do prazo de 30 (trinta) dias, contados da notificação do consultante.
 
@@ -3228,7 +3226,7 @@ Para efetivar a inscrição no Cadastro Imobiliário dos imóveis urbanos, são 
 
 - IV - uso a que efetivamente está sendo destinado o terreno;
 
-- V- informações sobre o tipo de construção, dimensões da área construída, área do pavimento térreo, número de pavimentos, número e natureza dos cômodos e data da conclusão da construção;
+- V - informações sobre o tipo de construção, dimensões da área construída, área do pavimento térreo, número de pavimentos, número e natureza dos cômodos e data da conclusão da construção;
 
 - VI - indicação da natureza do título aquisitivo da propriedade ou do domínio útil, e do número de seu registro no Registro de Imóveis competente;
 
@@ -3272,9 +3270,7 @@ Parágrafo único. A comunicação a que se refere este artigo, devidamente proc
 
 O "habite-se" de edificação nova ou de aceitação de obras em edificação reconstruída ou reformada só poderá ser concedido após a remessa do processo respectivo à repartição fazendária competente, para a emissão do certificado de visto fiscal e certidão de atualização da respectiva inscrição no Cadastro Imobiliário, conforme dispuser o regulamento.
 
-##### CAPÍTULO III - DA INSCRIÇÃO NO CADASTRO MOBILIÁRIO DE INDUSTRIAIS,
-
-COMERCIANTES E PRESTADORES DE SERVIÇOS DE QUALQUER NATUREZA
+##### CAPÍTULO III - DA INSCRIÇÃO NO CADASTRO MOBILIÁRIO DE INDUSTRIAIS, COMERCIANTES E PRESTADORES DE SERVIÇOS DE QUALQUER NATUREZA
 
 ###### Art. 327
 
@@ -3362,7 +3358,7 @@ Ainda quanto à inscrição no Cadastro Mobiliário, a Administração Municipal
 
 2 - houver a constatação pelo Poder Público de qualquer ato ou fato que importe em caracterização do encerramento das atividades.
 
-§ 1º O cancelamento referido no inciso 111 deste artigo será precedido da publicação de edital que, além de cientificar o contribuinte do bloqueio da inscrição, assegurar-lhe o prazo de 60 (sessenta) dias para que regularize a sua situação perante a Fazenda Municipal, o notificará sobre o cancelamento da sua inscrição, se não cumpridos os termos editalícios.
+§ 1º O cancelamento referido no inciso III deste artigo será precedido da publicação de edital que, além de cientificar o contribuinte do bloqueio da inscrição, assegurar-lhe o prazo de 60 (sessenta) dias para que regularize a sua situação perante a Fazenda Municipal, o notificará sobre o cancelamento da sua inscrição, se não cumpridos os termos editalícios.
 
 § 2º Descumprido os termos do edital mencionado no parágrafo anterior, o Secretário Municipal da Fazenda deliberará, no processo administrativo instaurado, sobre o cancelamento da inscrição referida.
 
@@ -3376,7 +3372,7 @@ O bloqueio, a baixa ou o cancelamento da inscrição não extingue débitos exis
 
 ###### Art. 338
 
-As decisões administrativas descritas neste Capítulo serão de competência do Secretário Municipal da Fazenda, ficando o mesmo autorizado a delegá- las.
+As decisões administrativas descritas neste Capítulo serão de competência do Secretário Municipal da Fazenda, ficando o mesmo autorizado a delegá-las.
 
 ###### Art. 339
 
@@ -3442,9 +3438,7 @@ Na ausência de uma previsão específica neste Código ou em outra legislação
 
 ### LIVRO SEGUNDO - DOS TRIBUTOS EM ESPÉCIE
 
-#### TÍTULO I - DO IMPOSTO SOBRE A PROPRIEDADE PREDIAL E TERRITORIAL URBANA -
-
-IPTU
+#### TÍTULO I - DO IMPOSTO SOBRE A PROPRIEDADE PREDIAL E TERRITORIAL URBANA - IPTU
 
 ##### CAPÍTULO I - DO FATO GERADOR
 
@@ -3470,7 +3464,7 @@ O Imposto Sobre a Propriedade Predial e Territorial Urbana tem como fato gerador
 
 Contribuinte do imposto é o proprietário, o possuidor do imóvel ou o detentor do domínio útil a qualquer título.
 
-§ Iº Respondem solidariamente pelo pagamento do imposto o justo possuidor, o titular do direito de usufruto, uso ou habitação, os promitentes compradores imitidos na posse, os cessionários, os posseiros, os comodatários e os ocupantes a qualquer título do imóvel, ainda que pertencentes a qualquer pessoa física ou jurídica de direito público ou privado, isenta do imposto ou imune.
+§ 1º Respondem solidariamente pelo pagamento do imposto o justo possuidor, o titular do direito de usufruto, uso ou habitação, os promitentes compradores imitidos na posse, os cessionários, os posseiros, os comodatários e os ocupantes a qualquer título do imóvel, ainda que pertencentes a qualquer pessoa física ou jurídica de direito público ou privado, isenta do imposto ou imune.
 
 § 2º O imposto é anual e na forma da lei civil se transmite aos adquirentes.
 
@@ -3494,7 +3488,7 @@ Considera-se terreno:
 
 - IV - o imóvel com edificação, considerada a critério da administração como inadequada, seja pela situação, dimensão, destino ou utilidade da mesma;
 
-- V - o imóvel que contenha edificações com valor não superior à 20" (vigésima) parte do valor do terreno.
+- V - o imóvel que contenha edificações com valor não superior à 20ª (vigésima) parte do valor do terreno.
 
 ###### Art. 349
 
@@ -3704,7 +3698,7 @@ Parágrafo único. Aquele que vier a adquirir ou a receber o imóvel em concess�
 
 ###### Art. 369
 
-As regras estabelecidas nos arts. 359 a 368deste Código se aplicarão em todas as áreas do perímetro urbano do município, ressalvadas as áreas de mananciais, que ficam condicionadas à autorização legislativa específica, vinculada ao cumprimento da função social ambiental que o solo urbano deve cumprir.
+As regras estabelecidas nos arts. 359 a 368 deste Código se aplicarão em todas as áreas do perímetro urbano do município, ressalvadas as áreas de mananciais, que ficam condicionadas à autorização legislativa específica, vinculada ao cumprimento da função social ambiental que o solo urbano deve cumprir.
 
 ##### CAPÍTULO IV - DO PAGAMENTO
 
@@ -3724,9 +3718,7 @@ Para as infrações previstas neste Título, relativas a erro, omissão ou falsi
 
 Parágrafo único. O montante da multa prevista neste artigo estará limitado ao valor do imposto.
 
-#### TÍTULO II - DO IMPOSTO SOBRE A TRANSMISSÃO INTER VIVOS DE BENS IMÓVEIS E DE
-
-DIREITOS A ELES RELATIVOS
+#### TÍTULO II - DO IMPOSTO SOBRE A TRANSMISSÃO INTER VIVOS DE BENS IMÓVEIS E DE DIREITOS A ELES RELATIVOS
 
 ##### CAPÍTULO I - DO FATO GERADOR
 
@@ -3760,9 +3752,11 @@ A incidência do imposto alcança as seguintes transferências imobiliárias:
 
 - VII - tornas ou reposições que ocorreram:
 
-  - a) nas partilhas efetuadas em virtude de dissolução da sociedade conjugal ou morte, quando o cônjuge ou herdeiros receber, dos imóveis situados no município, quotaparte cujo valor seja maior do que o da parcela que lhe caberia na totalidade desses imóveis;
+  - a) nas partilhas efetuadas em virtude de dissolução da sociedade conjugal ou morte, quando o cônjuge ou herdeiros receber, dos imóveis situados no município, quota-parte cujo valor seja maior do que o da parcela que lhe caberia na totalidade desses imóveis;
 
-  - b) nas divisões para extinção de condomínio de imóvel, quando for recebida, por qualquer condômino, quota-parte material cujo valor seja maior do que o de sua quotaparte ideal;
+[nota da transcrição: "o cônjuge ou herdeiros receber" está assim no original; o verbo esperado seria "receberem"]
+
+  - b) nas divisões para extinção de condomínio de imóvel, quando for recebida, por qualquer condômino, quota-parte material cujo valor seja maior do que o de sua quota-parte ideal;
 
 - VIII - concessão real de uso;
 
@@ -3860,7 +3854,7 @@ O alienante ou o cedente do bem imóvel ou do direito a ele relativo responderá
 
 A base de cálculo do imposto é o valor de mercado dos bens ou direitos transmitidos.
 
-§ 1º Na arrematação judicial e extrajudicial., na adjudicação e na remição de bem imóvel, a base de cálculo do imposto corresponderá ao valor pelo qual o bem foi arrematado, adjudicado ou remido.
+§ 1º Na arrematação judicial e extrajudicial, na adjudicação e na remição de bem imóvel, a base de cálculo do imposto corresponderá ao valor pelo qual o bem foi arrematado, adjudicado ou remido.
 
 § 2º A impugnação do valor fixado como base de cálculo do imposto será endereçada à repartição municipal que efetuar o cálculo, acompanhada de laudo técnico de avaliação do imóvel ou direito transmitido.
 
@@ -3994,9 +3988,9 @@ Nas hipóteses de serviços realizados por etapas, cada fase concluída gerará 
 
 ###### Art. 391
 
-O serviço considera-se prestado, e o imposto, devido, no local do estabelecimento prestador ou, na falta do estabelecimento, no local do domicílio do prestador, exceto nas hipóteses previstas nos incisos 1 a XXV deste artigo, quando o imposto será devido no local:
+O serviço considera-se prestado, e o imposto, devido, no local do estabelecimento prestador ou, na falta do estabelecimento, no local do domicílio do prestador, exceto nas hipóteses previstas nos incisos I a XXV deste artigo, quando o imposto será devido no local:
 
-- I - do estabelecimento do tomador ou intermediário do serviço ou, na falta de estabelecimento, onde ele estiver domiciliado, na hipótese do § 2º doart.387deste Código.
+- I - do estabelecimento do tomador ou intermediário do serviço ou, na falta de estabelecimento, onde ele estiver domiciliado, na hipótese do § 2º do art. 387 deste Código.
 
 - II - da instalação dos andaimes, palcos, coberturas e outras estruturas, no caso dos serviços descritos no subitem 3.05 da lista anexa;
 
@@ -4014,9 +4008,9 @@ O serviço considera-se prestado, e o imposto, devido, no local do estabelecimen
 
 - IX - do controle e tratamento do efluente de qualquer natureza e de agentes físicos, químicos e biológicos, no caso dos serviços descritos no subitem 7.12 da lista anexa;
 
-- X -(VETADO)
+- X - (VETADO)
 
-- XI -(VETADO)
+- XI - (VETADO)
 
 - XII - do florestamento, reflorestamento, semeadura, adubação, reparação de solo, plantio, silagem, colheita, corte, descascamento de árvores, silvicultura, exploração florestal e serviços congêneres indissociáveis da formação, manutenção e colheita de florestas para quaisquer fins e por quaisquer meios;
 
@@ -4040,7 +4034,7 @@ O serviço considera-se prestado, e o imposto, devido, no local do estabelecimen
 
 - XXII - do porto, aeroporto, ferroporto, terminal rodoviário, ferroviário ou metroviário, no caso dos serviços descritos pelo item 20 da lista anexa.
 
-- XXIII -do domicílio do tomador dos serviços dos subitens 4.22, 4.23 e 5.09;
+- XXIII - do domicílio do tomador dos serviços dos subitens 4.22, 4.23 e 5.09;
 
 - XXIV - do domicílio do tomador do serviço no caso dos serviços prestados pelas administradoras de cartão de crédito ou débito e demais descritos no subitem 15.01;
 
@@ -4180,9 +4174,7 @@ Os responsáveis a que se refere esta Seção estão obrigados ao recolhimento i
 
 ###### Seção V - Dos Elementos Quantitativos
 
-Subseção 1
-
-Das Disposições Gerais
+###### Subseção I - Das Disposições Gerais
 
 ###### Art. 401
 
@@ -4195,6 +4187,8 @@ A base de cálculo do imposto é o preço do serviço.
 ###### Art. 402
 
 Preço do serviço é a receita bruta a ele correspondente sem quaisquer deduções, ainda que a título de sub empreitada, frete, despesa ou imposto.
+
+[nota da transcrição: "sub empreitada" está assim no original; possível grafia: "subempreitada"]
 
 § 1º Incluem-se na base de cálculo de quaisquer valores percebidos pela prestação do serviço, inclusive os decorrentes de acréscimos contratuais ou outros que onerem o preço do serviço, bem assim o valor do imposto incidente.
 
@@ -4240,7 +4234,7 @@ Na prestação dos serviços referentes aos subitens 7.02 e 7.05 da lista consta
 
 - I - de empreitada, deduzidas as parcelas correspondentes ao valor dos materiais incorporados ao imóvel, fornecidos pelo prestador de serviços;
 
-- II - de administração, relativamente a honorários, fornecimento de mão-deobra ao comitente ou proprietário e pagamento das obrigações das leis trabalhistas e de Previdência Social, ainda que essas verbas sejam reembolsadas pelo proprietário ou comitente, sem qualquer vantagem para o sujeito passivo, sendo dedutível o valor, desde que já tributadas, das eventuais subempreitadas a terceiros, de obras ou serviços parciais da construção.
+- II - de administração, relativamente a honorários, fornecimento de mão-de-obra ao comitente ou proprietário e pagamento das obrigações das leis trabalhistas e de Previdência Social, ainda que essas verbas sejam reembolsadas pelo proprietário ou comitente, sem qualquer vantagem para o sujeito passivo, sendo dedutível o valor, desde que já tributadas, das eventuais subempreitadas a terceiros, de obras ou serviços parciais da construção.
 
 § 1º Para fins do disposto no inciso I deste artigo, o prestador de serviços deverá informar o valor das deduções na Nota Fiscal de Serviços eletrônica - NFS-e.
 
@@ -4260,7 +4254,7 @@ Na prestação dos serviços referentes aos subitens 7.02 e 7.05 da lista consta
 
   - e) as ligações provisórias de água, esgoto e energia elétrica;
 
-  - f) os tapumes, alambrados e outros materiais utilizados no isolamento da obra:
+  - f) os tapumes, alambrados e outros materiais utilizados no isolamento da obra;
 
   - g) os materiais e equipamentos utilizados para a sinalização de obra e trânsito;
 
@@ -4270,7 +4264,7 @@ Na prestação dos serviços referentes aos subitens 7.02 e 7.05 da lista consta
 
   - j) as placas de identificação e os gabaritos;
 
-  - k) os materiais utilizados para cimbramento e escoramento de lajes, vigas e valas:
+  - k) os materiais utilizados para cimbramento e escoramento de lajes, vigas e valas;
 
   - l) as formas para galerias e para infra e superestruturas;
 
@@ -4352,7 +4346,7 @@ As sociedades de profissionais recolherão o imposto em valor fixo e variável, 
 
 - X - psicólogos.
 
-§ 2º As sociedades de que trata o parágrafo anterior são aquelas cujos profissionais, sócios, empregados ou não, sejam habilitados ao exercício da mesma atividade e todos eles prestem serviços pessoalmente, em nome da sociedade, assumindo responsabilidade pessoal, nos termos da legislação especifica.
+§ 2º As sociedades de que trata o parágrafo anterior são aquelas cujos profissionais, sócios, empregados ou não, sejam habilitados ao exercício da mesma atividade e todos eles prestem serviços pessoalmente, em nome da sociedade, assumindo responsabilidade pessoal, nos termos da legislação específica.
 
 § 3º Excluem-se do disposto no § 2º deste artigo as sociedades que:
 
@@ -4392,7 +4386,7 @@ O Imposto Sobre Serviços de Qualquer Natureza - ISSQN é devido em conformidade
 
 - II - empresas: 5% (cinco por cento) sobre o valor do serviço, por mês.
 
-§ 1º Quando os serviços forem prestados pelos profissionais especificados no § 1º do art. 413 deste Código, o imposto será devido pela sociedade, por mês, em relação a cada profissional habilitado, seja sócio, empregado ou não: que preste serviço em nome da sociedade, embora assumindo responsabilidade pessoal nos termos da lei regulamentadora da profissão.
+§ 1º Quando os serviços forem prestados pelos profissionais especificados no § 1º do art. 413 deste Código, o imposto será devido pela sociedade, por mês, em relação a cada profissional habilitado, seja sócio, empregado ou não, que preste serviço em nome da sociedade, embora assumindo responsabilidade pessoal nos termos da lei regulamentadora da profissão.
 
 § 2º O imposto a que se refere o § 1º deste artigo será calculado por profissional habilitado, seja sócio, empregado ou não, que preste serviço em nome da sociedade, no valor de R$ 684,59 (seiscentos e oitenta e quatro reais e cinquenta e nove centavos) por mês.
 
@@ -4576,7 +4570,7 @@ Quando o imposto for calculado sobre a receita bruta arbitrada, poderá o fisco 
 
   - a) o valor das matérias-primas, combustíveis e outros materiais consumidos ou aplicados no período;
 
-  - b) folhas de salários pagos durante o período, adicionadas de todos os rendimentos pagos, inclusive honorários de diretores e retiradas de proprietários, sócios ou gerentes, bem como das respectivas obrigações trabalhistas e sociais:
+  - b) folhas de salários pagos durante o período, adicionadas de todos os rendimentos pagos, inclusive honorários de diretores e retiradas de proprietários, sócios ou gerentes, bem como das respectivas obrigações trabalhistas e sociais;
 
   - c) aluguel mensal do imóvel e dos equipamentos ou quando próprio, 1% (um por cento) do valor dos mesmos computados ao mês ou fração;
 
@@ -4604,7 +4598,7 @@ A falta da retenção do imposto implica em responsabilidade do tomador pelo val
 
 ###### Art. 435
 
-Os substitutos c/ou responsáveis tributários são obrigados, inclusive, a realizarem a retenção do ISSQN na fonte incidente sobre os serviços prestados por microempresa e empresa de pequeno porte optante pelo Simples Nacional, regido pela Lei Complementar federal nº 123, de 14 de dezembro de 2006, conforme dispuser o regulamento.
+Os substitutos e/ou responsáveis tributários são obrigados, inclusive, a realizarem a retenção do ISSQN na fonte incidente sobre os serviços prestados por microempresa e empresa de pequeno porte optante pelo Simples Nacional, regido pela Lei Complementar federal nº 123, de 14 de dezembro de 2006, conforme dispuser o regulamento.
 
 ###### Art. 436
 
@@ -4668,7 +4662,7 @@ Aplicar-se-á à não emissão e/ou incorreções da NFS-e e demais declaraçõe
 
 ###### Art. 448
 
-Eventuais dúvidas c/ou omissões verificadas nesta Seção quanto à parte operacional do sistema de nota fiscal eletrônica serão esclarecidas e complementadas pelo regulamento.
+Eventuais dúvidas e/ou omissões verificadas nesta Seção quanto à parte operacional do sistema de nota fiscal eletrônica serão esclarecidas e complementadas pelo regulamento.
 
 ###### Art. 449
 
@@ -4750,9 +4744,9 @@ Parágrafo único. A obrigação acessória prevista neste artigo contemplará c
 
 ###### Art. 458
 
-Fica instituída a Declaração Mensal de Serviços - eletrônica (DMS-e) de serviços prestados ou tomados de terceiros, e sua consolidação anual (DMSA- e) com o objetivo de, no âmbito municipal, aperfeiçoar os procedimentos atinentes às obrigações acessórias, relativas ao Imposto sobre Serviços de Qualquer Natureza - ISSQN.
+Fica instituída a Declaração Mensal de Serviços - eletrônica (DMS-e) de serviços prestados ou tomados de terceiros, e sua consolidação anual (DMSA-e) com o objetivo de, no âmbito municipal, aperfeiçoar os procedimentos atinentes às obrigações acessórias, relativas ao Imposto sobre Serviços de Qualquer Natureza - ISSQN.
 
-§ 1º O imposto confessado por meio da Declaração de que trata este artigo será objeto de cobrança e inscrição em Dívida Ativa do Município, independentemente, da realização do procedimento fiscal externo e sem prejuízo da revisão posterior do lançamento pela autoridade fiscal competente e da aplicação das penalidades legais cabíveis, sc for o caso.
+§ 1º O imposto confessado por meio da Declaração de que trata este artigo será objeto de cobrança e inscrição em Dívida Ativa do Município, independentemente, da realização do procedimento fiscal externo e sem prejuízo da revisão posterior do lançamento pela autoridade fiscal competente e da aplicação das penalidades legais cabíveis, se for o caso.
 
 § 2º A presente matéria será regulamentada por decreto, no que couber.
 
@@ -4774,7 +4768,7 @@ As infrações às obrigações relacionadas ao ISSQN serão punidas com as segu
 
 - III - multa de 25% (vinte e cinco por cento) do valor do imposto nas infrações qualificadas em decorrência das seguintes ações, observada a imposição mínima de R$500,00 (quinhentos reais) e máxima de R$3.500,00 (três mil e quinhentos reais), sem prejuízo das demais cominações legais:
 
-  - a) falta de emissão de Nota Fiscal ou outro documento admitido pela Administração:
+  - a) falta de emissão de Nota Fiscal ou outro documento admitido pela Administração;
 
   - b) falta de validação e/ou fechamento de livros e documentos fiscais;
 
@@ -4806,7 +4800,7 @@ As infrações às obrigações relacionadas ao ISSQN serão punidas com as segu
 
 - VIII - nas infrações relativas aos DOCUMENTOS FISCAIS serão aplicadas multas de:
 
-  - a) cinquenta por cento do valor do imposto devido, observada a imposição mínima de R$ 1.000,00 (um mil reais), aos que emitir com importância diversa do valor dos serviços, nota fiscal de serviços eletrônica, exceto quando ocorrer a situação prevista na alínea "d" deste inciso:
+  - a) cinquenta por cento do valor do imposto devido, observada a imposição mínima de R$ 1.000,00 (um mil reais), aos que emitir com importância diversa do valor dos serviços, nota fiscal de serviços eletrônica, exceto quando ocorrer a situação prevista na alínea "d" deste inciso;
 
   - b) cem por cento do valor do imposto devido, observada a imposição mínima de R$ 1.500,00 (um mil e quinhentos reais), aos que adulterem ou fraudem nota fiscal de serviços eletrônica, conforme regulamento;
 
@@ -4836,7 +4830,7 @@ As infrações às obrigações relacionadas ao ISSQN serão punidas com as segu
 
 - XII - infrações relativas à utilização de equipamento autenticador e transmissor de documentos fiscais eletrônicos:
 
-  - a) multa de R$ 1.500,00 (um mil e quinhentos reais), por equipamento, aos que utilizem equipamento autenticador e transmissor de documentos fiscais eletrônicos, sem a correspondente autorização da Administração Tributária:
+  - a) multa de R$ 1.500,00 (um mil e quinhentos reais), por equipamento, aos que utilizem equipamento autenticador e transmissor de documentos fiscais eletrônicos, sem a correspondente autorização da Administração Tributária;
 
   - b) multa de R$ 2.000,00 (dois mil reais), por equipamento, aos que mantenham, no estabelecimento, equipamento autenticador e transmissor de documentos fiscais eletrônicos com lacre violado ou colocado de forma que não atenda às exigências da legislação:
 
@@ -4990,7 +4984,7 @@ Contribuinte da Taxa de Fiscalização e Controle de Transporte e Trânsito é a
 
 ###### Art. 467
 
-A base de cálculo da Taxa de Fiscalização e Controle de Transporte e Trânsito é o custo do exercício do poder de polícia relativo aos serviços prestados por concessionárias, permissionárias e autorizatária, e sobre serviços demandados por usuários, ambos explicitados pelo parágrafo único do art. 475, dimensionados segundo as Tabelas 11-A, I-B e II-C anexas a este Código.
+A base de cálculo da Taxa de Fiscalização e Controle de Transporte e Trânsito é o custo do exercício do poder de polícia relativo aos serviços prestados por concessionárias, permissionárias e autorizatária, e sobre serviços demandados por usuários, ambos explicitados pelo parágrafo único do art. 475, dimensionados segundo as Tabelas II-A, II-B e II-C anexas a este Código.
 
 ###### Seção IV - Do Lançamento e da Arrecadação
 
@@ -5026,9 +5020,7 @@ A Taxa de Expediente será arrecadada por meio de Documento de Arrecadação Mun
 
 As taxas concernentes à publicação no Diário Oficial do Município e à concessão de assinaturas ou cópias de exemplares, deverão ser cobradas segundo os valores e formas especificadas na Tabela IV anexa.
 
-##### CAPÍTULO III - DA TAXA DE ADMINISTRAÇÃO, CONSERVAÇÃO E
-
-MANUTENÇÃO DE CEMITÉRIO
+##### CAPÍTULO III - DA TAXA DE ADMINISTRAÇÃO, CONSERVAÇÃO E MANUTENÇÃO DE CEMITÉRIO
 
 ###### Seção I - Do fato gerador
 
@@ -5126,11 +5118,9 @@ A Taxa de Registro Anual será lançada e cobrada em conformidade com a TABELA V
 
 ###### Art. 488
 
-A Taxa do Serviço de Inspeção Municipal será arrecadada por meio de Documento de Arrecadação Municipal - DAM, devendo o recolhimento ser procedido en qualquer agência bancária da rede arrecadadora.
+A Taxa do Serviço de Inspeção Municipal será arrecadada por meio de Documento de Arrecadação Municipal - DAM, devendo o recolhimento ser procedido em qualquer agência bancária da rede arrecadadora.
 
-##### CAPÍTULO VI - DA TAXA DE LICENÇA E DE VERIFICAÇÃO FISCAL PARA LOCALIZAÇÃO E
-
-FUNCIONAMENTO
+##### CAPÍTULO VI - DA TAXA DE LICENÇA E DE VERIFICAÇÃO FISCAL PARA LOCALIZAÇÃO E FUNCIONAMENTO
 
 ###### Seção I - Da Incidência e do Fato Gerador
 
@@ -5330,9 +5320,7 @@ A Veiculação de Publicidade sem a observância das regras deste Capítulo, con
 
 - II - veiculação de publicidade em desacordo com os padrões estabelecidos pelo órgão municipal competente, multa no valor de R$100,00 (cem reais) por dia, até o limite do valor de R$1.000,00 (hum mil reais), sem prejuízo da remoção do instrumento de publicidade e da cassação da licença.
 
-##### CAPÍTULO VIII - DA TAXA DE LICENÇA RELATIVA À OCUPAÇÃO DE TERRENOS, VIAS E
-
-LOGRADOUROS PÚBLICOS
+##### CAPÍTULO VIII - DA TAXA DE LICENÇA RELATIVA À OCUPAÇÃO DE TERRENOS, VIAS E LOGRADOUROS PÚBLICOS
 
 ###### Seção I - Do Fato Gerador
 
@@ -5346,7 +5334,7 @@ Parágrafo único. Em relação à taxa de licença para o comércio eventual ou
 
 - II - considera-se comércio ambulante aquele exercido individualmente sem estabelecimento, instalação ou localização permanente;
 
-- III - o exercício do comércio eventual ou ambulante só será permitido nos locais, pontos, épocas e outros requisitos que venham a ser estabelecidos em regulamento, mediante prévia licença concedida a título precário, revogável ad nu/um, quando o interesse público assim o exigir.
+- III - o exercício do comércio eventual ou ambulante só será permitido nos locais, pontos, épocas e outros requisitos que venham a ser estabelecidos em regulamento, mediante prévia licença concedida a título precário, revogável ad nutum, quando o interesse público assim o exigir.
 
 ###### Seção II - Do Sujeito Passivo
 
@@ -5358,9 +5346,9 @@ Sujeitam-se às disposições previstas neste Capítulo, todas as pessoas, físi
 
 ###### Art. 506
 
-A Taxa de Licença Relativa à Ocupação de Terrenos, Vias e Logradouros Públicos e devida de acordo com a Tabela IX anexa a este Código, devendo ser lançada por antecipação.
+A Taxa de Licença Relativa à Ocupação de Terrenos, Vias e Logradouros Públicos é devida de acordo com a Tabela IX anexa a este Código, devendo ser lançada por antecipação.
 
-§ Iº A Licença Relativa à Ocupação de Terrenos, Vias e Logradouros Públicos é intransferível e valerá apenas para o período do exercício em que for concedida.
+§ 1º A Licença Relativa à Ocupação de Terrenos, Vias e Logradouros Públicos é intransferível e valerá apenas para o período do exercício em que for concedida.
 
 § 2º A Taxa de Licença Relativa à Ocupação de Terrenos, Vias e Logradouros Públicos será arrecadada por meio de Documento de Arrecadação Municipal - DAM, devendo o recolhimento ser procedido em qualquer agência bancária da rede arrecadadora, nos prazos a serem fixados através de Decreto do Chefe do Poder Executivo Municipal.
 
@@ -5388,9 +5376,7 @@ O não pagamento da Taxa de Licença Relativa à Ocupação de Terrenos, Vias e 
 
 Parágrafo único. A aplicação da penalidade prevista no caput deste artigo não impede a adoção de demais medidas que tenham por objetivo a regularização da ocupação do espaço público, inclusive com a remoção dos bens, quando couber.
 
-##### CAPÍTULO IX - DA TAXA DE LICENÇA PARA ARRUAMENTO, EXECUÇÃO DE OBRAS E
-
-LOTEAMENTOS
+##### CAPÍTULO IX - DA TAXA DE LICENÇA PARA ARRUAMENTO, EXECUÇÃO DE OBRAS E LOTEAMENTOS
 
 ###### Seção I - Do fato Gerador
 
@@ -5408,7 +5394,7 @@ A Taxa de Licença Para Arruamento, Execução de Obras e Loteamentos tem como f
 
 ###### Art. 510
 
-Sujeitam-se à Taxa de Licença Para Arruamento. Execução de Obras e Loteamentos todas as pessoas, físicas ou jurídicas, responsáveis pela execução de obras, a construção, reconstrução, reforma, reparo, acréscimo ou demolição de edifícios, casas, edículas, assim como o arruamento, o loteamento e o desmembramento de terrenos e quaisquer outras obras em imóveis.
+Sujeitam-se à Taxa de Licença Para Arruamento, Execução de Obras e Loteamentos todas as pessoas, físicas ou jurídicas, responsáveis pela execução de obras, a construção, reconstrução, reforma, reparo, acréscimo ou demolição de edifícios, casas, edículas, assim como o arruamento, o loteamento e o desmembramento de terrenos e quaisquer outras obras em imóveis.
 
 ###### Seção III - Do Lançamento e Da Cobrança
 
@@ -5640,6 +5626,8 @@ O contribuinte da Contribuição para o Custeio do Serviço de Iluminação Púb
 
 § 3º A unidade de referência para o cálculo da contribuição dos consumidores eletrointensivos será o Gwh (giga watt/ horas) sem estabelecimento de limite superior, observando-se os seguintes critérios:
 
+[nota da transcrição: "Gwh" e "giga watt/ horas" estão assim no original; a forma usual é "GWh" e "gigawatt-hora"]
+
 - I - 1 Gwh = 1.000.000 kwh;
 
 - II - unidades imobiliárias não consumidoras de energia elétrica e loteamentos com iluminação pública: R$ 150,00 anuais; e
@@ -5652,7 +5640,7 @@ O contribuinte da Contribuição para o Custeio do Serviço de Iluminação Púb
 
 § 6º O valor da CIP resultará da multiplicação do consumo mensal definido no parágrafo anterior por valores em reais (R$), que variarão em função de faixas de consumo definidas nas Tabela XI-A e Tabela XI-B anexas ao presente Código.
 
-§ 7º Os valores em reais (R$) correspondentes às faixas de consumo acima referidas serão reajustados automaticamente sempre que ocorrer variação na componente da tarifa de consumo referida ao horário de ponta, quando se tratar de tarifação horosazonal, na mesma proporção dessa variação, aplicando-se o mesmo procedimento aos consumidores que utilizam tarifação convencional.
+§ 7º Os valores em reais (R$) correspondentes às faixas de consumo acima referidas serão reajustados automaticamente sempre que ocorrer variação na componente da tarifa de consumo referida ao horário de ponta, quando se tratar de tarifação horo-sazonal, na mesma proporção dessa variação, aplicando-se o mesmo procedimento aos consumidores que utilizam tarifação convencional.
 
 § 8º A diferença em Gigawatt/hora, para mais ou para menos, verificada na base anual de cálculo do ano calendário corrente e o do ano calendário anterior, será valorizada e compensada nos termos do parágrafo acima e lançada de uma só vez, juntamente com o duodécimo referente ao mês de janeiro do ano calendário subsequente.
 
@@ -5840,13 +5828,11 @@ Fica autorizado o Poder Executivo a fornecer aos órgãos de proteção ao créd
 
 Fica o Poder Executivo autorizado a celebrar convênios com qualquer órgão ou entidade, visando a adquirir informações fiscais e utilizá-las para aperfeiçoar os mecanismos de controle e de arrecadação de tributos.
 
-##### CAPÍTULO V - DA COMPATIBILIZAÇÃO ESTRUTURAL
-
-PARA IMPLANTAÇÃO DO TARF
+##### CAPÍTULO V - DA COMPATIBILIZAÇÃO ESTRUTURAL PARA IMPLANTAÇÃO DO TARF
 
 ###### Art. 560
 
-A Coordenadoria de Consulta, Revisão e Julgamento, constante do anexo único do quadro de cargos em comissão da Lei nº 3.896, de 17 de abril de 2000 e do art. 12 do Decreto nº 30.146, de 16 de maio de 2007, passa a integrar o Tribunal Administrativo de Recursos Fiscais do Município de São Luís - TARF, a partir da data de publicação desta lei, com a denominação de Coordenação de Apoio Técnico e Normativo,
+A Coordenadoria de Consulta, Revisão e Julgamento, constante do anexo único do quadro de cargos em comissão da Lei nº 3.896, de 17 de abril de 2000 e do art. 12 do Decreto nº 30.146, de 16 de maio de 2007, passa a integrar o Tribunal Administrativo de Recursos Fiscais do Município de São Luís - TARF, a partir da data de publicação desta lei, com a denominação de Coordenação de Apoio Técnico e Normativo.
 
 Parágrafo único. Os 6 (seis) cargos de Julgadores de Primeira Instância simbologia DAS 6, com as atribuições previstas no art. 38 do Decreto nº 30.146, de 16 de maio de 2007, o cargo em comissão de coordenador simbologia DAS-5, os 3 (três) cargos em comissão de Assistente Técnico Nível Médio Simbologia DAI-2, e o cargo em comissão de secretário executivo simbologia DAI-5, constantes do anexo único do quadro de cargos em comissão da Lei nº 3.896, de 17 de abril de 2000, a partir da data da publicação desta Lei, passam a integrar o Tribunal Administrativo de Recursos Fiscais do Município de São Luís - TARF, desenvolvendo suas atividades na Coordenação de Apoio Técnico e Normativo.
 
@@ -5854,7 +5840,7 @@ Parágrafo único. Os 6 (seis) cargos de Julgadores de Primeira Instância simbo
 
 A Coordenação de Apoio da Câmara Recursal, constante do anexo único do quadro de cargos em comissão do Conselho de Contribuinte do Município, da Lei nº 4.862, de 24 de setembro de 2007, passa a denominar-se Coordenação de Apoio Administrativo, integrando o Tribunal Administrativo de Recursos Fiscais do Município de São Luís - TARF, a partir da data de publicação desta lei.
 
-Parágrafo único. Um cargo em comissão de coordenador de apoio da câmara recursal simbologia DAS-5, um cargo em comissão de assistente de apoio à câmara recursal simbologia DA1-1, um cargo em comissão de assistente para atividade jurídica simbologia DAI-1, 2 (dois) cargos em comissão de assistente técnico de memória e documentação simbologia DAI-1, e um cargo em comissão de assistente técnico de protocolo simbologia DAI-1, constantes do anexo único do quadro de cargos em comissão do Conselho de Contribuinte do Município, da Lei nº 4.862, de 24 de setembro de 2007, passam a integrar o Tribunal Administrativo de Recursos Fiscais do Município de São Luís - TARF, a partir da data de publicação desta lei.
+Parágrafo único. Um cargo em comissão de coordenador de apoio da câmara recursal simbologia DAS-5, um cargo em comissão de assistente de apoio à câmara recursal simbologia DAI-1, um cargo em comissão de assistente para atividade jurídica simbologia DAI-1, 2 (dois) cargos em comissão de assistente técnico de memória e documentação simbologia DAI-1, e um cargo em comissão de assistente técnico de protocolo simbologia DAI-1, constantes do anexo único do quadro de cargos em comissão do Conselho de Contribuinte do Município, da Lei nº 4.862, de 24 de setembro de 2007, passam a integrar o Tribunal Administrativo de Recursos Fiscais do Município de São Luís - TARF, a partir da data de publicação desta lei.
 
 ##### CAPÍTULO VI - DA CLÁUSULA DE VIGÊNCIA
 
@@ -5899,6 +5885,8 @@ São mantidas todas as isenções de tributos concedidas mediante condição e p
 ###### Art. 570
 
 Ficam revogadas as demais disposições em contrários assim como as LEIS: Lei nº 3.758 de 30 de dezembro de 1998, Lei nº 3.833, de 01 de junho de 1999, Lei nº 3.860, de 24 de novembro de 1999, Lei nº 3.945, de 28 de dezembro de 2000, Lei nº 4.019, de 27 de dezembro de 2001, Lei nº 4.135, de 30 de dezembro de 2002, Lei nº 4.729, de 28 de dezembro de 2006, Lei Promulgada nº 201, de 23 de novembro de 2009, Lei nº 5.392, de 28 de dezembro de 2010, Lei Promulgada nº 235, de 22 de novembro de 2011, Lei Promulgada nº 231, de 28 de março de 2012, Lei nº 5.703, de 26 de dezembro de 2012, Lei promulgada nº 301, de 12 de junho de 2013, Lei Promulgada nº 333, de 23 de outubro de 2013, Lei nº 5.821, de 20 de dezembro de 2013, Lei nº 5.822, de 20 de dezembro de 2013, Lei nº 5.824, de 20 de dezembro de 2013, Lei nº 5.826, de 20 de dezembro de 2013, Lei nº 5.915, de 23 de dezembro de 2014, Lei nº 5.916, de 23 de dezembro de 2014, Lei nº 5.917, de 23 de dezembro de 2014, Lei nº 5.920, de 23 de dezembro de 2014, Lei nº 5.922, de 23 de dezembro de 2014, e Lei nº 5.925, de 23 de dezembro de 2014.
+
+[nota da transcrição: "em contrários" está assim no original; possível redação: "em contrário"]
 
 PALÁCIO DE LA RAVARDIÈRE, EM SÃO LUÍS, 28 DE DEZEMBRO DE 2017, 196º DA INDEPENDÊNCIA E 129º DA REPÚBLICA.
 
@@ -5950,9 +5938,9 @@ Prefeito
 
 4.01 - Medicina e biomedicina.
 
-4.02 - Análises clínicas, patologia, eletricidade médica, radioterapia, quimioterapia, ultra- sonografia, ressonância magnética, radiologia, tomografia e congêneres.
+4.02 - Análises clínicas, patologia, eletricidade médica, radioterapia, quimioterapia, ultra-sonografia, ressonância magnética, radiologia, tomografia e congêneres.
 
-4.03 - Hospitais, clínicas, laboratórios, sanatórios, manicômios, casas de saúde, prontos- socorros, ambulatórios e congêneres.
+4.03 - Hospitais, clínicas, laboratórios, sanatórios, manicômios, casas de saúde, prontos-socorros, ambulatórios e congêneres.
 
 4.04 - Instrumentação cirúrgica.
 
@@ -5983,6 +5971,8 @@ Prefeito
 4.17 - Casas de repouso e de recuperação, creches, asilos e congêneres.
 
 4.18 - Inseminação artificial, fertilização in vitroe congêneres.
+
+[nota da transcrição: "in vitroe" está assim no original; possível grafia: "in vitro e"]
 
 4.19 - Bancos de sangue, leite, pele, olhos, óvulos, sêmen e congêneres.
 
@@ -6026,7 +6016,11 @@ Prefeito
 
 6.05 - Centros de emagrecimento, spae congêneres.
 
+[nota da transcrição: "spae" está assim no original; possível grafia: "spa e"]
+
 6.06 - Aplicação de tatuagens, piercingse congêneres.
+
+[nota da transcrição: "piercingse" está assim no original; possível grafia: "piercings e"]
 
 7 - Serviços relativos a engenharia, arquitetura, geologia, urbanismo, construção civil, manutenção, limpeza, meio ambiente, saneamento e congêneres.
 
@@ -6060,6 +6054,8 @@ Prefeito
 
 ### 7.15 - VETADO)
 
+[nota da transcrição: falta a abertura do parêntese no original]
+
 7.16 - Florestamento, reflorestamento, semeadura, adubação, reparação de solo, plantio, silagem, colheita, corte e descascamento de árvores, silvicultura, exploração florestal e dos serviços congêneres indissociáveis da formação, manutenção e colheita de florestas, para quaisquer fins e por quaisquer meios.
 
 7.17 - Escoramento, contenção de encostas e serviços congêneres.
@@ -6078,11 +6074,13 @@ Prefeito
 
 8.01 - Ensino regular pré-escolar, fundamental, médio e superior.
 
-8.02 - Instrução, treinamento, orientação pedagógica e educacional. avaliação de conhecimentos de qualquer natureza.
+8.02 - Instrução, treinamento, orientação pedagógica e educacional, avaliação de conhecimentos de qualquer natureza.
 
 9 - Serviços relativos a hospedagem, turismo, viagens e congêneres.
 
 9.01 - Hospedagem de qualquer natureza em hotéis, apart-service condominiais, flat, apart-hotéis, hotéis residência, residence-service, suiteservice, hotelaria marítima, motéis, pensões e congêneres; ocupação por temporada com fornecimento de serviço (o valor da alimentação e gorjeta, quando incluído no preço da diária, fica sujeito ao Imposto Sobre Serviços).
+
+[nota da transcrição: "suiteservice" está assim no original; possível grafia: "suite service"]
 
 9.02 - Agenciamento, organização, promoção, intermediação e execução de programas de turismo, passeios, viagens, excursões, hospedagens e congêneres.
 
@@ -6096,7 +6094,7 @@ Prefeito
 
 10.03 - Agenciamento, corretagem ou intermediação de direitos de propriedade industrial, artística ou literária.
 
-10.04 - Agenciamento, corretagem ou intermediação de contratos de arrendamento mercantil (leasing). de franquia (franchising) e de faturização (factoring).
+10.04 - Agenciamento, corretagem ou intermediação de contratos de arrendamento mercantil (leasing), de franquia (franchising) e de faturização (factoring).
 
 10.05 - Agenciamento, corretagem ou intermediação de bens móveis ou imóveis, não abrangidos em outros itens ou subitens, inclusive aqueles realizados no âmbito de Bolsas de Mercadorias e Futuros, por quaisquer meios.
 
@@ -6138,7 +6136,7 @@ Prefeito
 
 12.08 - Feiras, exposições, congressos e congêneres.
 
-### 12.09 - Bilhares, boliches e diversões eletrônicas ou não,
+12.09 - Bilhares, boliches e diversões eletrônicas ou não.
 
 12.10 - Corridas e competições de animais.
 
@@ -6210,9 +6208,9 @@ Prefeito
 
 15.05 - Cadastro, elaboração de ficha cadastral, renovação cadastral e congêneres, inclusão ou exclusão no Cadastro de Emitentes de Cheques sem Fundos - CCF ou em quaisquer outros bancos cadastrais.
 
-15.06 - Emissão, reemissão e fornecimento de avisos, comprovantes e documentos em geral; abono de firmas; coleta e entrega de documentos, bens e valores; comunicação com outra agência ou com a administração central; licenciamento eletrônico de veículos; transferência de veículos: agenciamento fiduciário ou depositário; devolução de bens em custódia.
+15.06 - Emissão, reemissão e fornecimento de avisos, comprovantes e documentos em geral; abono de firmas; coleta e entrega de documentos, bens e valores; comunicação com outra agência ou com a administração central; licenciamento eletrônico de veículos; transferência de veículos; agenciamento fiduciário ou depositário; devolução de bens em custódia.
 
-15.07 - Acesso. movimentação. atendimento e consulta a contas em geral, por qualquer meio ou processo, inclusive por telefone, fac-símile, internet e telex, acesso a terminais de atendimento, inclusive vinte e quatro horas; acesso a outro banco e a rede compartilhada; fornecimento de saldo, extrato e demais informações relativas a contas em geral, por qualquer meio ou processo.
+15.07 - Acesso, movimentação, atendimento e consulta a contas em geral, por qualquer meio ou processo, inclusive por telefone, fac-símile, internet e telex, acesso a terminais de atendimento, inclusive vinte e quatro horas; acesso a outro banco e a rede compartilhada; fornecimento de saldo, extrato e demais informações relativas a contas em geral, por qualquer meio ou processo.
 
 15.08 - Emissão, reemissão, alteração, cessão, substituição, cancelamento e registro de contrato de crédito; estudo, análise e avaliação de operações de crédito; emissão, concessão, alteração ou contratação de aval, fiança, anuência e congêneres; serviços relativos a abertura de crédito, para quaisquer fins.
 
@@ -6224,13 +6222,13 @@ Prefeito
 
 15.12 - Custódia em geral, inclusive de títulos e valores mobiliários.
 
-15.13 - Serviços relacionados a operações de câmbio em geral, edição, alteração. prorrogação, cancelamento e baixa de contrato de câmbio; emissão de registro de exportação ou de crédito; cobrança ou depósito no exterior; emissão, fornecimento e cancelamento de cheques de viagem; fornecimento, transferência, cancelamento e demais serviços relativos a carta de crédito de importação, exportação e garantias recebidas; envio e recebimento de mensagens em geral relacionadas a operações de câmbio.
+15.13 - Serviços relacionados a operações de câmbio em geral, edição, alteração, prorrogação, cancelamento e baixa de contrato de câmbio; emissão de registro de exportação ou de crédito; cobrança ou depósito no exterior; emissão, fornecimento e cancelamento de cheques de viagem; fornecimento, transferência, cancelamento e demais serviços relativos a carta de crédito de importação, exportação e garantias recebidas; envio e recebimento de mensagens em geral relacionadas a operações de câmbio.
 
 15.14 - Fornecimento, emissão, reemissão, renovação e manutenção de cartão magnético, cartão de crédito, cartão de débito, cartão salário e congêneres.
 
 15.15 - Compensação de cheques e títulos quaisquer; serviços relacionados a depósito, inclusive depósito identificado, a saque de contas quaisquer, por qualquer meio ou processo, inclusive em terminais eletrônicos e de atendimento.
 
-15.16 - Emissão, reemissão, liquidação, alteração, cancelamento e baixa de ordens de pagamento, ordens de crédito e similares, por qualquer meio ou processo; serviços relacionados à transferência de valores, dados, fundos, pagamentos e similares, inclusive entre contas em geral,
+15.16 - Emissão, reemissão, liquidação, alteração, cancelamento e baixa de ordens de pagamento, ordens de crédito e similares, por qualquer meio ou processo; serviços relacionados à transferência de valores, dados, fundos, pagamentos e similares, inclusive entre contas em geral.
 
 15.17 - Emissão, fornecimento, devolução, sustação, cancelamento e oposição de cheques quaisquer, avulso ou por talão.
 
@@ -6288,7 +6286,7 @@ Prefeito
 
 17.22 - Cobrança em geral.
 
-17.23 - Assessoria, análise, avaliação, atendimento, consulta. cadastro, seleção, gerenciamento de informações, administração de contas a receber ou a pagar e em geral, relacionados a operações de faturização (factoring).
+17.23 - Assessoria, análise, avaliação, atendimento, consulta, cadastro, seleção, gerenciamento de informações, administração de contas a receber ou a pagar e em geral, relacionados a operações de faturização (factoring).
 
 17.24 - Apresentação de palestras, conferências, seminários e congêneres.
 
@@ -6306,9 +6304,11 @@ Prefeito
 
 20.01 - Serviços portuários, ferroportuários, utilização de porto, movimentação de passageiros, reboque de embarcações, rebocador escoteiro, atracação, desatracação, serviços de praticagem, capatazia, armazenagem de qualquer natureza, serviços acessórios, movimentação de mercadorias, serviços de apoio marítimo, de movimentação ao largo, serviços de armadores, estiva, conferência, logística e congêneres.
 
-20.02 - Serviços aeroportuários, utilização de aeroporto, movimentação de passageiros, armazenagem de qualquer natureza, capatazia. movimentação de aeronaves, serviços de apoio aeroportuários, serviços acessórios, movimentação de mercadorias, logística e congêneres.
+20.02 - Serviços aeroportuários, utilização de aeroporto, movimentação de passageiros, armazenagem de qualquer natureza, capatazia, movimentação de aeronaves, serviços de apoio aeroportuários, serviços acessórios, movimentação de mercadorias, logística e congêneres.
 
 20.03 - Serviços de terminais rodoviários, ferroviários, metroviários, movimentação de passageiros, mercadorias, inclusivesuas operações, logística e congêneres.
+
+[nota da transcrição: "inclusivesuas" está assim no original; possível grafia: "inclusive suas"]
 
 21 - Serviços de registros públicos, cartorários e notariais.
 
@@ -6316,7 +6316,9 @@ Prefeito
 
 22 - Serviços de exploração de rodovia.
 
-22.01 - Serviços de exploração de rodovia mediante cobrança de preço ou pedágio dos usuários, envolvendo execução de serviços de conservação, manutenção. melhoramentos para adequação de capacidade e segurança de trânsito, operação, monitoração, assistência aos usuários e outros serviços definidos em contratos, atos de concessão ou de permissão ou emnormas oficiais.
+22.01 - Serviços de exploração de rodovia mediante cobrança de preço ou pedágio dos usuários, envolvendo execução de serviços de conservação, manutenção, melhoramentos para adequação de capacidade e segurança de trânsito, operação, monitoração, assistência aos usuários e outros serviços definidos em contratos, atos de concessão ou de permissão ou emnormas oficiais.
+
+[nota da transcrição: "emnormas" está assim no original; possível grafia: "em normas"]
 
 23 - Serviços de programação e comunicação visual, desenho industrial e congêneres.
 
@@ -6338,9 +6340,13 @@ Prefeito
 
 25.05 - Cessão de uso de espaços em cemitérios para sepultamento.
 
-26 - Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; courrier e congêneres.
+26 - Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; courriere congêneres.
 
-26.01 - Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos. bens ou valores, inclusive pelos correios e suas agências franqueadas; courrier e congêneres.
+[nota da transcrição: "courriere" está assim no original; possível grafia: "courrier e"]
+
+26.01 - Serviços de coleta, remessa ou entrega de correspondências, documentos, objetos, bens ou valores, inclusive pelos correios e suas agências franqueadas; courriere congêneres.
+
+[nota da transcrição: "courriere" está assim no original; possível grafia: "courrier e"]
 
 27 - Serviços de assistência social.
 
@@ -6358,7 +6364,7 @@ Prefeito
 
 30.01 - Serviços de biologia, biotecnologia e química.
 
-31 - Serviços técnicos em edificações. eletrônica, eletrotécnica, mecânica, telecomunicações e congêneres.
+31 - Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e congêneres.
 
 31.01 - Serviços técnicos em edificações, eletrônica, eletrotécnica, mecânica, telecomunicações e congêneres.
 
@@ -6398,9 +6404,9 @@ Prefeito
 
 40.01 - Obras de arte sob encomenda.
 
-TABELA I - TABELA DE ALÍQUOTAS DO IMPOSTO PREDIAL E TERRITORIAL URBANO - IPTU
+### TABELA I - TABELA DE ALÍQUOTAS DO IMPOSTO PREDIAL E TERRITORIAL URBANO - IPTU
 
-| Item | Especificação (em R$) | Alíquota (%) |
+| ITEM | IMPOSTO - Especificação (Em R$) | ALÍQUOTA (%) |
 | --- | --- | --- |
 | 1 | Imóveis residenciais até 25.000,00 não isentos | 0,5 |
 | 2 | 10.000,00 a 25.000,00 | 0,5 |
@@ -6409,4 +6415,714 @@ TABELA I - TABELA DE ALÍQUOTAS DO IMPOSTO PREDIAL E TERRITORIAL URBANO - IPTU
 | 5 | Imóveis não residenciais | 1,2 |
 | 6 | Terrenos | 2,6 |
 
-[nota da transcrição: as Tabelas II a XI-B, nas páginas 43 a 50 da edição, não foram transcritas; consulte o documento original]
+### TABELA II-A - TABELA PARA COBRANÇA DAS TAXAS DE SERVIÇOS DIVERSOS
+
+| ITEM | DESCRIÇÃO SERVIÇOS ÁREA TRANSPORTE | R$ |
+| --- | --- | --- |
+| 1 | Cadastro de Autorização transporte individual de passageiros em moto táxi (por veículo) | 180,00 |
+| 2 | Cadastro de Permissão transporte individual de passageiros em táxi - pessoa física (por veículo) | 247,33 |
+| 3 | Cadastro de Permissão transporte individual de passageiros em táxi -pessoa jurídica/cooperativas (por veículo) | 307,78 |
+| 4 | Cadastro de Autorização Transporte Escolar (por veículo) | 307,78 |
+| 5 | Cadastro de Autorização Fretamento/Turismo (por veículo) | 366,43 |
+| 6 | Renovação anual de Autorização Moto táxi (por veículo) | 45,81 |
+| 7 | Renovação anual de Permissão de Táxi (por veículo) | 60,44 |
+| 8 | Renovação anual de Autorização Transporte Escolar (por veículo) | 76,93 |
+| 9 | Renovação anual de Autorização Fretamento/Turismo (por veículo) | 91,59 |
+| 10 | Emissão (inclusão, renovação) da Carteira de Autorizatário - categoria moto táxi | 25,00 |
+| 11 | Emissão (inclusão, renovação) da Carteira de Permissionário ou Defensor - categoria táxi | 25,00 |
+| 12 | Emissão (inclusão, renovação) da Carteira Autorizatário Pessoa Física (condutor autônomo, condutor auxiliar e/ou monitor) - transporte escolar | 25,00 |
+| 13 | Emissão (inclusão, renovação) da Carteira condutor auxiliar e/ou monitor - pessoa jurídica - categoria transporte escolar | 25,00 |
+| 14 | Emissão (inclusão, renovação) da Carteira motorista - categoria fretamento ou turismo | 25,00 |
+| 15 | Transferência de Permissão para transporte individual de passageiros em táxis | 458,04 |
+| 16 | Fornecimento de 2a. via da Carteira de Autorizatário, Alvará ou Selo Vistoria - categoria moto taxi | 25,00 |
+| 17 | Fornecimento de 2a. via da Carteira de Permissionário/Defensor, Alvará ou Selo Vistoria - categoria taxi | 25,00 |
+| 18 | Fornecimento de 2a. via da Carteira de Autorizatário Pessoa Física (condutor autônomo, condutor auxiliar e/ou monitor) - transporte escolar, Alvará ou Selo Vistoria | 25,00 |
+| 19 | Fornecimento de 2a. via da Carteira condutor auxiliar/selo - Pessoa Jurídica - Transporte escolar, Alvará ou Selo Vistoria | 25,00 |
+| 20 | Fornecimento de 2a. via da Carteira motorista, Alvará ou Selo Vistoria - categoria fretamento ou turismo | 25,00 |
+| 21 | Inclusão cadastral de veículo - categoria moto táxi | 60,44 |
+| 22 | Inclusão cadastral de veículo - categoria táxi | 76,93 |
+| 23 | Inclusão cadastral de veículo - categoria transporte escolar | 91,59 |
+| 24 | Inclusão cadastral de veículo - categoria transporte coletivo (ônibus, fretamento ou turismo) | 122,73 |
+| 25 | Baixa cadastral de veículo - categoria moto táxi | 40,32 |
+| 26 | Baixa cadastral de veículo - categoria táxi | 46,77 |
+| 27 | Baixa cadastral de veículo - categoria transporte escolar | 153,88 |
+| 28 | Baixa cadastral de veículo - categoria transporte coletivo (ônibus, fretamento ou turismo) | 183,20 |
+| 29 | Vistoria anual - categoria moto taxi | 21,95 |
+| 30 | Vistoria anual - categoria taxi | 25,46 |
+| 31 | Vistoria anual - categoria transporte escolar | 153,88 |
+| 32 | Vistoria anual para qualquer tipo de veículo - categoria transporte coletivo (fretamento ou turismo) | 183,20 |
+| 33 | Vistoria semestral para qualquer tipo de veículo - categoria transporte coletivo (ônibus e micro-ônibus) | 250,00 |
+| 34 | Remoção para o pátio da SMTT de qualquer tipo de veículo (reboque, motocicleta, motoneta, ciclomotor ou quadriciclo) por quilometro | 12,82 |
+| 35 | Remoção para o pátio da SMTT de qualquer tipo de veículo até 3.500 quilos - por quilometro | 12,82 |
+| 36 | Remoção para o pátio da SMTT de qualquer tipo de veículo acima de 3.500 quilos - por quilometro | 23,82 |
+| 37 | Permanência no pátio da SMTT de veículo removido - categoria moto táxi, por dia. | 18,32 |
+| 38 | Permanência no pátio da SMTT de veículo removido - categoria táxi, por dia. | 31,13 |
+| 39 | Permanência no pátio da SMTT de veículo removido - categoria transporte escolar, por dia. | 50,76 |
+| 40 | Permanência no pátio da SMTT de veículo removido - categoria transporte coletivo (ônibus, fretamento ou turismo), por dia. | 80,00 |
+| 41 | Permanência no pátio da SMTT de qualquer tipo de veículo (reboque, motocicleta, motoneta, ciclomotor ou quadriciclo) removido por infringência às normas do Código de Trânsito Brasileiro - Lei 9.503/97- por dia. | 18,32 |
+| 42 | Permanência no pátio da SMTT de demais veículo removido por infringência às normas do Código de Trânsito Brasileiro - Lei 9.503/97- por dia. | 31,13 |
+| 43 | Criação de Posto de Moto táxi (PMT) - por vaga autorizada | 15,00 |
+| 44 | Renovação anual cadastro do Posto de Moto táxi (PMT) - por vaga autorizada | 30,08 |
+| 45 | Inclusão de Autorizatário no Posto de Moto táxi (PMT) - por vaga autorizada | 42,64 |
+| 46 | Transferência ou baixa de Autorizatário no Posto de Moto táxi (PMT) - por vaga autorizada | 30,08 |
+| 47 | Alteração de local do Posto de Moto táxi (PMT) - por vaga autorizada | 42,64 |
+| 48 | Criação de Posto de Táxi (PT) - por vaga autorizada | 50,76 |
+| 49 | Renovação anual cadastro do Posto de Táxi (PT) - por vaga autorizada | 35,81 |
+| 50 | Inclusão de Permissionário no Posto de Táxi (PT) - por vaga autorizada | 50,76 |
+| 51 | Transferência ou baixa de Permissionário no Posto de Taxi (PT) - por vaga autorizada | 35,81 |
+| 52 | Alteração do local do Posto de Taxi (PT) - por vaga autorizada | 50,76 |
+| 53 | Taxa Expediente | 19,02 |
+| 54 | Autorização anual para aplicação de película publicidade no para-brisa traseiro - categoria taxi | 288,00 |
+| 55 | Fornecimento de cópia reprográfica de processo administrativo - por página | 0,25 |
+| 56 | Taxa Infrações Lei Promulgada nº 248/13 (Lei de Táxi) | 1,00 |
+
+[nota da transcrição: mantidas as grafias do original "taxi" (também "táxi"), "quilometro" e "demais veículo" (item 42)]
+
+### TABELA II-B - SANÇÕES OPERACIONAIS NO SISTEMA TRANSPORTE COLETIVO LICITADO
+
+| ITEM | DESCRIÇÃO | PARÂMETROS | R$ |
+| --- | --- | --- | --- |
+| 1 / 3395 | Infrações leves na operação –primário | do Item 1.1 ao 1.24 | 75,00 |
+| 2 / 3396 | Infrações leves na operação – reincidente | do Item 1.1 ao 1.24 | 150,00 |
+| 3 / 3397 | Infrações leves na operação sistema bilhetagem - primário | do Item 1.25.1 ao 1.25.2 | 75,00 |
+| 4 / 3398 | Infrações leves na operação sistema bilhetagem- reincidente | do Item 1.25.1 ao 1.25.2 | 150,00 |
+| 5 / 3399 | Infrações médias na operação-primário | do Item 1.26 ao 1.56 | 150,00 |
+| 6 / 3400 | Infrações médias na operação- reincidente | do Item 1.26 ao 1.56 | 300,00 |
+| 7 / 3401 | Infrações médias na operação sistema bilhetagem-primário | do Item 1.57.1 ao 1.57.8 | 150,00 |
+| 8 / 3402 | Infrações medias na operação sistema bilhetagem- reincidente | do Item 1.57.1 ao 1.57.8 | 300,00 |
+| 9 / 3403 | Infrações graves na operação-primário | do Item 1.58 a 1.118 | 300,00 |
+| 10 / 3404 | Infrações graves na operação- reincidente | do Item 1.58 a 1.118 | 600,00 |
+| 11 / 3405 | Infrações graves na operação sistema bilhetagem-primário | do Item 1.119.1 ao 1.119.17 | 300,00 |
+| 12 / 3406 | Infrações graves na operação sistema bilhetagem- reincidente | do Item 1.119.1 ao 1.119.17 | 600,00 |
+| 13 / 3407 | Infraçõesgravíssimas na operação -primário | do Item 1.120 ao 1.146 | 600,00 |
+| 14 / 3408 | Infraçõesgravíssimas na operação - reincidente | do Item 1.120 ao 1.146 | 1.200,00 |
+| 15 / 3409 | Infrações gravíssimas na operaçãosistema de bilhetagem –primário | do Item 1.147.1 ao 1.147.11 | 600,00 |
+| 16 / 3410 | Infrações gravíssimas na operação sistema bilhetagem- reincidente | do Item 1.147.1 ao 1.147.11 | 1.200,00 |
+| 17 / 3411 | Exploração de transporte clandestino | Art. 119-A da Lei Complementar nº 3.430/96 | 1.200,00 |
+| 18 / 3412 | Exploração de transporte irregular | Art. 119-A da Lei Complementar nº 3.430/96 | 3.200,00 |
+| 19 | Multas previstas no Contrato de Concessão - Concorrência Pública nº 004/2016 | Clausula 13 – Das Infrações e Penalidades | (aberto) |
+
+[nota da transcrição: a coluna ITEM traz dois números, um sobre o outro; aqui estão separados por barra]
+
+[nota da transcrição: mantidas as grafias do original "medias", "Infraçõesgravíssimas", "operaçãosistema" e "Clausula"]
+
+### TABELA II-C - TABELA PARA COBRANÇA DAS TAXAS DE SERVIÇOS DIVERSOS
+
+| ITEM | DESCRIÇÃO SERVIÇOS ÁREA TRÂNSITO | R$ |
+| --- | --- | --- |
+| 1 | Permissão para interdição de vias e ruas (atividade lucrativa) por hora | 200,00 |
+| 2 | Permissão para interdição de vias e ruas (outras atividades) por hora | 45,81 |
+| 3 | Emissão da Certidão Inicial das Diretrizes de Obra - categoria empreendimento residencial - até 30 vagas | 613,77 |
+| 4 | Emissão da Certidão Inicial das Diretrizes de Obra - categoria empreendimento residencial - de 31 até 100 vagas | 916,08 |
+| 5 | Emissão da Certidão Inicial das Diretrizes de Obra - categoria empreendimento residencial - acima de 101 vagas | 1.367,29 |
+| 6 | Emissão da Certidão Inicial das Diretrizes de Obra - categoria empreendimento industrial - até 30 vagas | 613,77 |
+| 7 | Emissão da Certidão Inicial das Diretrizes de Obra - categoria empreendimento industrial - de 31 até 100 vagas | 916,08 |
+| 8 | Emissão da Certidão Inicial das Diretrizes de Obra - categoria empreendimento industrial - acima de 101 vagas | 1.367,29 |
+| 9 | Emissão da Certidão Inicial das Diretrizes de Obra - categoria empreendimento comercial -até 30 vagas | 750,00 |
+| 10 | Emissão da Certidão Inicial das Diretrizes de Obra - categoria empreendimento comercial -de 31 até 100 vagas | 916,08 |
+| 11 | Emissão da Certidão Inicial das Diretrizes de Obra - categoria empreendimento comercial- de 101 até 500 vagas | 1.367,29 |
+| 12 | Emissão da Certidão Inicial das Diretrizes de Obra - categoria empreendimento comercial- acima de 501 vagas | 2.040,74 |
+| 13 | Renovação da Certidão Inicial das Diretrizes de Obra - categoria empreendimento residencial - até 30 vagas | 750,00 |
+| 14 | Renovação da Certidão Inicial das Diretrizes de Obra - categoria empreendimento residencial - de 31 até 100 vagas | 916,08 |
+| 15 | Renovação da Certidão Inicial das Diretrizes de Obra - categoria empreendimento residencial - acima de 101 vagas | 1.367,29 |
+| 16 | Renovação da Certidão Inicial das Diretrizes de Obra - categoria empreendimento industrial - até 30 vagas | 613,77 |
+| 17 | Renovação da Certidão Inicial das Diretrizes de Obra - categoria empreendimento industrial - de 31 até 100 vagas | 916,08 |
+| 18 | Renovação da Certidão Inicial das Diretrizes de Obra - categoria empreendimento industrial - acima de 101 vagas | 1.367,29 |
+| 19 | Renovação da Certidão Inicial das Diretrizes de Obra - categoria empreendimento comercial -até 30 vagas | 613,77 |
+| 20 | Renovação da Certidão Inicial das Diretrizes de Obra - categoria empreendimento comercial -de 31 até 100 vagas | 916,08 |
+| 21 | Renovação da Certidão Inicial das Diretrizes de Obra - categoria empreendimento comercial- de 101 até 500 vagas | 1.367,29 |
+| 22 | Renovação da Certidão Inicial das Diretrizes de Obra - categoria empreendimento comercial- acima de 501 vagas | 2.040,74 |
+| 23 | Emissão da Certidão de Cumprimento das Diretrizes de Obra empreendimento residencial - até 30 vagas | 1.500,00 |
+| 24 | Emissão da Certidão de Cumprimento das Diretrizes de Obra empreendimento residencial - de 31 até 100 vagas | 1.832,16 |
+| 25 | Emissão da Certidão de Cumprimento das Diretrizes de Obra empreendimento residencial - acima de 101 vagas | 2.734,58 |
+| 26 | Emissão da Certidão de Cumprimento das Diretrizes de Obra - categoria empreendimento industrial - até 30 vagas | 1.227,54 |
+| 27 | Emissão da Certidão de Cumprimento das Diretrizes de Obra - categoria empreendimento industrial - de 31 até 100 vagas | 1.832,16 |
+| 28 | Emissão da Certidão de Cumprimento das Diretrizes de Obra - categoria empreendimento industrial - acima 101 vagas | 2.734,58 |
+| 29 | Emissão da Certidão de Cumprimento das Diretrizes de Obra - categoria empreendimento comercial -até 30 vagas | 1.227,54 |
+| 30 | Emissão da Certidão de Cumprimento das Diretrizes de Obra - categoria empreendimento comercial -de 31 até 100 vagas | 1.832,16 |
+| 31 | Emissão da Certidão de Cumprimento das Diretrizes de Obra - categoria empreendimento comercial -de 101 até 500 vagas | 2.734,58 |
+| 32 | Emissão da Certidão de Cumprimento das Diretrizes de Obra - categoria empreendimento comercial -acima de 500 vagas | 4.081,49 |
+| 33 | Permissão mensal para desenvolver atividade comercial permanente em estacionamento da via publica | 204,59 |
+| 34 | Autorização especial para serviços de apoio/monitoramento na realização de shows/eventos (lucrativos) - por hora | 1.200,00 |
+| 35 | Permissão especial para desenvolver atividade comercial esporádica em estacionamento da via pública - por hora | 68,72 |
+| 36 | Taxa de ocupação da via pública para instalação de container de rejeitos de construção - por unidade/mês | 200,00 |
+| 37 | Serviço de acompanhamento no translado nas vias públicas de cargas de grande porte ou de comboios por quilometro | 35,73 |
+| 38 | Emissão de Boletim de Ocorrências de Acidente de Trânsito (BOAT) em caso de colisão/acidente | 40,00 |
+| 39 | Emissão de 2a. via do Boletim de ocorrência de Acidente de Trânsito (BOAT) em caso de colisão/acidente | 20,00 |
+
+[nota da transcrição: mantidas as grafias do original "publica" (item 33), "acima 101 vagas" (item 28) e "quilometro"]
+
+### TABELA III - TABELA PARA COBRANÇA DA TAXA DE EXPEDIENTE E SERVIÇOS DIVERSOS
+
+| ITEM | ESPECIFICAÇÃO | R$ |
+| --- | --- | --- |
+| 1 | Requerimento de qualquer natureza | |
+| 1.1 | Alvará | 20,00 |
+| 1.2 | Habite-se | 20,00 |
+| 1.3 | Inscrição no cadastro de fornecedores | 65,00 |
+| 2 | Fornecimento de cópias de plantas, por unidade | 31,00 |
+| 3 | Depósito de móveis e mercadorias apreendidos, por dia | 16,00 |
+| 4 | Depósito de semoventes | |
+| 4.1 | Animais de produção, passeio, reprodução, por animal / dia | 36,00 |
+| 4.2 | Animais de tração, por animal / dia | 36,00 |
+| 5 | Taxa de apreensão de animal | |
+| 5.1 | Animais de produção, passeio, reprodução, por animal / dia | 40,00 |
+| 5.2 | Animais de tração, por animal / dia | 40,00 |
+| 6 | Outros serviços não especificados | 13,00 |
+
+### TABELA IV - TABELA PARA PUBLICAÇÕES NO DIÁRIO OFICIAL DO MUNICÍPIO
+
+| ITEM | NOMENCLATURA | R$ |
+| --- | --- | --- |
+| | I – PUBLICAÇÕES -POR COLUNA DE 1 cm x 9 cm | |
+| 1 | Terceiros | 36,00 |
+| 2 | Executivo | 36,00 |
+| 3 | Legislativo | 36,00 |
+| | II - ASSINATURA SEMESTRAL DO DIÁRIO OFICIAL DO MUNICÍPIO | |
+| 4 | Balcão | 195,00 |
+| 5 | Via postal | 275,00 |
+| 6 | Exemplar do dia | 4,00 |
+| 7 | Exemplar atrasado - Por exercício decorrido | 5,00 |
+
+### TABELA V - TABELA PARA COBRANÇA DE SERVIÇOS DIVERSOS RELACIONADOS COM CEMITÉRIOS PÚBLICOS
+
+| ITEM | ESPECIFICAÇÃO | |
+| --- | --- | --- |
+| A | CEMITÉRIO DE SÃO PANTALEÃO: | |
+| 1 | Taxa de Conservação, por ano: | |
+| 1.1. | Da 1ª à 16ª seção | 95,00 |
+| 2 | Taxa de Aquisição do terreno: | |
+| 2.1. | Da 1ª à 6ª seção | 3.170,00 |
+| 2.2. | Da 7ª à 12ª seção | 2.395,00 |
+| 2.3 | Da 13ª a 16ª seção | 1.965,00 |
+| B | DEMAIS CEMITÉRIOS: | |
+| 1 | Taxa de Conservação, por ano. | 95,00 |
+| 2 | Taxa de Aquisição do Terreno | 1.965,00 |
+| C | OUTRAS TAXAS: | |
+| 1 | Taxa de Sepultamento no Chão: | 75,00 |
+| 2 | Taxa de recondução (Chão) | 80,00 |
+| 3 | Taxa de Sepultamento em Carneira: | 130,00 |
+| 4 | Taxa de recondução (Carneira) | 140,00 |
+| 5 | Taxa de exumação | 985,00 |
+| 6 | Taxa de construção | 75,00 |
+| 7 | Taxa de remoção | 140,00 |
+| 8 | Taxa de transferência de titularidade | 30% do valor do terreno |
+| 9 | Declaração, óbitos e termo de perpetuidade a partir de 2012 | 90,00 |
+| 10 | 2ª via de termos e óbitos anteriores a 2012 | 120,00 |
+| 11 | Transferência para herdeiros | 165,00 |
+| 12 | Transferências para terceiros | 30% do valor da Tabela de Compra. |
+
+[nota da transcrição: a coluna dos valores não tem título no original; nas demais tabelas, os valores estão em R$]
+
+### TABELA VI-A - TAXA DE SERVIÇOS DE PRODUÇÃO E ABASTECIMENTO
+
+| ITEM | DESCRIÇÃO | PORTE DO MERCADO | Valor por m2/mês em R$ |
+| --- | --- | --- | --- |
+| 1 | BoxFrango | Grande | 37,00 |
+| 2 | BoxFrango | Médio | 33,00 |
+| 3 | BoxFrango | Pequeno | 29,00 |
+| 4 | BoxBazar | Grande | 37,00 |
+| 5 | BoxBazar | Médio | 33,00 |
+| 6 | BoxBazar | Pequeno | 29,00 |
+| 7 | BoxSuíno | Grande | 37,00 |
+| 8 | BoxSuíno | Médio | 33,00 |
+| 9 | BoxSuíno | Pequeno | 29,00 |
+| 10 | BoxVíscera | Grande | 37,00 |
+| 11 | BoxVíscera | Médio | 33,00 |
+| 12 | BoxVíscera | Pequeno | 29,00 |
+| 13 | BoxMercearia | Grande | 40,00 |
+| 14 | BoxMercearia | Médio | 36,00 |
+| 15 | BoxMercearia | Pequeno | 32,00 |
+| 16 | BoxLanchonete | Grande | 40,00 |
+| 17 | BoxLanchonete | Médio | 36,00 |
+| 18 | BoxLanchonete | Pequeno | 32,00 |
+| 19 | BoxBovino | Grande | 37,00 |
+| 20 | BoxBovino | Médio | 33,00 |
+| 21 | BoxBovino | Pequeno | 29,00 |
+| 22 | BoxPescado | Grande | 40,00 |
+| 23 | BoxPescado | Médio | 36,00 |
+| 24 | BoxPescado | Pequeno | 32,00 |
+| | DESCRIÇÃO | PORTE | VALOR MENSAL |
+| 25 | Bancas | Grande | 120,00 |
+| 26 | Bancas | Médio | 90,00 |
+| 27 | Bancas | Pequeno | 80,00 |
+| | DESCRIÇÃO | | VALOR POR EVENTO |
+| 28 | Taxa Administrativa Cadastro – por evento | | 380,00 |
+| 29 | Taxa Administrativa Transferência – por evento | | 380,00 |
+
+[nota da transcrição: no original, "Box" e o nome do produto aparecem sem espaço, como "BoxFrango"]
+
+### TABELA VI-B - Taxa de Serviços de Produção e Abastecimento - TABELA DE PORTES DE MERCADOS
+
+| ITEM | MERCADOS DE GRANDE PORTE - Acima de 200 Permissionários |
+| --- | --- |
+| 1 | Anjo da Guarda |
+| 2 | Central |
+| 3 | João Paulo |
+| 4 | Cohab |
+| 5 | Liberdade |
+| 6 | Fátima |
+| | MERCADOS DE MÉDIO PORTE - 100 a 200 Permissionários |
+| 7 | Vila Embratel |
+| 8 | Bom Jesus |
+| 9 | São Francisco |
+| 10 | Anil |
+| 11 | Jardim Primavera |
+| 12 | Ipem São Cristóvão |
+| 13 | PraiaGrande |
+| | MERCADOS DE PEQUENO PORTE - Menos de 100 Permissionários |
+| 14 | Vila Bacanga |
+| 15 | Vila Isabel |
+| 16 | Macaúba |
+| 17 | Santo Antonio |
+| 18 | Cruzeiro do Anil |
+| 19 | Olho d'água |
+| 20 | Forquilha |
+| 21 | Tirirical |
+| 22 | Angelim |
+| 23 | Coroadinho |
+| 24 | Santa Cruz |
+| 25 | Vicente Fialho |
+| 26 | Vila Palmeira |
+| 27 | Monte Castelo |
+| 28 | Turu |
+| 29 | Estiva |
+
+[nota da transcrição: mantidas as grafias do original "PraiaGrande" e "Santo Antonio"]
+
+### TABELA VI-C - TAXA DO SERVIÇO DE INSPEÇÃO MUNICIPAL
+
+| ITEM | DISCRIMINAÇÃO | R$ |
+| --- | --- | --- |
+| 1 | Aves, por lote de 50 unidades | 40,00 |
+| 2 | Suínos, caprinos e ovinos, por lote de 100 unidades | 37,00 |
+| 3 | Bovinos e bubalinos, por lote 100 unidades | 110,00 |
+| 4 | Fabricação de embutidos, por lote de 200kg | 53,00 |
+| 5 | Produção de leite, por lote 200L | 25,00 |
+| 6 | Produtos Lácteos, por lote de 200kg | 25,00 |
+
+### TABELA VI-D - TAXA DO SERVIÇO DE INSPEÇÃO MUNICIPAL
+
+| ITEM | DISCRIMINAÇÃO | R$/Ano |
+| --- | --- | --- |
+| 1 | Registro de estabelecimento | 100,00 |
+| 2 | Alteração de registro de estabelecimento | 40,00 |
+| 3 | Vistoria de Terreno | 50,00 |
+| 4 | Análise de projeto de construção | 50,00 |
+| 5 | Vistoria prévia de estabelecimento | 50,00 |
+| 6 | Vistoria final de estabelecimento | 50,00 |
+| 7 | Vistoria para renovação de registro | 50,00 |
+| 8 | Vistoria para ampliação, remodelagem ou reconstrução | 50,00 |
+| 9 | Registro de rótulos | 30,00 |
+
+### TABELA VII - TABELA PARA COBRANÇA DA TAXA DE LICENÇA E VERIFICAÇÃO FISCAL PARA LOCALIZAÇÃO E FUNCIONAMENTO
+
+| ITEM | ESPECIFICAÇÃO | R$ |
+| --- | --- | --- |
+| 1 | Bancos, instituições financeiras, agentes ou representantes de entidades vinculadas ao sistema financeiro. | 7.850,00 |
+| 2 | Postos bancários para pagamento e/ou recebimento. | 935,00 |
+| 3 | Bancos 24 Horas - caixas eletrônicos | 935,00 |
+| 4 | Concessionárias ou permissionárias de serviços públicos em geral | 7.735,00 |
+| 5 | Postos de concessionárias de serviços públicos em geral | 935,00 |
+| 6 | Planos de saúde e/ou previdência | 1.745,00 |
+| 7 | Concessionárias de venda de veículos em geral | 1.110,00 |
+| 8 | Comércio de veículos automotores | 800,00 |
+| 9 | Comércio atacadista, distribuidora em geral, armazéns ou lojas de tecidos e eletrodomésticos | 1.110,00 |
+| 10 | Estabelecimento de ensino regular (por sala de aula) | 50,00 |
+| 11 | Hotéis: | |
+| 11.1 | Populares | 325,00 |
+| 11.2 | Até 3 estrelas | 1.075,00 |
+| 11.3 | 04 e 05 estrelas | 1.515,00 |
+| 12 | Motéis, pousadas e boates | 615,00 |
+| 13 | Estabelecimentos hospitalares, clínicas com internações | 1.745,00 |
+| 14 | Laboratórios de análises clínicas em geral, clínicas sem internações. | 760,00 |
+| 15 | Posto de coleta de exame laboratorial | 320,00 |
+| 16 | Vigilância e transporte de valores | 1.075,00 |
+| 17 | Assessorias, consultorias e projetos técnicos em geral | 615,00 |
+| 18 | Propaganda, publicidade, produtoras e/ou gravadoras de áudio e vídeo. | 615,00 |
+| 19 | Indústria de construção civil, demais serviços de engenharia: | |
+| 19.1 | Pequeno porte | 325,00 |
+| 19.2 | Médio porte | 615,00 |
+| 19.3 | Grande porte | 930,00 |
+| 20 | Indústria em geral e gráficas: | |
+| 20.1 | Pequeno porte | 325,00 |
+| 20.2 | Médio porte | 615,00 |
+| 20.3 | Grande porte | 930,00 |
+| 21 | Lojas de shopping | 600,00 |
+| 22 | Empresas de transportes urbanos e interurbanos, terrestres, marítimos e aéreos, ferroviários, de carga, e rebocadores em geral, não classificados como concessionárias ou permissionárias de serviços públicos | 2.010,00 |
+| 23 | Profissionais autônomos: | |
+| 23.1 | Com curso superior | 190,00 |
+| 23.2 | Com curso médio | 90,00 |
+| 23.3 | Outros | 45,00 |
+| 24 | Demais Atividades | |
+| 24.1 | Pequeno porte | 325,00 |
+| 24.2 | Médio porte | 615,00 |
+| 24.3 | Grande porte | 930,00 |
+| 25 | Cursos preparatórios | 615,00 |
+| 26 | Informática em geral | 580,00 |
+| 27 | Postos de abastecimento de veículos | 1.080,00 |
+| 28 | Seguradoras | 760,00 |
+| 29 | Supermercados | 1.165,00 |
+| 30 | Lojas de departamentos | 1.165,00 |
+| 31 | Corretores de títulos e valores | 1.110,00 |
+| 32 | Microempresa | 20,00 |
+| 33 | Motoristas, quitanda, bancas de legumes, verduras e demais produtos de feiras e mercados, carvão e lenha, cadeira de engraxates, eventual e ambulantes, bancas de artesãos e outros assemelhados. | Isento |
+
+### TABELA VIII - TABELA PARA COBRANÇA DA TAXA DE LICENÇA PARA VEICULAÇÃO DE PUBLICIDADE EM GERAL
+
+| ITEM | ESPÉCIE DE PUBLICIDADE | R$ |
+| --- | --- | --- |
+| I | PUBLICIDADE INTERNA | |
+| 1 | Placas, letreiros, outdoor, painel, balão (ou infláveis), porta faixas, toldos, barracas em geral, bancas de jornal, abrigos de coletivos, gradil de proteção e orientação, veículos, muros, tapumes, telas e similares. m²/ano. | 22,00 |
+| II | PUBLICIDADE EXTERNA | |
+| 1 | Placas, letreiros, outdoor, painel, balão (ou infláveis), faixa rebocada por avião, porta faixas, toldos, veículos, muros, tapumes, telas e similares. m²/ano. | 22,00 |
+| III | PUBLICIDADE DE Grande PORTE ESPECIAL | |
+| 1 | Led, relógios, termômetros, front light, backlight e similares. m²/ ano. | 40,00 |
+| 2 | Publicidade em eventos esportivos em estádios, ginásios, arenas e similares, até 300m², por dia. | 400,00 |
+| 3 | Publicidade em eventos culturais, artísticos e similares até 300m², por dia. | 200,00 |
+
+### TABELA IX - SEMURH BLITZ - TAXA DE LICENÇA RELATIVA À OCUPAÇÃO DE TERRENOS, VIAS E LOGRADOUROS PÚBLICOS
+
+| ITEM | ESPECIFICAÇÕES | R$ |
+| --- | --- | --- |
+| 1 | Veículos | |
+| 1.1 | Carros de passeio por mês | 120,00 |
+| 1.2 | Caminhões ou ônibus por mês | 250,00 |
+| 1.3 | Utilitários por mês | 250,00 |
+| 1.4 | Reboques por mês | 350,00 |
+| 2 | Ocupações diversas (carros de cachorro-quente, pipoca, picolé, sorvete, tabuleiro de bombons e similares) por mês | 50,00 |
+| 3 | Ocupações diversas em eventos especiais com área de até 4 m² por dia (barracas e similares) | 50,00 |
+| 4 | Trailer, similares (ex.: barracas de fibra), ou veículos motorizados destinados ao comércio ambulante, por ponto de venda/mês. | |
+| 4.1 | Pequeno porte | 40,00 |
+| 4.2 | Médio porte | 80,00 |
+| 4.3 | Grande porte | 130,00 |
+| 5 | Equipamento sonoro, por qualquer meio, por dia. | 75,00 |
+| 6 | Stands de vendas (moveis e fixo) por dia | 120,00 |
+| 7 | Barracas, quiosques, churrasquinho, venda de coco, cachorro quente, por mês. | 38,00 |
+| 8 | Barracas, quiosques, churrasquinho, venda de coco, cachorro quente, por ano. | 450,00 |
+| 9 | Ocupações diversas, balões infláveis, trios e bandas. | 75,00 |
+| 10 | Trailer, (similares, veículos – com. informal, barraca, trailer - comidas), por mês. | 50,00 |
+| 11 | Trailer, similares, (veículos – com. informal, barraca, trailer - comidas), por ano. | 450,00 |
+| 12 | Liberação de praças, quadras e outros espaços públicos, com fins lucrativos, para realização de eventos temporários, por m2/dia | 2,50 |
+| 12.1 | Liberação de praças, quadras e outros espaços públicos, com fins lucrativos, para realização de eventos permanentes, por m2/dia. | 1,00 |
+| 12.2 | Liberação de praças, quadras e outros espaços públicos, com fins lucrativos, para realização de eventos permanentes de atividades físicas, por m2/dia. | 0,50 |
+| 12.3 | Liberação de praças, quadras e outros espaços públicos, sem fins lucrativos e de interesse público, para realização de eventos. | ISENTO |
+| 13 | Vistoria de imóvel para constatação que está em condições de funcionamento. | 250,00 |
+| 14 | Taxa de licença de eventos | |
+| 14.1 | Área pública, por m² | 0,65 |
+| 14.2 | Palco, arquibancadas e similares, dimensões 4x4m, por dia | 450,00 |
+| 14.3 | Stands, toldos e similares, barracas, dimensões 4x2m, por dia/unidade | 100,00 |
+| 14.4 | Stands, toldos e similares, barracas, dimensões 4x3m, por dia/unidade | 120,00 |
+| 15 | Logística de apoio a blitz, em eventos | |
+| 15.1 | Análise técnica | 120,00 |
+| 15.2 | Apoio para eventos até 1.000(mil) pessoas, com duração de 4(quatro) horas | 400,00 |
+| 15.3 | Apoio para eventos acima de 1.000(mil) até 5.000(cinco) mil pessoas, com duração de 4(quatro) horas | 700,00 |
+| 15.4 | Apoio para eventos acima de 5.000(cinco) mil pessoas, com duração de 4(quatro) horas | 1.300,00 |
+
+[nota da transcrição: mantida a grafia do original "moveis" (item 6)]
+
+### TABELA X - TABELA PARA COBRANÇA DA TAXA DE LICENÇA PARA ARRUAMENTO, EXECUÇÃO DE OBRAS E LOTEAMENTOS
+
+| ITEM | ESPECIFICAÇÃO | R$ |
+| --- | --- | --- |
+| 1. | Expedição de Alvará de Construção, mediante aprovação de projeto arquitetônico relativo a edificações, por m² de área de piso: | |
+| 1.1 | Edificações Residenciais Transportáveis de Caráter Permanente até 60,00m² | 1,60 |
+| 1.2 | Edificações Residenciais Transportáveis de Caráter Permanente maiores que 60,00m² e até 250,00m² | 1,80 |
+| 1.3 | Edificações Residenciais Transportáveis de Caráter Permanente maiores que 250,00m² e até 500,00m² | 2,10 |
+| 1.4 | Edificações Residenciais Transportáveis de Caráter Permanente maiores que 500,00m² e até 1.000,00m² | 2,60 |
+| 1.5 | Edificações Residenciais Transportáveis de Caráter Permanente maiores que 1.000,00m² e até 2.500,00m² | 2,90 |
+| 1.6 | Edificações Residenciais Transportáveis de Caráter Permanente maiores que 2.500,00m² | 3,20 |
+| 1.7 | Edificações Residenciais até 60,00m² | 1,60 |
+| 1.8 | Edificações Residenciais maiores que 60,00m² e até 250,00m² | 1,80 |
+| 1.9 | Edificações Residenciais maiores que 250,00m² e até 500,00m² | 2,10 |
+| 1.10 | Edificações Residenciais maiores que 500,00m² e até 1.000,00m² | 2,60 |
+| 1.11 | Edificações Residenciais maiores que 1.000,00m² e até 2.500,00m² | 2,90 |
+| 1.12 | Edificações Residenciais maiores que 2.500,00m² | 3,20 |
+| 1.13 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais Transportáveis de Caráter Permanente até 250,00m² | 2,60 |
+| 1.14 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais Transportáveis de Caráter Permanente maiores que 250,00m² e até 750,00m² | 2,90 |
+| 1.15 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais Transportáveis de Caráter Permanente maiores que 750,00m² e até 1.500,00m² | 3,20 |
+| 1.16 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais Transportáveis de Caráter Permanente maiores que 1.500,00m² e até 2.500,00m² | 3,40 |
+| 1.17 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais Transportáveis de Caráter Permanente maiores que 2.500,00m² e até 5.000,00m² | 3,60 |
+| 1.18 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais Transportáveis de Caráter Permanente maiores que 5.000,00m² | 4,10 |
+| 1.19 | Edificações Transportáveis de Caráter Transitório (Para fins de depósitos, almoxarifados, stand etc.) | 1,60 |
+| 1.20 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais até 250,00m² | 2,60 |
+| 1.21 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais maiores que 250,00m² e até 750,00m² | 2,90 |
+| 1.22 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais maiores que 750,00m² e até 1.500,00m² | 3,20 |
+| 1.23 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais maiores que 1.500,00m² e até 2.500,00m² | 3,40 |
+| 1.24 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais maiores que 2.500,00m² e até 5.000,00m² | 3,60 |
+| 1.25 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais Transportáveis de Caráter Permanente maiores que 5.000,00m² | 4,10 |
+| 1.26 | Edificações de Uso Misto até 250,00m² | 2,60 |
+| 1.27 | Edificações de Uso Misto maiores que 250,00m² e até 750,00m² | 2,90 |
+| 1.28 | Edificações de Uso Misto maiores que 750,00m² e até 1.500,00m² | 3,20 |
+| 1.29 | Edificações de Uso Misto maiores que 1.500,00m² e até 2.500,00m² | 3,40 |
+| 1.30 | Edificações de Uso Misto maiores que 2.500,00m² e até 5.000,00m² | 3,60 |
+| 1.31 | Edificações de Uso Misto maiores que 5.000,00m² | 4,10 |
+| 2 | Reconstrução, alteração, reforma com acréscimo de área, por m2 de área de piso. | 2,60 |
+| 3 | Reconstrução, alteração, reforma sem acréscimo de área, por m2 de área de piso. | 0,60 |
+| 4 | Acréscimo de obra, por m2. | 2,10 |
+| 5 | Demolição de prédios, por m2 de área de piso a ser demolido. | 4,10 |
+| 6 | Colocação de tapume, por m2 de tapume. | 2,10 |
+| 7 | Terraplenagem e movimentos de terra em geral, por m2: | |
+| 7.1 | até 10.000 m2 em loteamento | 1,10 |
+| 7.2 | maior que 10.000 m2 em loteamento | 1,60 |
+| 7.3 | ate 10.000 m2 em vias | 1,60 |
+| 7.4 | maior que 10.000 m2 em vias | 2,10 |
+| 7.5 | em lotes de até 10.000 m² sem parcelamento de solo | 1,10 |
+| 7.6 | em lotes maiores que 10.000 m² sem parcelamento de solo | 1,60 |
+| 8 | Construção de muro nas divisas dos lotes e calçadas | |
+| 9 | Substituição, alteração e reforma de telhados. | |
+| 10 | Taxa de expediente referente a autenticação e recarimbamento de plantas aprovadas (2a via), por prancha. | 22,00 |
+| 11 | Renovação de Alvará de Construção, por m²: | |
+| 11.1 | Edificações tombadas no Centro Histórico e Residenciais - até 100m² | |
+| 11.2 | Edificações Residenciais com até 50% da área construída | 1,60 |
+| 11.3 | Edificações Residenciais com menos de 50% da área construída | 2,60 |
+| 11.4 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais com até 50% da área construída. | 3,20 |
+| 11.5 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais com menos de 50% da área construída. | 4,70 |
+| 12. | Alvará de Loteamento: | |
+| 12.1 | Loteamento sem edificação, por m2 de lotes edificáveis. | 2,60 |
+| 12.2 | Loteamento com edificação, por m2 de edificação. | 1,10 |
+| 13 | Autorização para desmembramento ou remembramento de Terrenos, por m² | 0,60 |
+| 14 | Concessão de habite-se para edificações executadas com projetos aprovados pela Prefeitura, por m2: | |
+| 14.1 | Edificações Residenciais em Geral até 60,00m² | 1,60 |
+| 14.2 | Edificações residenciais em Geral maiores que 60,00m2 e até 250,00m² | 1,80 |
+| 14.3 | Edificações residenciais em Geral maiores que 250,00m2 e até 500,00m² | 2,10 |
+| 14.4 | Edificações residenciais em Geral maiores que 500,00m2 e até 1.000,00m² | 2,60 |
+| 14.5 | Edificações residenciais em Geral maiores que 1.000,00m2 e até 2.500,00m² | 2,90 |
+| 14.6 | Edificações residenciais em Geral maiores que 2.500,00m² | 3,20 |
+| 14.7 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais até 250,00m² | 2,60 |
+| 14.8 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais maiores que 250,00m² e até 750,00m² | 2,90 |
+| 14.9 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais maiores que 750,00m² e até 1.500,00m² | 3,20 |
+| 14.10 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais maiores que 1.500,00m² e até 2.500,00m² | 3,40 |
+| 14.11 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais maiores que 2.500,00m² e até 5.000,00m² | 3,60 |
+| 14.12 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais Transportáveis de Caráter Permanente maiores que 5.000,00m² | 4,10 |
+| 15 | Expedição de habite-se mediante aprovação de levantamento arquitetônico de construções existentes, que não possuam projetos aprovados pela Prefeitura, por m² de piso: | |
+| 15.1 | Área a regulamentar por m² | 10,50 |
+| 15.2 | Levantamento de habite-se até 100m² | 2,10 |
+| 15.3 | Levantamento de habite-se acima de 100m² | 10,50 |
+| 15.4 | Edificações tombadas pelo Patrimônio Histórico Federal e Estadual | |
+| 16 | Construção de drenos, sarjetas, canalização e quaisquer escavações nas vias públicas, por m2: | |
+| 16.1 | Em logradouros com pavimento flexível | 2,10 |
+| 16.2 | Em logradouros com pavimento rígido | 1,60 |
+| 16.3 | Em logradouros sem pavimentação | 1,10 |
+| 17 | Colocação ou substituição de bombas combustíveis e lubrificantes, inclusive tanque, por unidade. | 462,00 |
+| 18 | Vistoria e Laudo técnico, por m²: | |
+| 18.1 | Edificações residenciais até 100m2 | 3,60 |
+| 18.2 | Edificações residenciais acima de 100m² | 5,20 |
+| 18.3 | Edificações comerciais e industriais | 6,20 |
+| 19 | Análise prévia de projetos, por evento: | |
+| 19.1 | Edificações Residenciais até 1.000,00m² | 308,00 |
+| 19.2 | Edificações Residenciais acima de 1.000,00m² e até 5.000,00m² | 925,00 |
+| 19.3 | Edificações Residenciais acima de 5.000,00m² | 1.540,00 |
+| 19.4 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais / Residenciais até 10.000,00m² | 1.232,00 |
+| 19.5 | Edificações Comerciais, Industriais, Institucionais e Outras Não Residenciais / Residenciais acima de 10.000,00m² | 1.540,00 |
+| 20 | Revestimento e/ou pintura, por m² | 0,60 |
+| 21 | Demarcação ou redemarcação de lotes, por m² | 1,10 |
+| 22 | Levantamento planialtimétrico da área, por m² | 1,10 |
+| 23 | Avaliação de imóvel: | |
+| 23.1 | Avaliação de imóveis até 100,00m² | 308,00 |
+| 23.2 | Avaliação de imóveis acima de 100,00m² e até 500,00m² | 625,00 |
+| 23.3 | Avaliação de imóveis acima de 500,00m² | 1.232,00 |
+| 24 | Numeração de prédio, por unidade. | 52,00 |
+| 25 | Alinhamento, por metro linear. | 10,50 |
+| 26 | Fiscalização/Multa de edificações, para efeito da regularização de obra feita irregularmente, por m² | 7,70 |
+| 27 | Expedição de Alvará de Construção de Ferrovias, por Km | 1.293,00 |
+| 28 | Autorização para exploração de recursos naturais, por mês | 411,00 |
+| 29 | Renovação de exploração de recursos naturais, por mês | 411,00 |
+| 30 | Desarquivamento de Processos Administrativos em geral | 22,00 |
+| 31 | Emissão de segunda via de alvará de construção ou habite-se | 42,00 |
+| 32 | Retirada ou substituição de responsabilidade técnica | 22,00 |
+| 33 | Expedição de atestado, de declaração em geral ou de segunda via de documentos expedidos em papel comum, por folha. | 22,00 |
+| 34 | Assentamento de posteamento para qualquer uso – por unidade. | 22,00 |
+| 35 | Instalação de máquinas, aparelhos e equipamentos nas vias e logradouros públicos: | |
+| 35.1 | Instalação de máquinas, aparelhos e equipamentos nas vias e logradouros públicos, por unidade. | 411,00 |
+| 35.2 | Instalação de máquinas, aparelhos e equipamentos nas vias e logradouros públicos, para uso e ocupação do solo, por m²/mês. | 67,00 |
+| 36 | Redes de tubulações para fornecimento ou distribuição de esgotos, água, gases, liquidos químicos ou material tóxicos, por metro linear. | 113,00 |
+
+[nota da transcrição: mantida a grafia do original "liquidos" (item 36)]
+
+[nota da transcrição: os itens 8, 9, 11.1 e 15.4 estão sem valor no original]
+
+[nota da transcrição: o item 1.25 repete o texto do item 1.18; pela sequência dos itens 1.20 a 1.24, o original pode ter incluído por engano as palavras "Transportáveis de Caráter Permanente". O mesmo ocorre no item 14.12]
+
+[nota da transcrição: os itens 11.2 e 11.3 (e 11.4 e 11.5) se sobrepõem no original: "com até 50%" e "com menos de 50%"]
+
+[nota da transcrição: mantidas as grafias do original "ate" (item 7.3) e "material tóxicos" (item 36)]
+
+### TABELA XI-A - CONTRIBUIÇÃO PARA O CUSTEIO DO SERVIÇO DE ILUMINAÇÃO PÚBLICA – CIP - VALORES DA CIP POR CLASSE E FAIXA - ALTA E BAIXA TENSÃO - Valores em R$ (Reais)
+
+| Faixa de Consumo (kWh) | Comércio - AT | Comércio - BT | Consumo Próprio - AT | Consumo Próprio - BT | Indústria - AT | Industria - BT | Poder Público - AT | Poder Público - BT | Residencial - AT | Residencial - BT | Serviço Público - AT | Serviço Público - BT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0 - 80 | - | - | - | - | - | - | - | - | - | - | - | - |
+| 81 - 100 | 3,57 | 7,41 | 3,57 | 7,41 | 2,86 | 7,80 | 5,70 | 8,25 | 1,90 | 3,44 | 2,28 | 6,55 |
+| 101 - 150 | 4,94 | 10,28 | 4,94 | 10,28 | 3,95 | 10,82 | 7,90 | 11,45 | 2,63 | 4,77 | 3,17 | 9,08 |
+| 151 - 200 | 6,92 | 14,37 | 6,92 | 14,37 | 5,53 | 15,13 | 11,05 | 16,01 | 3,68 | 6,66 | 4,43 | 12,71 |
+| 201 - 250 | 8,88 | 18,47 | 8,88 | 18,47 | 7,10 | 19,44 | 14,20 | 20,58 | 4,73 | 8,56 | 5,69 | 16,32 |
+| 251 - 300 | 10,85 | 22,56 | 10,85 | 22,56 | 8,68 | 23,76 | 17,35 | 25,14 | 5,78 | 10,46 | 6,95 | 19,94 |
+| 301 - 350 | 12,83 | 26,65 | 12,83 | 26,65 | 10,25 | 28,07 | 20,50 | 29,70 | 6,83 | 12,37 | 8,19 | 23,57 |
+| 351 - 400 | 14,79 | 30,75 | 14,79 | 30,75 | 11,83 | 32,39 | 23,64 | 34,27 | 7,88 | 14,27 | 9,45 | 27,18 |
+| 401 - 450 | 16,76 | 34,84 | 16,76 | 34,84 | 13,40 | 36,70 | 26,79 | 38,83 | 8,94 | 16,17 | 10,71 | 30,80 |
+| 451 - 500 | 18,72 | 38,93 | 18,72 | 38,93 | 14,99 | 41,00 | 29,94 | 43,40 | 9,99 | 18,07 | 11,97 | 34,41 |
+| 501 - 550 | 20,70 | 43,02 | 20,70 | 43,02 | 16,55 | 45,31 | 33,09 | 47,96 | 11,04 | 19,96 | 13,23 | 38,04 |
+| 551 - 600 | 22,67 | 47,12 | 22,67 | 47,12 | 18,14 | 49,63 | 36,24 | 52,52 | 12,09 | 21,86 | 14,50 | 41,66 |
+| 601 - 650 | 24,63 | 51,21 | 24,63 | 51,21 | 19,71 | 53,94 | 39,40 | 57,08 | 13,14 | 23,76 | 15,76 | 45,27 |
+| 651 - 700 | 26,61 | 55,30 | 26,61 | 55,30 | 21,29 | 58,25 | 42,53 | 61,64 | 14,19 | 25,66 | 17,02 | 48,89 |
+| 701 - 750 | 28,58 | 59,40 | 28,58 | 59,40 | 22,86 | 62,57 | 45,68 | 66,20 | 15,24 | 27,56 | 18,28 | 52,51 |
+| 751 - 800 | 30,54 | 63,49 | 30,54 | 63,49 | 24,44 | 66,88 | 48,84 | 70,77 | 16,29 | 29,46 | 19,54 | 56,13 |
+| 801 - 850 | 32,52 | 67,58 | 32,52 | 67,58 | 26,01 | 71,18 | 51,99 | 75,33 | 17,34 | 31,35 | 20,80 | 59,75 |
+| 851 - 900 | 34,48 | 71,67 | 34,48 | 71,67 | 27,59 | 75,49 | 55,14 | 79,90 | 18,39 | 33,25 | 22,06 | 63,37 |
+| 901 - 950 | 36,46 | 75,77 | 36,46 | 75,77 | 29,16 | 79,81 | 58,29 | 84,46 | 19,44 | 35,16 | 23,32 | 66,99 |
+| 951 - 1000 | 38,43 | 79,86 | 38,43 | 79,86 | 30,74 | 84,12 | 61,43 | 89,03 | 20,49 | 37,06 | 24,58 | 70,60 |
+| 1001 - 1050 | 40,39 | 83,95 | 40,39 | 83,95 | 32,32 | 88,43 | 64,58 | 93,59 | 21,54 | 38,96 | 25,83 | 74,22 |
+| 1051 - 1100 | 42,37 | 88,05 | 42,37 | 88,05 | 33,89 | 92,75 | 67,73 | 98,15 | 22,59 | 40,86 | 27,09 | 77,85 |
+| 1101 - 1150 | 44,34 | 92,14 | 44,34 | 92,14 | 35,47 | 97,06 | 70,88 | 102,71 | 23,64 | 42,76 | 28,35 | 81,46 |
+| 1151 - 1200 | 46,30 | 96,23 | 46,30 | 96,23 | 37,04 | 101,37 | 74,03 | 107,27 | 24,69 | 44,65 | 29,61 | 85,08 |
+| 1201 - 1250 | 48,28 | 100,33 | 48,28 | 100,33 | 38,63 | 105,67 | 77,17 | 111,83 | 25,74 | 46,55 | 30,87 | 88,69 |
+| 1251 - 1300 | 50,25 | 104,42 | 50,25 | 104,42 | 40,19 | 109,99 | 80,32 | 116,39 | 26,79 | 48,45 | 32,13 | 92,32 |
+| 1301 - 1350 | 52,21 | 108,51 | 52,21 | 108,51 | 41,78 | 114,30 | 83,47 | 120,97 | 27,84 | 50,35 | 33,39 | 95,94 |
+| 1351 - 1400 | 54,19 | 112,60 | 54,19 | 112,60 | 43,35 | 118,61 | 86,62 | 125,53 | 28,89 | 52,26 | 34,65 | 99,55 |
+| 1401 - 1450 | 56,15 | 116,70 | 56,15 | 116,70 | 44,93 | 122,93 | 89,77 | 130,09 | 29,94 | 54,16 | 35,91 | 103,18 |
+| 1451 - 1500 | 58,12 | 120,79 | 58,12 | 120,79 | 46,50 | 127,24 | 92,92 | 134,65 | 30,99 | 56,04 | 37,17 | 106,79 |
+| 1501 - 1550 | 60,10 | 124,88 | 60,10 | 124,88 | 48,08 | 131,55 | 96,06 | 139,22 | 32,04 | 57,95 | 38,43 | 110,41 |
+| 1551 - 1600 | 62,06 | 128,98 | 62,06 | 128,98 | 49,65 | 135,87 | 99,21 | 143,78 | 33,09 | 59,85 | 39,69 | 114,04 |
+| 1601 - 1650 | 64,03 | 133,07 | 64,03 | 133,07 | 51,23 | 140,17 | 102,36 | 148,34 | 34,14 | 61,75 | 40,95 | 117,65 |
+| 1651 - 1700 | 66,01 | 137,16 | 66,01 | 137,16 | 52,80 | 144,48 | 105,51 | 152,90 | 35,19 | 63,65 | 42,21 | 121,27 |
+| 1701 - 1750 | 67,97 | 141,26 | 67,97 | 141,26 | 54,38 | 148,79 | 108,66 | 157,46 | 36,24 | 65,55 | 43,46 | 124,88 |
+| 1751 - 1800 | 69,94 | 145,35 | 69,94 | 145,35 | 55,95 | 153,11 | 111,82 | 162,02 | 37,30 | 67,45 | 44,72 | 128,51 |
+| 1801 - 1850 | 71,92 | 149,44 | 71,92 | 149,44 | 57,53 | 157,42 | 114,95 | 166,60 | 38,35 | 69,34 | 45,98 | 132,13 |
+| 1851 - 1900 | 73,88 | 153,53 | 73,88 | 153,53 | 59,10 | 161,73 | 118,10 | 171,16 | 39,40 | 71,24 | 47,24 | 135,74 |
+| 1901 - 1950 | 75,85 | 157,63 | 75,85 | 157,63 | 60,68 | 166,05 | 121,26 | 175,72 | 40,45 | 73,14 | 48,50 | 139,37 |
+| 1951 - 2000 | 77,81 | 161,72 | 77,81 | 161,72 | 62,25 | 170,35 | 124,41 | 180,28 | 41,50 | 75,05 | 49,76 | 142,98 |
+| 2001 - 2050 | 79,79 | 165,81 | 79,79 | 165,81 | 63,83 | 174,66 | 127,56 | 184,84 | 42,55 | 76,95 | 51,02 | 146,60 |
+| 2051 - 2100 | 81,76 | 169,91 | 81,76 | 169,91 | 65,40 | 178,97 | 130,69 | 189,41 | 43,60 | 78,85 | 52,28 | 150,23 |
+| 2101 - 2150 | 83,72 | 174,00 | 83,72 | 174,00 | 66,99 | 183,29 | 133,85 | 193,97 | 44,65 | 80,74 | 53,54 | 153,84 |
+| 2151 - 2200 | 85,70 | 178,09 | 85,70 | 178,09 | 68,55 | 187,60 | 137,00 | 198,53 | 45,70 | 82,64 | 54,80 | 157,46 |
+| 2201 - 2250 | 87,67 | 182,18 | 87,67 | 182,18 | 70,14 | 191,91 | 140,15 | 203,09 | 46,75 | 84,54 | 56,06 | 161,07 |
+| 2251 - 2300 | 89,63 | 186,29 | 89,63 | 186,29 | 71,71 | 196,23 | 143,30 | 207,65 | 47,80 | 86,44 | 57,32 | 164,70 |
+| 2301 - 2350 | 91,61 | 190,38 | 91,61 | 190,38 | 73,29 | 200,54 | 146,45 | 212,23 | 48,85 | 88,34 | 58,58 | 168,32 |
+| 2351 - 2400 | 93,57 | 194,48 | 93,57 | 194,48 | 74,86 | 204,84 | 149,59 | 216,79 | 49,90 | 90,24 | 59,84 | 171,93 |
+| 2401 - 2450 | 95,54 | 198,57 | 95,54 | 198,57 | 76,44 | 209,15 | 152,74 | 221,35 | 50,95 | 92,15 | 61,10 | 175,56 |
+| 2451 - 2500 | 97,52 | 202,66 | 97,52 | 202,66 | 78,01 | 213,47 | 155,89 | 225,91 | 52,00 | 94,03 | 62,35 | 179,17 |
+| 2501 - 2550 | 99,48 | 206,76 | 99,48 | 206,76 | 79,59 | 217,78 | 159,04 | 230,47 | 53,05 | 95,93 | 63,61 | 182,79 |
+| 2551 - 2600 | 101,45 | 210,85 | 101,45 | 210,85 | 81,16 | 222,09 | 162,19 | 235,03 | 54,10 | 97,84 | 64,87 | 186,42 |
+| 2601 - 2650 | 103,43 | 214,94 | 103,43 | 214,94 | 82,74 | 226,41 | 165,34 | 239,60 | 55,15 | 99,74 | 66,13 | 190,03 |
+| 2651 - 2700 | 105,39 | 219,04 | 105,39 | 219,04 | 84,31 | 230,72 | 168,48 | 244,16 | 56,20 | 101,64 | 67,39 | 193,65 |
+| 2701 - 2750 | 107,36 | 223,13 | 107,36 | 223,13 | 85,89 | 235,02 | 171,63 | 248,72 | 57,25 | 103,54 | 68,65 | 197,26 |
+| 2751 - 2800 | 109,34 | 227,22 | 109,34 | 227,22 | 87,46 | 239,33 | 174,78 | 253,28 | 58,30 | 105,44 | 69,91 | 200,89 |
+| 2801 - 2850 | 111,30 | 231,31 | 111,30 | 231,31 | 89,04 | 243,65 | 177,93 | 257,86 | 59,35 | 107,33 | 71,17 | 204,51 |
+| 2851 - 2900 | 113,27 | 235,41 | 113,27 | 235,41 | 90,61 | 247,96 | 181,08 | 262,42 | 60,40 | 109,23 | 72,43 | 208,12 |
+| 2901 - 2950 | 115,23 | 239,50 | 115,23 | 239,50 | 92,19 | 252,27 | 184,24 | 266,98 | 61,45 | 111,13 | 73,69 | 211,75 |
+| 2951 - 3000 | 117,21 | 243,59 | 117,21 | 243,59 | 93,76 | 256,59 | 187,37 | 271,54 | 62,50 | 113,03 | 74,95 | 215,36 |
+| 3001 - 3050 | 119,18 | 247,69 | 119,18 | 247,69 | 95,35 | 260,90 | 190,52 | 276,10 | 63,57 | 114,94 | 76,22 | 218,98 |
+| 3051 - 3100 | 121,14 | 251,78 | 121,14 | 251,78 | 96,91 | 265,22 | 193,68 | 280,66 | 64,62 | 116,84 | 77,48 | 222,60 |
+| 3101 - 3150 | 123,12 | 255,87 | 123,12 | 255,87 | 98,50 | 269,52 | 196,83 | 285,23 | 65,67 | 118,73 | 78,74 | 226,22 |
+| 3151 - 3200 | 125,09 | 259,96 | 125,09 | 259,96 | 100,07 | 273,83 | 199,98 | 289,79 | 66,72 | 120,63 | 79,98 | 229,84 |
+| 3201 - 3250 | 127,05 | 264,06 | 127,05 | 264,06 | 101,65 | 278,14 | 203,11 | 294,35 | 67,77 | 122,53 | 81,24 | 233,45 |
+| 3251 - 3300 | 129,03 | 268,15 | 129,03 | 268,15 | 103,22 | 282,46 | 206,27 | 298,91 | 68,82 | 124,43 | 82,50 | 237,07 |
+| 3301 - 3350 | 130,99 | 272,24 | 130,99 | 272,24 | 104,80 | 286,77 | 209,42 | 303,49 | 69,87 | 126,33 | 83,76 | 240,70 |
+| 3351 - 3400 | 132,96 | 276,34 | 132,96 | 276,34 | 106,37 | 291,08 | 212,57 | 308,05 | 70,92 | 128,23 | 85,02 | 244,31 |
+| 3401 - 3450 | 134,94 | 280,43 | 134,94 | 280,43 | 107,95 | 295,40 | 215,72 | 312,61 | 71,97 | 130,13 | 86,28 | 247,93 |
+| 3451 - 3500 | 136,90 | 284,52 | 136,90 | 284,52 | 109,52 | 299,71 | 218,87 | 317,17 | 73,02 | 132,02 | 87,55 | 251,54 |
+| 3501 - 3550 | 138,87 | 288,62 | 138,87 | 288,62 | 111,10 | 304,01 | 222,01 | 321,73 | 74,07 | 133,92 | 88,81 | 255,17 |
+| 3551 - 3600 | 140,85 | 292,71 | 140,85 | 292,71 | 112,67 | 308,32 | 225,16 | 326,29 | 75,12 | 135,82 | 90,07 | 258,79 |
+| 3601 - 3650 | 142,81 | 296,80 | 142,81 | 296,80 | 114,25 | 312,64 | 228,31 | 330,85 | 76,17 | 137,73 | 91,33 | 262,40 |
+| 3651 - 3700 | 144,78 | 300,89 | 144,78 | 300,89 | 115,82 | 316,95 | 231,46 | 335,42 | 77,22 | 139,63 | 92,59 | 266,03 |
+| 3701 - 3750 | 146,76 | 304,99 | 146,76 | 304,99 | 117,40 | 321,26 | 234,61 | 339,98 | 78,27 | 141,53 | 93,85 | 269,64 |
+| 3751 - 3800 | 148,72 | 309,08 | 148,72 | 309,08 | 118,97 | 325,58 | 237,76 | 344,55 | 79,32 | 143,42 | 95,11 | 273,26 |
+| 3801 - 3850 | 150,69 | 313,17 | 150,69 | 313,17 | 120,56 | 329,89 | 240,90 | 349,11 | 80,37 | 145,32 | 96,37 | 276,89 |
+| 3851 - 3900 | 152,65 | 317,27 | 152,65 | 317,27 | 122,12 | 334,19 | 244,05 | 353,68 | 81,43 | 147,22 | 97,61 | 280,50 |
+| 3901 - 3950 | 154,63 | 321,36 | 154,63 | 321,36 | 123,71 | 338,50 | 247,20 | 358,24 | 82,48 | 149,12 | 98,88 | 284,12 |
+| 3951 - 4000 | 156,60 | 325,45 | 156,60 | 325,45 | 125,27 | 342,82 | 250,35 | 362,80 | 83,53 | 151,02 | 100,14 | 287,73 |
+| 4001 - 4050 | 158,56 | 329,55 | 158,56 | 329,55 | 126,86 | 347,13 | 253,50 | 367,36 | 84,58 | 152,92 | 101,40 | 291,36 |
+| 4051 - 4100 | 160,54 | 333,64 | 160,54 | 333,64 | 128,43 | 351,44 | 256,64 | 371,92 | 85,63 | 154,83 | 102,66 | 294,98 |
+| 4101 - 4150 | 162,51 | 337,73 | 162,51 | 337,73 | 130,01 | 355,76 | 259,79 | 376,48 | 86,68 | 156,71 | 103,92 | 298,59 |
+| 4151 - 4200 | 164,47 | 341,82 | 164,47 | 341,82 | 131,58 | 360,07 | 262,94 | 381,04 | 87,73 | 158,61 | 105,18 | 302,22 |
+| 4201 - 4250 | 166,45 | 345,92 | 166,45 | 345,92 | 133,16 | 364,38 | 266,10 | 385,61 | 88,78 | 160,52 | 106,44 | 305,83 |
+| 4251 - 4300 | 168,42 | 350,01 | 168,42 | 350,01 | 134,73 | 368,68 | 269,25 | 390,18 | 89,83 | 162,42 | 107,70 | 309,45 |
+| 4301 - 4350 | 170,38 | 354,10 | 170,38 | 354,10 | 136,31 | 373,00 | 272,40 | 394,33 | 90,88 | 164,32 | 108,96 | 313,08 |
+| 4351 - 4400 | 172,36 | 358,20 | 172,36 | 358,20 | 137,88 | 377,31 | 275,53 | 399,30 | 91,93 | 166,22 | 110,22 | 316,69 |
+| 4401 - 4450 | 174,32 | 362,29 | 174,32 | 362,29 | 139,46 | 381,62 | 278,69 | 403,87 | 92,98 | 168,12 | 111,48 | 320,31 |
+| 4451 - 4500 | 176,29 | 366,40 | 176,29 | 366,40 | 141,03 | 385,94 | 281,84 | 408,43 | 94,03 | 170,01 | 112,74 | 323,92 |
+| 4501 - 4550 | 178,27 | 370,49 | 178,27 | 370,49 | 142,61 | 390,25 | 284,99 | 412,99 | 95,08 | 171,91 | 114,00 | 327,55 |
+| 4551 - 4600 | 180,23 | 374,58 | 180,23 | 374,58 | 144,18 | 394,56 | 288,14 | 417,55 | 96,13 | 173,81 | 115,25 | 331,17 |
+| 4601 - 4650 | 182,21 | 378,67 | 182,21 | 378,67 | 145,76 | 398,88 | 291,29 | 422,11 | 97,18 | 175,71 | 116,51 | 334,78 |
+| 4651 - 4700 | 184,18 | 382,77 | 184,18 | 382,77 | 147,33 | 403,18 | 294,43 | 426,67 | 98,23 | 177,62 | 117,77 | 338,41 |
+| 4701 - 4750 | 186,14 | 386,86 | 186,14 | 386,86 | 148,92 | 407,49 | 297,58 | 431,24 | 99,28 | 179,52 | 119,03 | 342,02 |
+| 4751 - 4800 | 188,12 | 390,95 | 188,12 | 390,95 | 150,48 | 411,80 | 300,73 | 435,81 | 100,33 | 181,41 | 120,29 | 345,64 |
+| 4801 - 4850 | 190,08 | 395,05 | 190,08 | 395,05 | 152,07 | 416,12 | 303,88 | 440,37 | 101,38 | 183,31 | 121,55 | 349,27 |
+| 4851 - 4900 | 192,05 | 399,14 | 192,05 | 399,14 | 153,63 | 420,43 | 307,03 | 444,93 | 102,43 | 185,21 | 122,81 | 352,88 |
+| 4901 - 4950 | 194,03 | 403,23 | 194,03 | 403,23 | 155,22 | 424,74 | 310,18 | 449,49 | 103,48 | 187,11 | 124,07 | 356,50 |
+| 4951 - 5000 | 195,99 | 407,33 | 195,99 | 407,33 | 156,79 | 429,06 | 313,32 | 454,06 | 104,53 | 189,01 | 125,33 | 360,11 |
+| 5001 - 10000 | 295,45 | 614,03 | 295,45 | 614,03 | 236,36 | 646,78 | 472,33 | 684,49 | 157,57 | 284,93 | 188,93 | 542,87 |
+| 10001 - 15000 | 276,63 | 1.023,36 | 276,63 | 1.023,36 | 262,62 | 1.077,95 | 558,91 | 1.140,78 | 262,62 | 474,87 | 236,17 | 904,76 |
+| 15001 - 20000 | 367,66 | 1.432,69 | 367,66 | 1.432,69 | 179,15 | 1.509,12 | 782,47 | 1.597,07 | 367,66 | 664,80 | 330,62 | 1.266,65 |
+| 20001 - 30000 | 525,23 | 2.046,67 | 525,23 | 2.046,67 | 255,94 | 2.155,87 | 1.117,80 | 2.281,50 | 525,23 | 949,72 | 472,30 | 1.809,49 |
+| 30001 - 40000 | 735,32 | 2.865,33 | 735,32 | 2.865,33 | 358,30 | 3.018,19 | 1.564,92 | 3.194,09 | 735,32 | 1.329,59 | 661,23 | 2.533,28 |
+| 40001 - 50000 | 945,41 | | 945,41 | | 460,68 | | 2.012,03 | | 945,41 | | 850,15 | |
+| 50001 - 60000 | 1.155,48 | | 1.155,48 | | 563,06 | | 2.459,14 | | 1.155,48 | | 1.039,07 | |
+| 60001 - 70000 | 1.365,57 | | 1.365,57 | | 665,42 | | 2.906,25 | | 1.365,57 | | 1.227,99 | |
+| 70001 - 80000 | 1.575,66 | | 1.575,66 | | 767,80 | | 3.353,36 | | 1.575,66 | | 1.416,91 | |
+| 80001 - 90000 | 1.785,75 | | 1.785,75 | | 870,17 | | 3.800,47 | | 1.785,75 | | 1.605,83 | |
+| 90001 - 100000 | 1.995,84 | | 1.995,84 | | 972,54 | | 4.247,59 | | 1.995,84 | | 1.794,75 | |
+| 100001 - 150000 | 2.626,09 | | 2.626,09 | | 1.279,65 | | 5.588,92 | | 2.626,09 | | 2.361,51 | |
+| 150001 - 200000 | 3.676,52 | | 3.676,52 | | 1.791,52 | | 7.824,48 | | 3.676,52 | | 3.306,12 | |
+| 200001 - 250000 | 4.726,97 | | 4.726,97 | | 2.303,37 | | 10.060,03 | | 4.726,97 | | 4.250,71 | |
+| 250001 - 300000 | 5.777,40 | | 5.777,40 | | 2.815,24 | | 12.295,59 | | 5.777,40 | | 5.195,32 | |
+| 300001 - 350000 | 6.827,83 | | 6.827,83 | | 3.327,10 | | 14.531,15 | | 6.827,83 | | 6.139,92 | |
+| 350001 - 400000 | 7.878,26 | | 7.878,26 | | 3.838,97 | | 16.766,72 | | 7.878,26 | | 7.084,53 | |
+| 400001 - 450000 | 8.928,69 | | 8.928,69 | | 4.350,82 | | 19.002,26 | | 8.928,69 | | 8.029,12 | |
+| 450001 - 500000 | 9.979,12 | | 9.979,12 | | 4.862,68 | | 21.237,83 | | 9.979,12 | | 8.973,73 | |
+| 500001 - 550000 | 11.029,57 | | 11.029,57 | | 5.374,54 | | 23.473,39 | | 11.029,57 | | 9.918,33 | |
+| 550001 - 600000 | 12.080,00 | | 12.080,00 | | 5.886,40 | | 25.708,95 | | 12.080,00 | | 10.862,94 | |
+| 600001 - 650000 | 13.130,43 | | 13.130,43 | | 6.398,27 | | 27.944,50 | | 13.130,43 | | 11.807,53 | |
+| 650001 - 700000 | 14.180,86 | | 14.180,86 | | 6.910,12 | | 30.180,06 | | 14.180,86 | | 12.752,14 | |
+| 700001 - 750000 | 15.231,29 | | 15.231,29 | | 7.421,99 | | 32.415,62 | | 15.231,29 | | 13.696,74 | |
+| 750001 - 800000 | 16.281,72 | | 16.281,72 | | 7.933,85 | | 34.651,19 | | 16.281,72 | | 14.641,35 | |
+| 800001 - 850000 | 17.332,17 | | 17.332,17 | | 8.445,70 | | 36.886,73 | | 17.332,17 | | 15.585,94 | |
+| 850001 - 900000 | 18.382,60 | | 18.382,60 | | 8.957,57 | | 39.122,30 | | 18.382,60 | | 16.530,55 | |
+| 900001 - 950000 | 19.433,03 | | 19.433,03 | | 9.469,42 | | 41.357,86 | | 19.433,03 | | 17.475,14 | |
+| 950001 - 1000000 | 20.483,46 | | 20.483,46 | | 9.981,29 | | 43.593,42 | | 20.483,46 | | 18.419,75 | |
+| 1000001 - 1050000 | 21.533,89 | | 21.533,89 | | 10.493,15 | | 45.828,97 | | 21.533,89 | | 19.364,35 | |
+| 1050001 - 1100000 | 22.584,32 | | 22.584,32 | | 11.005,00 | | 48.064,53 | | 22.584,32 | | 20.308,96 | |
+| 1100001 - 1150000 | 23.634,77 | | 23.634,77 | | 11.516,87 | | 50.300,09 | | 23.634,77 | | 21.253,55 | |
+| 1150001 - 1200000 | 24.685,20 | | 24.685,20 | | 12.028,73 | | 52.535,65 | | 24.685,20 | | 22.198,16 | |
+| 1200001 - 1250000 | 25.735,63 | | 25.735,63 | | 12.540,60 | | 54.771,20 | | 25.735,63 | | 23.142,76 | |
+| 1250001 - 1300000 | 26.786,06 | | 26.786,06 | | 13.052,45 | | 57.006,76 | | 26.786,06 | | 24.087,37 | |
+| 1300001 - 1350000 | 27.836,49 | | 27.836,49 | | 13.564,32 | | 59.242,33 | | 27.836,49 | | 25.031,96 | |
+| 1350001 - 1400000 | 28.886,94 | | 28.886,94 | | 14.076,17 | | 61.477,89 | | 28.886,94 | | 25.976,57 | |
+| 1400001 - 1450000 | 29.937,37 | | 29.937,37 | | 14.588,03 | | 63.713,44 | | 29.937,37 | | 26.921,17 | |
+| 1450001 - 1500000 | 30.987,80 | | 30.987,80 | | 15.099,90 | | 65.949,00 | | 30.987,80 | | 27.865,78 | |
+| 1500001 - 1550000 | 32.038,23 | | 32.038,23 | | 15.611,75 | | 68.184,56 | | 32.038,23 | | 28.810,37 | |
+| 1550001 - 1600000 | 33.088,66 | | 33.088,66 | | 16.123,62 | | 70.420,12 | | 33.088,66 | | 29.754,98 | |
+| 1600001 - 1650000 | 34.139,09 | | 34.139,09 | | 16.635,48 | | 72.655,67 | | 34.139,09 | | 30.699,58 | |
+| 1650001 - 1700000 | 35.189,54 | | 35.189,54 | | 17.147,34 | | 74.891,23 | | 35.189,54 | | 31.644,19 | |
+| 1700001 - 1750000 | 36.239,97 | | 36.239,97 | | 17.659,20 | | 77.126,80 | | 36.239,97 | | 32.588,78 | |
+| 1750001 - 1800000 | 37.290,40 | | 37.290,40 | | 18.171,05 | | 79.362,36 | | 37.290,40 | | 33.533,39 | |
+| 1800001 - 1850000 | 38.340,83 | | 38.340,83 | | 18.682,92 | | 81.597,91 | | 38.340,83 | | 34.477,99 | |
+| 1850001 - 1900000 | 39.391,26 | | 39.391,26 | | 19.194,78 | | 83.833,47 | | 39.391,26 | | 35.422,59 | |
+| 1900001 - 1950000 | 40.441,69 | | 40.441,69 | | 19.706,65 | | 86.069,03 | | 40.441,69 | | 36.367,19 | |
+| 1950001 - 2000000 | 41.492,14 | | 41.492,14 | | 20.218,50 | | 88.304,59 | | 41.492,14 | | 37.311,80 | |
+
+[nota da transcrição: as células vazias, acima de 40.000 kWh, estão em branco no original]
+
+[nota da transcrição: na faixa 4301 - 4350, o valor de Poder Público - BT (394,33) está assim no original, mas foge da progressão da coluna, que indicaria cerca de 394,74]
+
+[nota da transcrição: na faixa 10001 - 15000, os valores de Comércio - AT e Consumo Próprio - AT (276,63) e de Indústria - AT (262,62) estão assim no original, mas fogem da proporção das faixas vizinhas; pela proporção, seriam cerca de 262,62 e 127,97]
+
+### TABELA XI-B - CONTRIBUIÇÃO PARA O CUSTEIO DO SERVIÇO DE ILUMINAÇÃO PÚBLICA – CIP - UNIDADE CONSUMIDORA ELETROINTENSIVA - ELETROINTENSIVOS
+
+| ITEM | FAIXAS EM Gwh | VALOR EM R$ |
+| --- | --- | --- |
+| 1 | 10 -20 | 482,00 |
+| 2 | 21 - 40 | 459,00 |
+| 3 | 41 - 60 | 436,00 |
+| 4 | 61 - 80 | 413,00 |
+| 5 | 81 - 100 | 390,00 |
+| 6 | 101 - 120 | 367,00 |
+| 7 | 121 - 150 | 344,00 |
+| 8 | 151 - 200 | 321,00 |
+| 9 | 201 - 300 | 298,00 |
+| 10 | 301 - 400 | 275,00 |
+| 11 | 401 - 500 | 252,00 |
+| 12 | 501 - 600 | 229,00 |
+
+[nota da transcrição: a unidade está grafada "Gwh" no original]

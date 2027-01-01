@@ -11,7 +11,7 @@ fonte: "https://www.semfaz.saoluis.ma.gov.br/arquivos/1641222058.pdf"
 coletado_em: "2027-01-01"
 trechos_jsonl: 6
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "69630a7029344d36db206e8637f4f02c0306c3bdee9ce1785870a228d1544052"
+sha256_conteudo: "787ffd285ae2a539677048f0e645a4cd0f7f14951c0c750a7c1c187419e0a27a"
 ---
 
 # Altera o Código Tributário de São Luís e recepciona a Lei Complementar nº 183/2021
@@ -279,6 +279,8 @@ b) (...)
 § 1º Aplicam-se ao Imposto devido pelo regime de estimativa e pelo regime especial de recolhimento, no que couber, as disposições referentes ao Imposto apurado segundo o movimento econômico, em especial as relativas às multas, infrações e penalidades.
 
 § 2º Em caso de descumprimento das obrigações acessórias relacionadas ao inciso XVI, à autoridade fiscal determinará prazo de até 10 (dez) dias úteis para seu efetivo cumprimento. Não cumprida a obrigação no prazo estabelecido, a multa será reaplicada por até 3 (três) vezes. Após estas providências, caso a obrigação não seja cumprida, será apresentada Notícia-Crime contra a Ordem Tributária, conforme o art. 163.
+
+[nota da transcrição: "à autoridade fiscal determinará" está assim no original; possível redação: "a autoridade fiscal determinará"]
 
 § 3º A multa por descumprimento das obrigações acessórias relacionadas ao inciso IX será reduzida em 90% (noventa por cento) para Microempreendedores (MEI) e em 50% (cinquenta por cento) para microempresas ou empresas de pequeno porte optantes pelo Simples Nacional, sempre com atenção à Lei Complementar nº 123/2006.
 
