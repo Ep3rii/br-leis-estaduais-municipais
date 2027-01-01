@@ -32,7 +32,7 @@ A coleta é manual; veja os limites abaixo. Um arquivo só muda quando o texto d
 | `catalogo/maranhao.toml` | 4 |
 | `catalogo/maranhao-administracao.toml` | 10 |
 | `catalogo/maranhao-servidores.toml` | 19 |
-| `catalogo/sao-luis.toml` | 9 |
+| `catalogo/sao-luis.toml` | 10 |
 | `catalogo/sao-luis-tributario.toml` | 11 |
 | `catalogo/sao-luis-servidores.toml` | 8 |
 
@@ -52,7 +52,7 @@ br-legislacao coletar --entrada PASTA --exigir-todas
 - **Constituição do Maranhão:** consolidada até a Emenda nº 101/2024. As Emendas nº 102 e 103/2025 estão em arquivos separados.
 - **Sistema Tributário do Maranhão (Lei nº 7.799/2002):** consolidado pela Secretaria da Fazenda em 20/11/2026. As redações revogadas, riscadas no original, foram omitidas.
 - **Plano Diretor de São Luís (Lei nº 7.122/2023):** a lei saiu com trechos marcados `[VETADO]`. Parte deles foi promulgada depois e está no arquivo `plano-diretor-sao-luis-partes-promulgadas`. Leia os dois juntos. Os anexos, com mapas e coordenadas, só estão na edição do Diário Oficial.
-- **Zoneamento de São Luís:** a Lei nº 8.142/2026 está com a eficácia suspensa pela Justiça, e a Lei nº 3.253/1992 voltou a ser aplicada. O texto da 3.253 é o original de 1992; as Leis nº 4.548/2005, 5.389/2010 e 5.391/2010, que a alteraram, têm arquivos próprios e devem ser lidas junto. O aviso aparece no início do texto, em cada linha do JSONL e no índice.
+- **Zoneamento de São Luís:** a Lei nº 8.142/2026 está com a eficácia suspensa pela Justiça, e a Lei nº 3.253/1992 voltou a ser aplicada. Há dois arquivos: `sao-luis-lei-3253-1992` é o texto original, e `zoneamento-sao-luis-atualizado` é uma consolidação deste projeto, sem valor oficial, com as alterações encontradas até 2010 e a lei indicada em cada trecho. O aviso aparece no início do texto, em cada linha do JSONL e no índice.
 - **Leis digitalizadas de São Luís:** os arquivos oficiais das leis tributárias e de servidores são imagens. Os textos foram lidos por OCR, com conferência das divergências na imagem, e ficam em `transcricoes/`. Cada um avisa que pode ter erros de leitura e traz o link do original.
 - **Código Tributário de São Luís:** há dois arquivos. `sao-luis-lei-6289-2017` é o texto de 2017. `codigo-tributario-sao-luis-atualizado` é uma consolidação deste projeto, sem valor oficial: incorpora as alterações encontradas até a Lei nº 7.793/2025 e indica a lei em cada trecho alterado. O roteiro está em `consolidacoes/`.
 - **Leis de servidores e de administração:** quase todas estão na redação original. Cada ficha declara as alterações conhecidas que não foram incorporadas; veja [PENDENCIAS.md](organizacao/PENDENCIAS.md).

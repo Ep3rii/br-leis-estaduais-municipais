@@ -54,6 +54,21 @@ pendencias = ["Os dez anexos, com mapas, índices urbanísticos e memorial das z
 ente = "sao-luis"
 
 [[norma]]
+id = "zoneamento-sao-luis-atualizado"
+titulo = "Zoneamento, Parcelamento, Uso e Ocupação do Solo de São Luís, com as alterações até 2010"
+especie = "lei"
+identificador = "Lei municipal nº 3.253/1992 (com as alterações até a Lei nº 5.391/2010)"
+tema = "urbanismo"
+url_oficial = "https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/9122/VGZ7P7PqDAdihdF5x0EAGKU97t9aY6n4.pdf"
+trecho_identificador = "3.253"
+formato = "consolidacao"
+versao_texto = "compilada"
+conferencia = "amostra"
+aviso_vigencia = "Voltou a ser aplicada com a suspensão da Lei nº 8.142/2026, respeitado o Plano Diretor de 2023 (Lei nº 7.122/2023). Situação verificada na imprensa em 01/01/2027; confira antes de usar."
+pendencias = ["Consolidação deste projeto, sem valor oficial. Inclui as Leis nº 4.548/2005, 5.389/2010, 5.390/2010 e 5.391/2010; outra lei alteradora pode não ter sido encontrada.", "O Ministério Público pediu a nulidade das Leis nº 5.389/2010 e 5.391/2010 (processo 48062-35.2011.8.10.0001); o resultado não foi encontrado. Se forem anuladas, valem os textos de 1992 dos arts. 198, 199, 213, 226 e 228 e das Tabelas 2 e 3, que estão no arquivo sao-luis-lei-3253-1992.", "Os desenhos do Anexo I e os mapas do Anexo IV não cabem em texto; veja a edição oficial."]
+ente = "sao-luis"
+
+[[norma]]
 id = "sao-luis-lei-3253-1992"
 titulo = "Zoneamento, Parcelamento, Uso e Ocupação do Solo de São Luís (1992)"
 especie = "lei"
