@@ -1,15 +1,9 @@
 {
-  "verificado_em": "2027-01-01",
+  "verificado_em": "2026-12-31",
   "totais": {
-    "atualizada": 0,
-    "sem_mudanca": 0,
-    "falhou": 5
+    "atualizada": 1,
+    "sem_mudanca": 4,
+    "falhou": 0
   },
-  "falhas": {
-    "constituicao-maranhao": "falha de conexão (<urlopen error timed out>): https://www.al.ma.leg.br/robots.txt",
-    "emenda-constitucional-ma-102": "falha de conexão (<urlopen error timed out>): https://arquivos.al.ma.leg.br:8443/robots.txt",
-    "emenda-constitucional-ma-103": "falha de conexão (<urlopen error timed out>): https://arquivos.al.ma.leg.br:8443/robots.txt",
-    "sistema-tributario-maranhao": "falha de conexão (<urlopen error timed out>): https://arquivos.al.ma.leg.br:8443/robots.txt",
-    "estatuto-servidores-maranhao": "falha de conexão (<urlopen error timed out>): https://arquivos.al.ma.leg.br:8443/robots.txt"
-  }
+  "falhas": {}
 }

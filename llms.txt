@@ -4,14 +4,14 @@
 
 ## maranhao-administrativo
 
-- [Estatuto dos Servidores Públicos Civis do Maranhão](https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_6107): Lei estadual nº 6.107/1994 (só na fonte oficial)
+- [Estatuto dos Servidores Públicos Civis do Maranhão](textos/markdown/estatuto-servidores-maranhao.md): Lei estadual nº 6.107/1994
 
 ## maranhao-constituicao
 
-- [Constituição do Estado do Maranhão](https://www.al.ma.leg.br/sitealema/wp-content/uploads/2025/11/Constituicao-MA-nov25.pdf): Constituição do Maranhão de 1989 (até a EC nº 101/2024) (só na fonte oficial)
-- [Emenda Constitucional nº 102 do Maranhão](https://arquivos.al.ma.leg.br:8443/ged/legislacao/EC_102): EC nº 102 do Maranhão (só na fonte oficial)
-- [Emenda Constitucional nº 103 do Maranhão](https://arquivos.al.ma.leg.br:8443/ged/legislacao/EC_103): EC nº 103/2025 do Maranhão (só na fonte oficial)
+- [Constituição do Estado do Maranhão](textos/markdown/constituicao-maranhao.md): Constituição do Maranhão de 1989 (até a EC nº 101/2024)
+- [Emenda Constitucional nº 102 do Maranhão](textos/markdown/emenda-constitucional-ma-102.md): EC nº 102 do Maranhão
+- [Emenda Constitucional nº 103 do Maranhão](textos/markdown/emenda-constitucional-ma-103.md): EC nº 103/2025 do Maranhão
 
 ## maranhao-tributario
 
-- [Sistema Tributário do Estado do Maranhão (ICMS, IPVA e ITCD)](https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_7799): Lei estadual nº 7.799/2002 (só na fonte oficial)
+- [Sistema Tributário do Estado do Maranhão (ICMS, IPVA e ITCD)](textos/markdown/sistema-tributario-maranhao.md): Lei estadual nº 7.799/2002
