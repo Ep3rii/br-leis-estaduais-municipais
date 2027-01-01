@@ -1,0 +1,49 @@
+[[norma]]
+id = "constituicao-maranhao"
+titulo = "Constituição do Estado do Maranhão"
+especie = "constituicao"
+identificador = "Constituição do Maranhão de 1989 (até a EC nº 101/2024)"
+tema = "maranhao-constituicao"
+url_oficial = "https://www.al.ma.leg.br/sitealema/wp-content/uploads/2025/11/Constituicao-MA-nov25.pdf"
+trecho_identificador = "Maranhão"
+formato = "pdf"
+
+[[norma]]
+id = "emenda-constitucional-ma-102"
+titulo = "Emenda Constitucional nº 102 do Maranhão"
+especie = "emenda_constitucional"
+identificador = "EC nº 102 do Maranhão"
+tema = "maranhao-constituicao"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/EC_102"
+trecho_identificador = "102"
+formato = "pdf"
+
+[[norma]]
+id = "emenda-constitucional-ma-103"
+titulo = "Emenda Constitucional nº 103 do Maranhão"
+especie = "emenda_constitucional"
+identificador = "EC nº 103/2025 do Maranhão"
+tema = "maranhao-constituicao"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/EC_103"
+trecho_identificador = "103"
+formato = "pdf"
+
+[[norma]]
+id = "sistema-tributario-maranhao"
+titulo = "Sistema Tributário do Estado do Maranhão (ICMS, IPVA e ITCD)"
+especie = "lei"
+identificador = "Lei estadual nº 7.799/2002"
+tema = "maranhao-tributario"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_7799"
+trecho_identificador = "7.799"
+formato = "pdf"
+
+[[norma]]
+id = "estatuto-servidores-maranhao"
+titulo = "Estatuto dos Servidores Públicos Civis do Maranhão"
+especie = "lei"
+identificador = "Lei estadual nº 6.107/1994"
+tema = "maranhao-administrativo"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_6107"
+trecho_identificador = "6.107"
+formato = "pdf"
