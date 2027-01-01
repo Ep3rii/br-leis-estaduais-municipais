@@ -22,16 +22,16 @@
 
 ## sao-luis-tributario
 
-- [Código Tributário do Município de São Luís](https://www.semfaz.saoluis.ma.gov.br/arquivos/1560868523.pdf): Lei municipal nº 6.289/2017 (só na fonte oficial)
-- [Altera o Código Tributário de São Luís: documento de arrecadação e pagamento por cartão](https://www.semfaz.saoluis.ma.gov.br/arquivos/1547987699.pdf): Lei municipal nº 6.406/2018 (só na fonte oficial)
-- [Altera o Código Tributário de São Luís: composição do Tribunal Administrativo de Recursos Fiscais](https://www.semfaz.saoluis.ma.gov.br/arquivos/1609417976.pdf): Lei municipal nº 6.864/2020 (só na fonte oficial)
-- [Altera o Código Tributário de São Luís: local de incidência e partilha do ISSQN](https://www.semfaz.saoluis.ma.gov.br/arquivos/1609858233.pdf): Lei municipal nº 6.876/2020 (só na fonte oficial)
-- [Altera o Código Tributário de São Luís e recepciona a Lei Complementar nº 183/2021](https://www.semfaz.saoluis.ma.gov.br/arquivos/1641222058.pdf): Lei municipal nº 6.940/2021 (só na fonte oficial)
-- [Altera o Código Tributário de São Luís: membros do Tribunal Administrativo de Recursos Fiscais](https://www.semfaz.saoluis.ma.gov.br/arquivos/1641222749.pdf): Lei municipal nº 6.946/2021 (só na fonte oficial)
-- [Suspende o prazo do art. 357 do Código Tributário de São Luís em razão da pandemia](https://www.semfaz.saoluis.ma.gov.br/arquivos/1641815367.pdf): Lei municipal nº 6.948/2021 (só na fonte oficial)
-- [Altera o art. 408 do Código Tributário de São Luís: deduções do ISSQN na empreitada](https://www.semfaz.saoluis.ma.gov.br/arquivos/1759851482.pdf): Lei municipal nº 7.793/2025 (só na fonte oficial)
-- [Regras de lançamento do IPTU de São Luís](https://www.semfaz.saoluis.ma.gov.br/arquivos/1735304358.pdf): Lei municipal nº 7.699/2024 (só na fonte oficial)
-- [Isenção de ITBI para imóveis de programas habitacionais de baixa renda em São Luís](https://www.semfaz.saoluis.ma.gov.br/arquivos/1767885532.pdf): Lei municipal nº 7.808/2025 (só na fonte oficial)
+- [Código Tributário do Município de São Luís](textos/markdown/sao-luis-lei-6289-2017.md): Lei municipal nº 6.289/2017
+- [Altera o Código Tributário de São Luís: documento de arrecadação e pagamento por cartão](textos/markdown/sao-luis-lei-6406-2018.md): Lei municipal nº 6.406/2018
+- [Altera o Código Tributário de São Luís: composição do Tribunal Administrativo de Recursos Fiscais](textos/markdown/sao-luis-lei-6864-2020.md): Lei municipal nº 6.864/2020
+- [Altera o Código Tributário de São Luís: local de incidência e partilha do ISSQN](textos/markdown/sao-luis-lei-6876-2020.md): Lei municipal nº 6.876/2020
+- [Altera o Código Tributário de São Luís e recepciona a Lei Complementar nº 183/2021](textos/markdown/sao-luis-lei-6940-2021.md): Lei municipal nº 6.940/2021
+- [Altera o Código Tributário de São Luís: membros do Tribunal Administrativo de Recursos Fiscais](textos/markdown/sao-luis-lei-6946-2021.md): Lei municipal nº 6.946/2021
+- [Suspende o prazo do art. 357 do Código Tributário de São Luís em razão da pandemia](textos/markdown/sao-luis-lei-6948-2021.md): Lei municipal nº 6.948/2021
+- [Altera o art. 408 do Código Tributário de São Luís: deduções do ISSQN na empreitada](textos/markdown/sao-luis-lei-7793-2025.md): Lei municipal nº 7.793/2025
+- [Regras de lançamento do IPTU de São Luís](textos/markdown/sao-luis-lei-7699-2024.md): Lei municipal nº 7.699/2024
+- [Isenção de ITBI para imóveis de programas habitacionais de baixa renda em São Luís](textos/markdown/sao-luis-lei-7808-2025.md): Lei municipal nº 7.808/2025
 
 ## sao-luis-urbanismo
 
