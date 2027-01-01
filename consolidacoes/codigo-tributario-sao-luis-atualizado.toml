@@ -1,0 +1,487 @@
+# Alterações aplicadas sobre a transcrição da Lei nº 6.289/2017, na ordem das leis.
+# O texto de cada alteração é o da lei alteradora, como está em transcricoes/.
+base = "sao-luis-lei-6289-2017"
+
+[[alteracao]]
+lei = "Lei nº 6.406/2018"
+artigo = "78"
+acao = "substituir_bloco"
+texto = "Art. 78. O pagamento ao Município, de valores de natureza tributária ou não, será realizado através de Documento de Arrecadação Municipal, na forma que dispuser o regulamento."
+
+[[alteracao]]
+lei = "Lei nº 6.406/2018"
+artigo = "80"
+acao = "acrescentar"
+texto = '''
+Art. 80-A. O pagamento do Documento de Arrecadação Municipal, que tenha por objeto dívida de natureza tributária ou não, inscrita ou não em dívida ativa, ajuizada ou não, poderá ser realizado por meio de cartões de crédito e de débito, inclusive de maneira parcelada, nos moldes das regras vigentes no Município, observadas ainda, no que couber, as normas pertinentes à contratação pública e demais regulamentações.
+§ 1º Para fins de operacionalizar o recebimento de valores por meio de cartões de crédito e de débito, fica o Município autorizado a firmar credenciamento com as operadoras (adquirentes ou subadquirentes), desde que aceitem todas as bandeiras existentes no país e instituições bancárias.
+§ 2º Para o credenciamento descrito no §1º deste artigo, deverá ser condição a contratação de empresas operadoras de cartões de débito e crédito cuja prestação dos serviços seja feita de forma não onerosa para o Município.
+§ 3º Nos pagamentos realizados por cartões de crédito e débito, as operadoras credenciadas ficam autorizadas a acrescentar taxa de administração e encargos proporcionais ao número de parcelas ao valor principal da cobrança, devendo o contribuinte suportar todos esses custos, sem que jamais importem em renúncia de receita ao Município.'''
+
+[[alteracao]]
+lei = "Lei nº 6.406/2018"
+artigo = "91"
+acao = "revogar"
+dispositivo = ["§ 2º"]
+
+[[alteracao]]
+lei = "Lei nº 6.406/2018"
+artigo = "288"
+acao = "substituir"
+texto = "Art. 288. Os créditos tributários ou não tributários, inscrito ou não em dívida ativa, inclusive os já ajuizados, poderão ser parcelados, conforme definido em decreto, que especificará:"
+
+[[alteracao]]
+lei = "Lei nº 6.406/2018"
+artigo = "342"
+acao = "substituir_bloco"
+dispositivo = ["II"]
+texto = '''
+II - com multa relativa a inscrição cadastral:
+a) com multa de R$ 500,00 (quinhentos reais) para a pessoa jurídica que deixar de efetuar, na conformidade do regulamento, a inscrição inicial em cadastro fiscal de tributos mobiliários;
+b) com multa de R$ 250,00 (duzentos e cinquenta reais) para a pessoa física que deixar de efetuar, na conformidade do regulamento, a inscrição inicial em cadastro fiscal de tributos mobiliários;
+c) com multa de R$ 500,00 (quinhentos reais), o prestador de serviços pessoa jurídica que deixar de realizar a inscrição no Cadastro de Empresas não Estabelecidas no Município de São Luís - CENE, a que se refere o inciso III do art. 319 desta Lei, sem prejuízo da retenção do ISSQN pelo tomador do serviço.'''
+
+[[alteracao]]
+lei = "Lei nº 6.406/2018"
+artigo = "342"
+acao = "substituir_bloco"
+dispositivo = ["III"]
+texto = '''
+III - com multa relativa a alterações cadastrais:
+a) com multa de R$ 350,00 (trezentos e cinquenta reais) para a pessoa jurídica que deixar de efetuar, na conformidade do regulamento, ou efetuar, sem causa, as alterações de dados cadastrais ou o encerramento de atividade, no cadastro fiscal de tributos mobiliários;
+b) com multa de R$ 200,00 (duzentos reais) para a pessoa física que deixar de efetuar, na conformidade do regulamento, ou efetuar, sem causa, as alterações de dados cadastrais ou o encerramento de atividade, no cadastro fiscal de tributos mobiliários;
+c) com multa de R$ 500,00 (quinhentos reais), aquele que deixar de comunicar à repartição própria do Município, para fins de atualização cadastral, as alterações de razão social, endereço do estabelecimento ou do ramo de atividade, venda, transferência de estabelecimento e encerramento ou transferência de ramo de atividade, após o prazo de 30 (trinta) dias contados da data de ocorrência do evento.'''
+
+[[alteracao]]
+lei = "Lei nº 6.406/2018"
+artigo = "359"
+acao = "revogar"
+dispositivo = ["Parágrafo único"]
+
+[[alteracao]]
+lei = "Lei nº 6.406/2018"
+artigo = "360"
+acao = "substituir_bloco"
+dispositivo = ["§ 4º"]
+texto = '''
+§ 4º Os proprietários dos imóveis objetos das notificações tratadas neste artigo deverão, no prazo máximo de 01 (um) ano, contados a partir da data de recebimento da notificação ou da publicação do edital, comunicar formalmente à Prefeitura uma das seguintes providências:
+I - que o imóvel já está sendo adequadamente utilizado, em cumprimento à sua função social;
+II - que foi protocolado, conforme cópia a ser apresentada na ocasião, um dos seguintes pedidos:
+a) solicitação de alvará de aprovação de projeto de parcelamento do solo;
+b) solicitação de alvará de aprovação de projetos de construção ou reforma do imóvel em questão, com apresentação de cronograma de execução.'''
+
+[[alteracao]]
+lei = "Lei nº 6.406/2018"
+artigo = "361"
+acao = "substituir_bloco"
+texto = "Art. 361. As obras a serem realizadas para promover o parcelamento, a edificação ou a reforma a que se referem o inciso II do § 4º do artigo 360, deverão estar iniciadas no prazo máximo de 02 (dois) anos, contados a partir da expedição do alvará solicitado."
+
+[[alteracao]]
+lei = "Lei nº 6.406/2018"
+artigo = "362"
+acao = "substituir_bloco"
+texto = "Art. 362. O proprietário terá o prazo máximo estabelecido no cronograma de execução apresentado à Prefeitura junto ao projeto de construção ou de reforma, contado a partir da conclusão do prazo referido no artigo 361, para comunicar a conclusão das obras de parcelamento, edificação ou reforma do imóvel objeto da notificação, podendo este prazo, a juízo da Prefeitura Municipal, em atendimento a pedido de prorrogação formulado pelo proprietário de maneira necessariamente fundamentada, ser ampliado por prazo certo e definido."
+
+[[alteracao]]
+lei = "Lei nº 6.406/2018"
+artigo = "365"
+acao = "substituir_bloco"
+texto = "Art. 365. Decorridos 5 (cinco) anos da cobrança do IPTU Progressivo, caso o proprietário não tenha cumprido a obrigação de promover o parcelamento, a edificação ou a adequada utilização do imóvel objeto da notificação, o Município poderá proceder à desapropriação do imóvel com pagamento em títulos da dívida pública."
+
+[[alteracao]]
+lei = "Lei nº 6.406/2018"
+artigo = "367"
+acao = "substituir_bloco"
+texto = "Art. 367. Depois de ocorrida a desapropriação referida no artigo 366, o Município deverá, no prazo máximo de 05 (cinco) anos, contados da data de incorporação do imóvel ao seu patrimônio, proceder ao adequado aproveitamento do imóvel."
+
+[[alteracao]]
+lei = "Lei nº 6.406/2018"
+artigo = "364"
+acao = "substituir"
+texto = "Art. 364. Em caso de descumprimento das condições e dos prazos estabelecidos para parcelamento, edificação ou utilização compulsórios, será aplicado sobre os imóveis notificados o IPTU Progressivo no Tempo, mediante a majoração anual e consecutiva da alíquota pelo prazo de 5 (cinco) anos, até o limite de 15% (quinze por cento), na forma que dispuser o regulamento."
+
+[[alteracao]]
+lei = "Lei nº 6.406/2018"
+artigo = "364"
+acao = "substituir"
+dispositivo = ["§ 1º"]
+texto = "§ 1º O valor da alíquota a ser aplicada a cada ano será de, no máximo, o dobro da alíquota ao ano anterior."
+
+[[alteracao]]
+lei = "Lei nº 6.406/2018"
+artigo = "364"
+acao = "substituir"
+dispositivo = ["§ 2º"]
+texto = "§ 2º A alíquota máxima será adotada e empregada anualmente a partir do ano em que o valor calculado na conformidade do disposto no caput deste artigo igualar ou ultrapassar o limite ali fixado."
+
+[[alteracao]]
+lei = "Lei nº 6.406/2018"
+artigo = "364"
+acao = "substituir"
+dispositivo = ["§ 3º"]
+texto = "§ 3º A alíquota máxima, uma vez atingida, será mantida até que o proprietário do imóvel venha a cumprir a obrigação de parcelar, edificar ou der ao imóvel função social condizente, ou até que ocorra a desapropriação do imóvel."
+
+[[alteracao]]
+lei = "Lei nº 6.406/2018"
+artigo = "369"
+acao = "revogar"
+
+[[alteracao]]
+lei = "Lei nº 6.406/2018"
+artigo = "401"
+acao = "substituir"
+dispositivo = ["§ 1º"]
+texto = "§ 1º Quando os serviços descritos pelo subitem 3.04 da lista de serviços forem prestados no território de mais de um Município, a base de cálculo será proporcional, conforme o caso, à extensão da ferrovia, rodovia, dutos e condutos de qualquer natureza, cabos de qualquer natureza, ou ao número de postes, existente em cada Município."
+
+[[alteracao]]
+lei = "Lei nº 6.406/2018"
+artigo = "412"
+acao = "substituir"
+texto = "Art. 412. Quando se tratar de prestação de serviços sob a forma de trabalho pessoal do próprio contribuinte, o imposto será calculado, por meio de alíquotas fixas, em função da natureza do serviço ou de outros fatores pertinentes, nestes não compreendida a importância paga a título de remuneração do próprio trabalho."
+
+[[alteracao]]
+lei = "Lei nº 6.406/2018"
+artigo = "413"
+acao = "substituir"
+texto = "Art. 413. As sociedades de profissionais recolherão o imposto em valor fixo, nos termos do artigo seguinte."
+
+[[alteracao]]
+lei = "Lei nº 6.406/2018"
+artigo = "562"
+acao = "substituir"
+dispositivo = ["Parágrafo Único"]
+texto = "Parágrafo Único. O disposto no Capítulo IX, do Título XIV e no Capítulo V do Título VII desta Lei entra em vigor 24 (vinte e quatro) meses da data de sua publicação, até quando permanecem vigentes os artigos 275 a 290 da Lei Municipal nº 3.758, de 30 de dezembro de 1998."
+
+[[alteracao]]
+lei = "Lei nº 6.864/2020"
+artigo = "230"
+acao = "substituir"
+dispositivo = ["I"]
+texto = "I - 5 (cinco) representantes efetivos da Administração Tributária e 5 (cinco) suplentes, todos indicados pelo Secretário Municipal da Fazenda e nomeados pelo Chefe do Poder Executivo Municipal, dentre os servidores ativos ou inativos da carreira de Auditor Fiscal de Tributos da Secretaria Municipal da Fazenda, com nível superior."
+
+[[alteracao]]
+lei = "Lei nº 6.864/2020"
+artigo = "230"
+acao = "acrescentar"
+dispositivo = ["§ 3º"]
+texto = '''
+§ 4º Os conselheiros, o representante da Procuradoria Geral do Município e seus respectivos suplentes, membros do Conselho de Cop0ntribuintes do Município -CCG, integrarão o Tribunal Administrativo de Recursos Fiscais do Município de São Luís - TARF.
+§ 5º O mandato dos conselheiros, do representante da Procuradoria Geral do Município e de seus suplentes fica prorrogado até 31 de dezembro de 2020.'''
+
+[[alteracao]]
+lei = "Lei nº 6.864/2020"
+artigo = "562"
+acao = "substituir_bloco"
+dispositivo = ["Parágrafo Único"]
+texto = '''
+§ 1º O disposto no Capítulo IX do Título XIV e no Capítulo V do Título VII desta Lei entra em vigor 24 (vinte e quatro) meses da data de sua publicação, até quando permanecem vigentes os artigos 275 a 290 da Lei Munici9pal nº 3.758, de 30 dezembro de 1998.
+§ 2º A exclusividade de indicação da Autoridade Julgadora de Primeira Instância dentre os Auditores Fiscais de Tributos da Secretaria Municipal da Fazenda entra em vigor 36 (trinta e seis) meses após a publicação desta Lei.'''
+
+[[alteracao]]
+lei = "Lei nº 6.876/2020"
+artigo = "78"
+acao = "acrescentar"
+texto = '''
+§ 1º No caso de expedição fraudulenta de documento de arrecadação municipal, responderão, civilmente, criminalmente e administrativamente, todos aqueles, servidores ou não, que houverem subscrito, emitido ou fornecido.
+§ 2º Excetuam-se do disposto no caput deste artigo as formas de recolhimento firmadas por convênio com órgãos e demais entidades da Administração Pública.'''
+
+[[alteracao]]
+lei = "Lei nº 6.876/2020"
+artigo = "79"
+acao = "revogar"
+
+[[alteracao]]
+lei = "Lei nº 6.876/2020"
+artigo = "80"
+acao = "revogar"
+dispositivo = ["§ 2º"]
+
+[[alteracao]]
+lei = "Lei nº 6.876/2020"
+artigo = "152"
+acao = "revogar"
+dispositivo = ["§ 2º"]
+
+[[alteracao]]
+lei = "Lei nº 6.876/2020"
+artigo = "374"
+acao = "substituir"
+dispositivo = ["III"]
+texto = "III - efetuada para a sua incorporação ou patrimônio de pessoa jurídica, em realização de capital, no limite do valor integralizado com o imóvel ou com os direitos a ele relativos;"
+
+[[alteracao]]
+lei = "Lei nº 6.876/2020"
+artigo = "374"
+acao = "substituir"
+dispositivo = ["IV"]
+texto = "IV - decorrente de fusão, cisão, incorporação, no limite do valor fusionado, incorporado ou cindido, bem como no caso de extinção de pessoa jurídica;"
+
+[[alteracao]]
+lei = "Lei nº 6.876/2020"
+artigo = "374"
+acao = "acrescentar"
+dispositivo = ["§ 4º"]
+texto = "§ 5º O excedente, nos casos dos incisos III e IV do \"caput\" deste artigo, quando houver, será oferecido à tributação."
+
+[[alteracao]]
+lei = "Lei nº 6.876/2020"
+artigo = "391"
+acao = "substituir"
+dispositivo = ["XXV"]
+texto = "XXV - do domicílio do tomador do serviço do subitem 15.09."
+
+[[alteracao]]
+lei = "Lei nº 6.876/2020"
+artigo = "400"
+acao = "revogar"
+dispositivo = ["§ 2º"]
+
+[[alteracao]]
+lei = "Lei nº 6.876/2020"
+artigo = "460"
+acao = "substituir"
+dispositivo = ["XIV", "b)"]
+texto = "b) multa equivalente a cem por cento do valor do imposto devido nos casos em que o fisco apurar a retenção e o não recolhimento do imposto retido pelo responsável tributário;"
+
+[[alteracao]]
+lei = "Lei nº 6.876/2020"
+artigo = "460"
+acao = "substituir"
+dispositivo = ["XVI", "c)", "3"]
+texto = "3) por deixar de informar quaisquer dados ou informações exigidas no Módulo de Informações Comuns aos Municípios da DES-IF: R$ 380,00 (trezentos e oitenta reais) por dado ou informação omitida para cada filial, agência, posto de atendimento, sucursal, unidade administrativa, escritório de representação ou contato, limitada a R$ 38.000,00 (trinta e oito mil reais) por declaração de cada um dos referidos estabelecimentos da pessoa jurídica situados no município;"
+
+[[alteracao]]
+lei = "Lei nº 6.876/2020"
+artigo = "460"
+acao = "acrescentar"
+dispositivo = ["XVI", "c)"]
+texto = '''
+d) Módulo Demonstrativo das Partidas dos Lançamentos Contábeis:
+1) por deixar de apresentar, quando solicitado, na forma e no prazo estabelecidos pela autoridade fiscal, o Módulo Demonstrativo das Partidas dos Lançamentos Contábeis da DES-IF: R$ 38.000,00 (trinta e oito mil reais) por declaração não apresentada para cada filial, agência, posto de atendimento, sucursal, unidade administrativa, escritório de representação ou contato situados no município;
+2) por informar incorretamente, indevidamente ou de forma incompleta quaisquer dados ou informações exigidas no Módulo Demonstrativo das Partidas dos Lançamentos Contábeis da DES-IF: R$ 330,00 (trezentos e trinta reais) por informação incorreta, indevida ou incompleta apresentada para cada filial, agência, posto de atendimento, sucursal, unidade administrativa, escritório de representação ou contato, limitada a R$ 33.000,00 (trinta e três mil reais) por declaração de cada um dos referidos estabelecimentos da pessoa jurídica situados neste município;'''
+
+[[alteracao]]
+lei = "Lei nº 6.876/2020"
+artigo = "552"
+acao = "substituir"
+dispositivo = ["§ 1º"]
+texto = "§ 1º Sendo o valor insuficiente para a quitação do montante do tributo devido, o valor pago será utilizado para amortização proporcional do valor atualizado do tributo, juros e multas."
+
+[[alteracao]]
+lei = "Lei nº 6.876/2020"
+artigo = "554"
+acao = "substituir"
+texto = "Art. 554. Os créditos vencidos do Município de São Luís, inscritos na dívida ativa ou não, ficarão sujeitos à incidência de multa de mora de 20% (vinte por cento) sobre o valor do tributo, exceto nas hipóteses deste artigo onde expressamente conste outro percentual."
+
+[[alteracao]]
+lei = "Lei nº 6.940/2021"
+artigo = "190"
+acao = "acrescentar"
+dispositivo = ["§ 4º"]
+texto = "§ 5º Quando não definido prazo próprio pela Superintendência da Área de Fiscalização, nos termos do §3º do presente artigo, o prazo máximo para o procedimento fiscal será de 60 (sessenta) dias úteis, prorrogável em até igual período em havendo justo motivo."
+
+[[alteracao]]
+lei = "Lei nº 6.940/2021"
+artigo = "319"
+acao = "substituir"
+dispositivo = ["III"]
+texto = "III - o Cadastro de Empresas não Estabelecidas no Município de São Luís - CENE, de caráter facultativo;"
+
+[[alteracao]]
+lei = "Lei nº 6.940/2021"
+artigo = "339"
+acao = "substituir_bloco"
+texto = "Art. 339 O Município, nos termos de regulamentação própria, poderá celebrar convênios com órgãos públicos para integração, simplificação, desburocratização do processo de abertura e baixa de empresas, além da troca de informações a respeito de alterações diversas, bem como remeter procedimentos eletrônicos relacionados."
+
+[[alteracao]]
+lei = "Lei nº 6.940/2021"
+artigo = "395"
+acao = "substituir"
+dispositivo = ["§ 3º"]
+texto = "§ 3º O Poder Executivo fica autorizado a acrescentar ou excluir qualquer contribuinte do regime de substituição, inclusive os grandes tomadores de serviços que estejam elencados em lista própria, na forma que dispuser o regulamento."
+
+[[alteracao]]
+lei = "Lei nº 6.940/2021"
+artigo = "395"
+acao = "substituir"
+dispositivo = ["§ 6º"]
+texto = "§ 6º São responsáveis pela retenção na fonte do ISSQN a pessoa jurídica, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens 3.05, 7.02, 7.04, 7.05, 7.09, 7.10, 7.12, 7.16, 7.17, 7.19, 11.02, 17.05 e 17.10 da lista anexa a esta Lei, exceto nas hipóteses dos serviços dos subitens 4.22, 4.23, 5.09, quando não domiciliados no Município, 15.01, 15.09 e 11.05, relacionados ao monitoramento e rastreamento a distância, em qualquer via ou local, de veículos, cargas, pessoas e semoventes em circulação ou movimento, realizados por meio de telefonia móvel, transmissão de satélites, rádio ou qualquer outro meio, inclusive pelas empresas de Tecnologia da Informação Veicular, independentemente de o prestador de serviços ser proprietário ou não da infraestrutura de telecomunicações que utiliza."
+
+[[alteracao]]
+lei = "Lei nº 6.940/2021"
+artigo = "460"
+acao = "substituir"
+dispositivo = ["III"]
+texto = "III - multa de 25% (vinte e cinco por cento) do valor do imposto nas infrações qualificadas em decorrência das seguintes ações, observada a imposição mínima de R$ 292,60 (duzentos e noventa e dois reais e sessenta centavos) e máxima de R$ 5.851,91 (cinco mil oitocentos e cinquenta e um reais e noventa e um centavos), sem prejuízo das demais cominações legais:"
+
+[[alteracao]]
+lei = "Lei nº 6.940/2021"
+artigo = "460"
+acao = "acrescentar"
+dispositivo = ["VIII", "g)"]
+texto = '''
+h) de R$ 3.000,00 (três mil reais) pelo não atendimento da primeira intimação, no prazo máximo de 10 (dez) dias úteis, por documento solicitado não entregue, ou entregue de maneira incompleta ou incorreta, para cada filial, agência, posto de atendimento, sucursal, unidade administrativa, escritório de representação ou contato situados no Município, das Instituições Financeiras e equiparadas, obrigadas a utilizar o Plano Contábil das Instituições do Sistema Financeiro Nacional - COSIF;
+i) de R$ 4.000,00 (quatro mil reais) pelo não atendimento da segunda intimação, no prazo máximo de 7 (sete) dias úteis, por documento solicitado não entregue, ou entregue de maneira incompleta ou incorreta, para cada filial, agência, posto de atendimento, sucursal, unidade administrativa, escritório de representação ou contato situados no Município, das Instituições Financeiras e equiparadas, obrigadas a utilizar o Plano Contábil das Instituições do Sistema Financeiro Nacional - COSIF;
+j) de R$ 7.000,00 (sete mil reais) pelo não atendimento da terceira intimação, no prazo máximo de 5 (cinco) dias úteis, por documento solicitado não entregue, ou entregue de maneira incompleta ou incorreta, para cada filial, agência, posto de atendimento, sucursal, unidade administrativa, escritório de representação ou contato situados no Município, das Instituições Financeiras e equiparadas, obrigadas a utilizar o Plano Contábil das Instituições do Sistema Financeiro Nacional - COSIF;'''
+
+[[alteracao]]
+lei = "Lei nº 6.940/2021"
+artigo = "460"
+acao = "acrescentar"
+dispositivo = ["VIII"]
+texto = '''
+IX - infrações por descumprimento de obrigação acessória consistente no envio da Declaração Fiscal para Instituições de Ensino (DFIE), nos termos da regulamentação municipal:
+a) multa de R$ 5.000,00 (cinco mil reais), por competência, ao contribuinte que obrigado a enviar a Declaração Fiscal para Instituições de Ensino (DFIE) deixe de encaminhar a respectiva declaração;
+b) a multa de que trata a alínea anterior poderá ser reduzida nos termos do §3º e §4º do presente artigo;'''
+
+[[alteracao]]
+lei = "Lei nº 6.940/2021"
+artigo = "460"
+acao = "acrescentar"
+dispositivo = ["XVI", "d)"]
+texto = "3 - por deixar de informar quaisquer dados ou informações exigidas no Módulo Demonstrativo das Partidas dos Lançamentos Contábeis da DES-IF: R$ 400,00 (quatrocentos reais) por dado ou informação omitida, para cada filial, agência, posto de atendimento, sucursal, unidade administrativa, escritório de representação ou contato, limitada a R$ 40.000,00 (quarenta mil reais) por declaração de cada um dos referidos estabelecimentos da pessoa jurídica situados neste Município;"
+
+[[alteracao]]
+lei = "Lei nº 6.940/2021"
+artigo = "460"
+acao = "substituir_bloco"
+dispositivo = ["Parágrafo único"]
+texto = '''
+§ 1º Aplicam-se ao Imposto devido pelo regime de estimativa e pelo regime especial de recolhimento, no que couber, as disposições referentes ao Imposto apurado segundo o movimento econômico, em especial as relativas às multas, infrações e penalidades.
+§ 2º Em caso de descumprimento das obrigações acessórias relacionadas ao inciso XVI, à autoridade fiscal determinará prazo de até 10 (dez) dias úteis para seu efetivo cumprimento. Não cumprida a obrigação no prazo estabelecido, a multa será reaplicada por até 3 (três) vezes. Após estas providências, caso a obrigação não seja cumprida, será apresentada Notícia-Crime contra a Ordem Tributária, conforme o art. 163.
+§ 3º A multa por descumprimento das obrigações acessórias relacionadas ao inciso IX será reduzida em 90% (noventa por cento) para Microempreendedores (MEI) e em 50% (cinquenta por cento) para microempresas ou empresas de pequeno porte optantes pelo Simples Nacional, sempre com atenção à Lei Complementar nº 123/2006.
+§ 4º As reduções de que trata o parágrafo anterior não serão aplicadas nas hipóteses de fraude, resistência ou embaraço à fiscalização.'''
+
+[[alteracao]]
+lei = "Lei nº 6.940/2021"
+artigo = "470"
+acao = "acrescentar"
+texto = "Parágrafo único. Nos casos em que a expedição do documento fiscal se der por meio eletrônico, não será devida a taxa de expediente."
+
+[[alteracao]]
+lei = "Lei nº 6.940/2021"
+artigo = ""
+acao = "acrescentar"
+dispositivo = ["11.04"]
+texto = "11.05 - Serviços relacionados ao monitoramento e rastreamento a distância, em qualquer via ou local, de veículos, cargas, pessoas e semoventes em circulação ou movimento, realizados por meio de telefonia móvel, transmissão de satélites, rádio ou qualquer outro meio, inclusive pelas empresas de Tecnologia da Informação Veicular, independentemente de o prestador de serviços ser proprietário ou não da infraestrutura de telecomunicações que utiliza."
+
+[[alteracao]]
+lei = "Lei nº 6.940/2021"
+artigo = "20"
+acao = "revogar"
+dispositivo = ["VIII"]
+
+[[alteracao]]
+lei = "Lei nº 6.940/2021"
+artigo = "319"
+acao = "revogar"
+dispositivo = ["Parágrafo único"]
+
+[[alteracao]]
+lei = "Lei nº 6.940/2021"
+artigo = "245"
+acao = "revogar"
+
+[[alteracao]]
+lei = "Lei nº 6.940/2021"
+artigo = "342"
+acao = "revogar"
+dispositivo = ["II", "c)"]
+
+[[alteracao]]
+lei = "Lei nº 6.946/2021"
+artigo = "230"
+acao = "substituir"
+texto = "Art. 230. O TARF compõe-se em Segunda Instância de 11 (onze) membros titulares e 11 (onze) suplentes, denominados igualmente de Conselheiros, nomeados pelo Chefe do Poder Executivo Municipal para um mandato de 3 (três) anos, permitida a recondução e observada a paridade, distribuídos da seguinte forma:"
+
+[[alteracao]]
+lei = "Lei nº 6.946/2021"
+artigo = "230"
+acao = "substituir"
+dispositivo = ["I"]
+texto = "I - 6 (seis) representantes efetivos da Administração Tributária e 6 (seis) suplentes, todos indicados pelo Secretário Municipal da Fazenda e nomeados pelo Chefe do Poder Executivo Municipal, dentre os servidores ativos ou inativos da carreira de Auditor Fiscal de Tributos da Secretaria Municipal da Fazenda, com nível superior;"
+
+[[alteracao]]
+lei = "Lei nº 6.946/2021"
+artigo = "232"
+acao = "substituir_bloco"
+texto = "Art. 232. O Tribunal será dirigido por um Presidente eleito entre os representantes efetivos da Administração Tributária, para um mandato de 3 (três) anos, em escrutínio secreto, pelos Conselheiros, na primeira sessão ordinária de janeiro, permitida a recondução."
+
+[[alteracao]]
+lei = "Lei nº 6.946/2021"
+artigo = "233"
+acao = "substituir"
+texto = "Art. 233. As Câmaras Julgadoras, em número de 2 (duas), denominadas de Primeira e Segunda Câmaras, serão constituídas com 4 (quatro) e com 6 (seis) Conselheiros, respectivamente, observada a paridade, designados pelo Presidente do Tribunal, podendo este, a qualquer tempo, removê-los de uma câmara para outra."
+
+[[alteracao]]
+lei = "Lei nº 6.946/2021"
+artigo = "233"
+acao = "substituir"
+dispositivo = ["§ 1º"]
+texto = "§ 1 As sessões das Câmaras serão públicas, solenes e presididas pelo Presidente do TARF, que votará apenas nos casos de empate."
+
+[[alteracao]]
+lei = "Lei nº 6.946/2021"
+artigo = "237"
+acao = "substituir_bloco"
+texto = '''
+Art. 237. A representação da Procuradoria-Geral do Município no TARF será integrada por 2 (dois) Procuradores, que emitirão parecer escrito nos processos submetidos ao Tribunal, objetivando a fiel aplicação da legislação tributária e fiscal.
+§ 1º Para cada Procurador será designado um suplente, que o substituirá em suas ausências, suspeições e impedimentos.
+§ 2º Os Procuradores e seus suplentes serão designados pelo Chefe do Poder Executivo, podendo a escolha recair sobre o Procurador-Geral do Município.
+§ 3º Junto a cada Câmara Julgadora funcionará um Procurador, com seu respectivo suplente, conforme designação do Presidente do Tribunal, que poderá estabelecer sistema de revezamento.
+§ 4º O parecer de que trata o caput deste artigo será emitido no prazo de 30 (trinta) dias, contados da data do recebimento do processo na Procuradoria-Geral do Município, podendo ser prorrogado por igual período, mediante justificativa.'''
+
+[[alteracao]]
+lei = "Lei nº 6.946/2021"
+artigo = "253"
+acao = "substituir_bloco"
+texto = "Art. 253. Aplicam-se aos membros do TARF e aos representantes da Procuradoria-Geral do Município, no que couber, as regras de impedimento e suspeição previstas na Lei Federal nº 13.105, de 16 de março de 2015 (Código de Processo Civil)."
+
+[[alteracao]]
+lei = "Lei nº 6.948/2021"
+artigo = "357"
+acao = "anotar"
+texto = "prazo suspenso de 27 de março de 2020 até o fim do exercício financeiro seguinte ao do encerramento do estado de calamidade pública da Covid-19"
+
+[[alteracao]]
+lei = "Lei nº 7.793/2025"
+artigo = "408"
+acao = "substituir"
+dispositivo = ["I"]
+texto = "I - de empreitada, deduzidas as parcelas correspondentes ao valor dos materiais incorporados ao imóvel, desde que produzidos pelo prestador de serviços fora do local da obra e por ele destacadamente comercializados com a incidência do ICMS."
+
+[[alteracao]]
+lei = "Lei nº 7.793/2025"
+artigo = "408"
+acao = "revogar"
+dispositivo = ["§ 1º"]
+
+[[alteracao]]
+lei = "Lei nº 7.793/2025"
+artigo = "408"
+acao = "revogar"
+dispositivo = ["§ 2º"]
+
+[[alteracao]]
+lei = "Lei nº 7.793/2025"
+artigo = "408"
+acao = "revogar"
+dispositivo = ["§ 3º"]
+
+[[alteracao]]
+lei = "Lei nº 7.793/2025"
+artigo = "408"
+acao = "revogar"
+dispositivo = ["§ 4º"]
+
+[[alteracao]]
+lei = "Lei nº 7.793/2025"
+artigo = "408"
+acao = "revogar"
+dispositivo = ["§ 5º"]
+
+[[alteracao]]
+lei = "Lei nº 7.793/2025"
+artigo = "408"
+acao = "anotar"
+texto = "a redação do inciso I e a revogação dos §§ 1º a 5º produzem efeitos a partir de 1º de janeiro de 2026"

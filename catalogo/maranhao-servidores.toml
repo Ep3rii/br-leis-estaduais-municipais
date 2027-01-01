@@ -1,0 +1,238 @@
+[[norma]]
+id = "estatuto-servidores-maranhao"
+titulo = "Estatuto dos Servidores Públicos Civis do Maranhão"
+especie = "lei"
+identificador = "Lei estadual nº 6.107/1994"
+tema = "servidores"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_6107"
+trecho_identificador = "6.107"
+formato = "pdf"
+pendencias = ["As Leis nº 11.894/2023 e 12.286/2024 alteram o Estatuto e não estão incorporadas a este texto; cada uma tem arquivo próprio."]
+ente = "maranhao"
+
+[[norma]]
+id = "maranhao-lei-11894-2023"
+titulo = "Altera o Estatuto dos Servidores do Maranhão (2023)"
+especie = "lei"
+identificador = "Lei estadual nº 11.894/2023"
+tema = "servidores"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_11894"
+trecho_identificador = "11.894"
+formato = "pdf"
+versao_texto = "original"
+ente = "maranhao"
+
+[[norma]]
+id = "maranhao-lei-12286-2024"
+titulo = "Restabelece o art. 88 do Estatuto dos Servidores do Maranhão"
+especie = "lei"
+identificador = "Lei estadual nº 12.286/2024"
+tema = "servidores"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_12286"
+trecho_identificador = "12.286"
+formato = "pdf"
+versao_texto = "original"
+ente = "maranhao"
+
+[[norma]]
+id = "maranhao-lei-9664-2012"
+titulo = "Plano Geral de Carreiras e Cargos dos servidores do Maranhão (PGCE)"
+especie = "lei"
+identificador = "Lei estadual nº 9.664/2012"
+tema = "servidores"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_9664"
+trecho_identificador = "9.664"
+formato = "pdf"
+versao_texto = "original"
+ente = "maranhao"
+pendencias = ["Texto de 2012, sem as alterações posteriores. Neste acervo está a Lei nº 10.854/2018; a Assembleia indexa outras."]
+
+[[norma]]
+id = "maranhao-lei-10854-2018"
+titulo = "Altera o Plano Geral de Carreiras e Cargos dos servidores do Maranhão"
+especie = "lei"
+identificador = "Lei estadual nº 10.854/2018"
+tema = "servidores"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_10854"
+trecho_identificador = "10.854"
+formato = "pdf"
+versao_texto = "original"
+ente = "maranhao"
+
+[[norma]]
+id = "maranhao-lei-9860-2013"
+titulo = "Estatuto e Plano de Carreiras do Magistério da Educação Básica do Maranhão"
+especie = "lei"
+identificador = "Lei estadual nº 9.860/2013"
+tema = "servidores"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_9860"
+trecho_identificador = "9.860"
+formato = "pdf"
+versao_texto = "original"
+ente = "maranhao"
+pendencias = ["Texto de 2013, sem as alterações posteriores."]
+
+[[norma]]
+id = "maranhao-lei-6513-1995"
+titulo = "Estatuto dos Policiais Militares do Maranhão"
+especie = "lei"
+identificador = "Lei estadual nº 6.513/1995"
+tema = "servidores"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_6513"
+trecho_identificador = "6.513"
+formato = "pdf"
+versao_texto = "compilada"
+ente = "maranhao"
+pendencias = ["A última alteração incorporada que o texto cita é a Lei nº 11.223/2020; confira as posteriores na Assembleia.", "O art. 24 está no texto com o rótulo \"Ar. 24\", erro da publicação oficial."]
+artigos_ausentes_no_original = ["24"]
+
+[[norma]]
+id = "maranhao-lc-224-2020"
+titulo = "Pensão militar e contribuição dos militares do Maranhão"
+especie = "lei_complementar"
+identificador = "Lei Complementar estadual nº 224/2020"
+tema = "servidores"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LC_224"
+trecho_identificador = "224"
+formato = "pdf"
+versao_texto = "original"
+ente = "maranhao"
+
+[[norma]]
+id = "maranhao-lei-8508-2006"
+titulo = "Reorganização da Polícia Civil do Maranhão"
+especie = "lei"
+identificador = "Lei estadual nº 8.508/2006"
+tema = "servidores"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_8508"
+trecho_identificador = "8.508"
+formato = "pdf"
+versao_texto = "original"
+ente = "maranhao"
+pendencias = ["Texto de 2006, sem as alterações posteriores."]
+
+[[norma]]
+id = "maranhao-lei-11342-2020"
+titulo = "Polícia Penal do Maranhão"
+especie = "lei"
+identificador = "Lei estadual nº 11.342/2020"
+tema = "servidores"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_11342"
+trecho_identificador = "11.342"
+formato = "pdf"
+versao_texto = "original"
+ente = "maranhao"
+pendencias = ["As páginas 15 e 18 a 24 do PDF oficial são imagens, com anexos ou tabelas, e não estão no texto."]
+
+[[norma]]
+id = "maranhao-lei-6915-1997"
+titulo = "Contratação por tempo determinado no Maranhão"
+especie = "lei"
+identificador = "Lei estadual nº 6.915/1997"
+tema = "servidores"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_6915"
+trecho_identificador = "6.915"
+formato = "pdf"
+versao_texto = "original"
+ente = "maranhao"
+pendencias = ["Texto de 1997, sem as alterações posteriores. A Lei nº 11.131/2019 está neste acervo."]
+
+[[norma]]
+id = "maranhao-lei-11131-2019"
+titulo = "Altera a Lei da contratação por tempo determinado no Maranhão"
+especie = "lei"
+identificador = "Lei estadual nº 11.131/2019"
+tema = "servidores"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_11131"
+trecho_identificador = "11.131"
+formato = "pdf"
+versao_texto = "original"
+ente = "maranhao"
+artigos_ausentes_no_original = ["8"]
+
+[[norma]]
+id = "maranhao-lei-9881-2013"
+titulo = "Regras para nomeação em cargos em comissão no Maranhão"
+especie = "lei"
+identificador = "Lei estadual nº 9.881/2013"
+tema = "servidores"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_9881"
+trecho_identificador = "9.881"
+formato = "pdf"
+versao_texto = "original"
+ente = "maranhao"
+
+[[norma]]
+id = "maranhao-lei-10404-2015"
+titulo = "Reserva de vagas para negros em concursos públicos do Maranhão"
+especie = "lei"
+identificador = "Lei estadual nº 10.404/2015"
+tema = "servidores"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_10404"
+trecho_identificador = "10.404"
+formato = "pdf"
+versao_texto = "original"
+ente = "maranhao"
+
+[[norma]]
+id = "maranhao-lei-11629-2021"
+titulo = "Remuneração dos servidores do Maranhão (2021)"
+especie = "lei"
+identificador = "Lei estadual nº 11.629/2021"
+tema = "servidores"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_11629"
+trecho_identificador = "11.629"
+formato = "pdf"
+versao_texto = "original"
+ente = "maranhao"
+pendencias = ["As páginas 9 a 12 do PDF oficial são imagens, com anexos ou tabelas, e não estão no texto."]
+
+[[norma]]
+id = "maranhao-lei-12121-2023"
+titulo = "Vencimento-base e subsídio dos servidores do Maranhão (2023)"
+especie = "lei"
+identificador = "Lei estadual nº 12.121/2023"
+tema = "servidores"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_12121"
+trecho_identificador = "12.121"
+formato = "pdf"
+versao_texto = "original"
+ente = "maranhao"
+pendencias = ["As páginas 9 a 11 e 16 do PDF oficial são imagens, com anexos ou tabelas, e não estão no texto."]
+
+[[norma]]
+id = "maranhao-lei-11925-2023"
+titulo = "Política de Segurança e Saúde dos Servidores do Maranhão"
+especie = "lei"
+identificador = "Lei estadual nº 11.925/2023"
+tema = "servidores"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_11925"
+trecho_identificador = "11.925"
+formato = "pdf"
+versao_texto = "original"
+ente = "maranhao"
+
+[[norma]]
+id = "maranhao-lc-73-2004"
+titulo = "Seguridade Social dos Servidores do Maranhão"
+especie = "lei_complementar"
+identificador = "Lei Complementar estadual nº 73/2004"
+tema = "servidores"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LC_073"
+trecho_identificador = "073"
+formato = "pdf"
+versao_texto = "original"
+ente = "maranhao"
+pendencias = ["Texto de 2004. Neste acervo está a Lei Complementar nº 176/2015; a previdência estadual mudou outras vezes."]
+
+[[norma]]
+id = "maranhao-lc-176-2015"
+titulo = "Altera a Lei da Seguridade Social dos Servidores do Maranhão"
+especie = "lei_complementar"
+identificador = "Lei Complementar estadual nº 176/2015"
+tema = "servidores"
+url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LC_176"
+trecho_identificador = "176"
+formato = "pdf"
+versao_texto = "original"
+ente = "maranhao"
