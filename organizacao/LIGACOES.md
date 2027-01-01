@@ -412,15 +412,29 @@ A leitura é automática, pela frase do texto. Confira a frase em `ligacoes.json
 | plano-diretor-sao-luis | Art. 117 | alterada por | Lei nº 6.141/2016 (fora do acervo) | - |
 | plano-diretor-sao-luis-partes-promulgadas | Preâmbulo | altera | Lei nº 4.669/2006 (fora do acervo) | - |
 | sao-luis-lei-8142-2026 | Art. 223 | revoga | Decreto nº 48.215/2016 (fora do acervo) | - |
+| zoneamento-sao-luis-atualizado | Art. 6º | alterada por | sao-luis-lei-4548-2005 | - |
+| zoneamento-sao-luis-atualizado | Art. 6º | revogada por | sao-luis-lei-4548-2005 | - |
+| zoneamento-sao-luis-atualizado | Art. 120 | alterada por | sao-luis-lei-4548-2005 | - |
+| zoneamento-sao-luis-atualizado | Art. 124-A | alterada por | sao-luis-lei-4548-2005 | - |
+| zoneamento-sao-luis-atualizado | Art. 198 | revogada por | sao-luis-lei-5391-2010 | - |
+| zoneamento-sao-luis-atualizado | Art. 199 | alterada por | sao-luis-lei-5391-2010 | - |
+| zoneamento-sao-luis-atualizado | Art. 213 | alterada por | sao-luis-lei-5391-2010 | - |
+| zoneamento-sao-luis-atualizado | Art. 226 | alterada por | sao-luis-lei-5389-2010 | - |
+| zoneamento-sao-luis-atualizado | Art. 228 | alterada por | sao-luis-lei-5389-2010 | - |
+| zoneamento-sao-luis-atualizado | Art. 247 | revoga | Lei nº 2.527/1981 (fora do acervo) | - |
+| zoneamento-sao-luis-atualizado | Tabela 2 | alterada por | sao-luis-lei-5391-2010 | - |
+| zoneamento-sao-luis-atualizado | Tabela 3 | alterada por | sao-luis-lei-5391-2010 | - |
+| zoneamento-sao-luis-atualizado | Tabela I | alterada por | sao-luis-lei-5389-2010 | - |
+| zoneamento-sao-luis-atualizado | Tabela I | alterada por | sao-luis-lei-5389-2010 | - |
 | sao-luis-lei-3253-1992 | Art. 247 | revoga | Lei nº 2.527/1981 (fora do acervo) | - |
-| sao-luis-lei-4548-2005 | Preâmbulo | altera | sao-luis-lei-3253-1992 | - |
-| sao-luis-lei-4548-2005 | Art. 1º | altera | sao-luis-lei-3253-1992 | art. 6º |
-| sao-luis-lei-4548-2005 | Art. 3º | altera | sao-luis-lei-3253-1992 | art. 120 |
-| sao-luis-lei-4548-2005 | Art. 4º | altera | sao-luis-lei-3253-1992 | - |
+| sao-luis-lei-4548-2005 | Preâmbulo | altera | zoneamento-sao-luis-atualizado | - |
+| sao-luis-lei-4548-2005 | Art. 1º | altera | zoneamento-sao-luis-atualizado | art. 6º |
+| sao-luis-lei-4548-2005 | Art. 3º | altera | zoneamento-sao-luis-atualizado | art. 120 |
+| sao-luis-lei-4548-2005 | Art. 4º | altera | zoneamento-sao-luis-atualizado | - |
 | sao-luis-lei-5390-2010 | Preâmbulo | revoga | Lei nº 5.214/2009 (fora do acervo) | - |
 | sao-luis-lei-5390-2010 | Art. 1º | revoga | Lei nº 5.214/2009 (fora do acervo) | - |
-| sao-luis-lei-5390-2010 | Art. 1º | altera | sao-luis-lei-3253-1992 | art. 3º |
-| sao-luis-lei-5391-2010 | Art. 1º | revoga | sao-luis-lei-3253-1992 | art. 198 |
+| sao-luis-lei-5390-2010 | Art. 1º | altera | zoneamento-sao-luis-atualizado | art. 3º |
+| sao-luis-lei-5391-2010 | Art. 1º | revoga | zoneamento-sao-luis-atualizado | art. 198 |
 
 ## Normas citadas
 
@@ -446,13 +460,15 @@ A leitura é automática, pela frase do texto. Confira a frase em `ligacoes.json
 | Lei Complementar nº 157/2016 | 4 |
 | Lei nº 13.105/2015 | 4 |
 | Lei nº 12.651/2012 | 4 |
+| Decreto nº 6.595/1977 | 4 |
+| Decreto nº 78.129/1976 | 4 |
 | Lei nº 11.387/2020 | 3 |
 | Lei nº 6.830/1980 | 3 |
 | Lei nº 10.406/2002 | 3 |
 | Lei nº 11.184/2019 | 3 |
 | Lei nº 8.666/1993 | 3 |
 | Lei nº 6.033/2016 | 3 |
-| sao-luis-lei-3253-1992 | 3 |
+| zoneamento-sao-luis-atualizado | 3 |
 | Lei Complementar nº 174/2015 | 2 |
 | Medida Provisória nº 420/2023 | 2 |
 | Medida Provisória nº 443/2024 | 2 |
@@ -500,8 +516,10 @@ A leitura é automática, pela frase do texto. Confira a frase em `ligacoes.json
 | Lei nº 4.516/2005 | 2 |
 | Lei nº 7.759/2025 | 2 |
 | Lei nº 6.766/1979 | 2 |
-| Decreto nº 6.595/1977 | 2 |
-| Decreto nº 78.129/1976 | 2 |
+| Lei nº 4.591/1964 | 2 |
+| Lei nº 6.766 | 2 |
+| Lei nº 4.711/1965 | 2 |
+| Lei Delegada nº 33/1976 | 2 |
 | Lei Complementar nº 100/2006 | 1 |
 | Lei nº 9.051/1995 | 1 |
 | Lei nº 7.115/1983 | 1 |
@@ -602,7 +620,3 @@ A leitura é automática, pela frase do texto. Confira a frase em `ligacoes.json
 | Decreto nº 44.619/2013 | 1 |
 | Decreto nº 28.486 | 1 |
 | Lei nº 6.985/2022 | 1 |
-| Lei nº 4.591/1964 | 1 |
-| Lei nº 6.766 | 1 |
-| Lei nº 4.711/1965 | 1 |
-| Lei Delegada nº 33/1976 | 1 |

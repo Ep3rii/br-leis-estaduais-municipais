@@ -132,6 +132,13 @@ O que falta ou ainda precisa de conferência em cada norma. Gerada pela coleta; 
 
 - Os dez anexos, com mapas, índices urbanísticos e memorial das zonas, estão em caderno separado no site da Câmara e não estão no texto.
 
+## Zoneamento, Parcelamento, Uso e Ocupação do Solo de São Luís, com as alterações até 2010
+
+- Consolidação deste projeto, sem valor oficial. Inclui as Leis nº 4.548/2005, 5.389/2010, 5.390/2010 e 5.391/2010; outra lei alteradora pode não ter sido encontrada.
+- O Ministério Público pediu a nulidade das Leis nº 5.389/2010 e 5.391/2010 (processo 48062-35.2011.8.10.0001); o resultado não foi encontrado. Se forem anuladas, valem os textos de 1992 dos arts. 198, 199, 213, 226 e 228 e das Tabelas 2 e 3, que estão no arquivo sao-luis-lei-3253-1992.
+- Os desenhos do Anexo I e os mapas do Anexo IV não cabem em texto; veja a edição oficial.
+- 22 nota(s) da transcrição com possível erro ou dúvida.
+
 ## Zoneamento, Parcelamento, Uso e Ocupação do Solo de São Luís (1992)
 
 - Texto original, sem as alterações das Leis nº 4.548/2005, 5.389/2010 e 5.391/2010, que têm arquivo próprio. Outra lei alteradora pode não ter sido encontrada.
@@ -172,7 +179,7 @@ São alteradas, revogadas ou regulamentadas por normas daqui.
 - Lei nº 11.174/2019: maranhao-lei-11629-2021 (altera)
 - Lei nº 11.206/2020: maranhao-lei-11629-2021 (altera)
 - Lei nº 11.619/2021: maranhao-lei-11629-2021 (altera)
-- Lei nº 2.527/1981: sao-luis-lei-3253-1992 (revoga)
+- Lei nº 2.527/1981: sao-luis-lei-3253-1992 (revoga), zoneamento-sao-luis-atualizado (revoga)
 - Lei nº 3.758/1998: codigo-tributario-sao-luis-atualizado (revoga), sao-luis-lei-6289-2017 (revoga)
 - Lei nº 3.833/1999: codigo-tributario-sao-luis-atualizado (revoga), sao-luis-lei-6289-2017 (revoga)
 - Lei nº 3.860/1999: codigo-tributario-sao-luis-atualizado (revoga), sao-luis-lei-6289-2017 (revoga)

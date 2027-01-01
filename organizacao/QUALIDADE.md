@@ -66,6 +66,7 @@ Diz de onde veio cada texto, como foi lido e quanto foi conferido. Gerada pela c
 | Plano Diretor do Município de São Luís (Lei municipal nº 7.122/2023) | alta | texto digital | automatica | 215 | 0 | 0 | - |
 | Plano Diretor de São Luís: partes vetadas e depois promulgadas (Lei municipal nº 7.122/2023 (publicação de 27/04/2023)) | alta | texto digital | automatica | 11 | 0 | 0 | - |
 | Zoneamento, Parcelamento, Uso e Ocupação do Solo de São Luís (2026, eficácia suspensa) (Lei municipal nº 8.142/2026) | alta | texto digital | automatica | 223 | 0 | 0 | - |
+| Zoneamento, Parcelamento, Uso e Ocupação do Solo de São Luís, com as alterações até 2010 (Lei municipal nº 3.253/1992 (com as alterações até a Lei nº 5.391/2010)) | media | OCR de documento digitalizado | amostra | 248 | 8 | 22 | - |
 | Zoneamento, Parcelamento, Uso e Ocupação do Solo de São Luís (1992) (Lei municipal nº 3.253/1992) | media | OCR de documento digitalizado | amostra | 247 | 6 | 23 | - |
 | Altera o Zoneamento de São Luís: Zona Residencial 10 e Zona Industrial 3 (Itaqui) (Lei municipal nº 4.548/2005) | media | OCR de documento digitalizado | amostra | 6 | 0 | 1 | - |
 | Altera o Zoneamento de São Luís: empreendimentos de impacto e contrapartida (Lei municipal nº 5.389/2010) | media | OCR de documento digitalizado | amostra | 3 | 2 | 0 | - |
