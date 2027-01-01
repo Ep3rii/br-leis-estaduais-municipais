@@ -57,7 +57,7 @@ O que falta ou ainda precisa de conferência em cada norma. Gerada pela coleta; 
 
 ## Estatuto dos Servidores Públicos do Município de São Luís
 
-- Texto de 2006, sem as alterações posteriores. A Lei nº 8.129/2026, por exemplo, altera o Estatuto e ainda não está neste acervo.
+- Texto de 2006, sem as alterações posteriores. Pode haver outras além da Lei nº 8.129/2026.
 
 ## Plano de Cargos, Carreiras e Vencimento da Prefeitura de São Luís
 
@@ -72,13 +72,21 @@ O que falta ou ainda precisa de conferência em cada norma. Gerada pela coleta; 
 ## Plano de Cargos, Carreiras e Vencimento do Magistério de São Luís
 
 - Os Anexos I e III só estão na edição do Diário Oficial; a tabela de vencimentos do Anexo II está no texto.
-- Texto de 2008, sem as alterações posteriores. A Lei nº 7.553/2024, por exemplo, altera este Plano e ainda não está neste acervo.
+- Texto de 2008, sem as alterações posteriores. A Lei nº 7.113/2023 também mudou a tabela e não está neste acervo; pode haver reajuste depois de 2024.
 
 ## Plano de Cargos, Carreiras e Vencimentos da Guarda Municipal de São Luís
 
 - O Anexo III, com as atribuições de cada cargo, só está na edição do Diário Oficial; as tabelas dos Anexos I e II estão no texto.
-- Texto de 2011, sem as alterações posteriores. A Lei nº 8.129/2026, por exemplo, altera este Plano e ainda não está neste acervo.
+- Texto de 2011, sem as alterações posteriores. Pode haver outras além da Lei nº 8.129/2026.
 - 2 nota(s) da transcrição com possível erro ou dúvida.
+
+## Reajuste e tabela de vencimentos do Magistério de São Luís (2024)
+
+- O art. 1º cita a Lei nº 4.931 com a data de 2005; a lei é de 2008. O erro é da publicação oficial.
+
+## Subsídio da Guarda Municipal de São Luís
+
+- O demonstrativo de impacto orçamentário, na última página do PDF, não foi incluído.
 
 ## Código Tributário do Município de São Luís (texto de 2017)
 
@@ -120,11 +128,21 @@ O que falta ou ainda precisa de conferência em cada norma. Gerada pela coleta; 
 - Os anexos, com mapas e coordenadas, só estão na edição do Diário Oficial.
 - Os trechos marcados [VETADO] e depois promulgados estão no arquivo plano-diretor-sao-luis-partes-promulgadas.
 
+## Zoneamento, Parcelamento, Uso e Ocupação do Solo de São Luís (2026, eficácia suspensa)
+
+- Os dez anexos, com mapas, índices urbanísticos e memorial das zonas, estão em caderno separado no site da Câmara e não estão no texto.
+
+## Zoneamento, Parcelamento, Uso e Ocupação do Solo de São Luís (1992)
+
+- A edição oficial, de 15/04/1993, é uma digitalização antiga; falta ler por OCR e conferir. A lei teve alterações posteriores.
+- Só o link oficial; o texto ainda não está aqui.
+
 ## Normas ligadas a este acervo que ainda não estão nele
 
 São alteradas, revogadas ou regulamentadas por normas daqui.
 
 - Decreto nº 28.889/2013: maranhao-lei-10416-2016 (altera)
+- Decreto nº 48.215/2016: sao-luis-lei-8142-2026 (revoga)
 - Decreto nº 55.733/2020: sao-luis-lei-7793-2025 (revoga)
 - Decreto nº 6.035/1976: maranhao-lei-6513-1995 (revoga)
 - Lei Complementar nº 40/1998: maranhao-lc-224-2020 (altera)

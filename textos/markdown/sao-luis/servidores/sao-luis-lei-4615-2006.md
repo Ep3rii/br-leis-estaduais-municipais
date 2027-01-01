@@ -7,16 +7,19 @@ ente: "sao-luis"
 tema: "servidores"
 data_ato: "2006-06-19"
 versao_texto: "original"
+aviso_vigencia: "Texto de 2006. Os arts. 119 e 121 têm nova redação, dada pela Lei nº 8.129/2026, que está neste acervo."
 lido_por_ocr: true
 fonte: "https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/5283/PI7dZL1Xv5AMlzdmG9eHgefssBbEru-k.pdf"
 coletado_em: "2027-01-01"
 trechos_jsonl: 328
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "7c8d8a276a481f106294c5ca76fa159e791fb14b9a5718b483ebf055b64f4491"
+sha256_conteudo: "9ec818596e94da727adeef4cd34146edf2b2545e160e5e0e905095132c86bece"
 ---
 
 # Estatuto dos Servidores Públicos do Município de São Luís
 
+> **Atenção:** Texto de 2006. Os arts. 119 e 121 têm nova redação, dada pela Lei nº 8.129/2026, que está neste acervo.
+>
 > Cópia para consulta e leitura por IAs. Não substitui a publicação oficial.
 >
 > **Texto lido por OCR de um documento digitalizado.** Pode haver erros de leitura, inclusive em números e valores; confira no [documento original](https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/5283/PI7dZL1Xv5AMlzdmG9eHgefssBbEru-k.pdf) antes de usar. Os trechos `[nota da transcrição: ...]` não fazem parte da norma.

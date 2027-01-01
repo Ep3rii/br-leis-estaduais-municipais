@@ -56,12 +56,14 @@
 
 ## sao-luis / servidores
 
-- [Estatuto dos Servidores Públicos do Município de São Luís](textos/markdown/sao-luis/servidores/sao-luis-lei-4615-2006.md): Lei municipal nº 4.615/2006
+- [Estatuto dos Servidores Públicos do Município de São Luís](textos/markdown/sao-luis/servidores/sao-luis-lei-4615-2006.md): Lei municipal nº 4.615/2006. Atenção: Texto de 2006. Os arts. 119 e 121 têm nova redação, dada pela Lei nº 8.129/2026, que está neste acervo.
 - [Plano de Cargos, Carreiras e Vencimento da Prefeitura de São Luís](textos/markdown/sao-luis/servidores/sao-luis-lei-4616-2006.md): Lei municipal nº 4.616/2006
 - [Estatuto do Magistério Público Municipal de São Luís](textos/markdown/sao-luis/servidores/sao-luis-lei-4749-2007.md): Lei municipal nº 4.749/2007
-- [Plano de Cargos, Carreiras e Vencimento do Magistério de São Luís](textos/markdown/sao-luis/servidores/sao-luis-lei-4931-2008.md): Lei municipal nº 4.931/2008
+- [Plano de Cargos, Carreiras e Vencimento do Magistério de São Luís](textos/markdown/sao-luis/servidores/sao-luis-lei-4931-2008.md): Lei municipal nº 4.931/2008. Atenção: Texto de 2008. A tabela de vencimentos do Anexo II foi substituída; a versão de 2024 está na Lei nº 7.553/2024, neste acervo.
 - [Altera o Plano de Cargos da Prefeitura de São Luís: parágrafo único do art. 72](textos/markdown/sao-luis/servidores/sao-luis-lei-4932-2008.md): Lei municipal nº 4.932/2008
-- [Plano de Cargos, Carreiras e Vencimentos da Guarda Municipal de São Luís](textos/markdown/sao-luis/servidores/sao-luis-lei-5509-2011.md): Lei municipal nº 5.509/2011
+- [Plano de Cargos, Carreiras e Vencimentos da Guarda Municipal de São Luís](textos/markdown/sao-luis/servidores/sao-luis-lei-5509-2011.md): Lei municipal nº 5.509/2011. Atenção: Texto de 2011. A Lei nº 8.129/2026, neste acervo, revogou os arts. 23 e 24 e o Anexo II e criou o subsídio da carreira.
+- [Reajuste e tabela de vencimentos do Magistério de São Luís (2024)](textos/markdown/sao-luis/servidores/sao-luis-lei-7553-2024.md): Lei municipal nº 7.553/2024
+- [Subsídio da Guarda Municipal de São Luís](textos/markdown/sao-luis/servidores/sao-luis-lei-8129-2026.md): Lei municipal nº 8.129/2026
 
 ## sao-luis / tributario
 
@@ -81,3 +83,5 @@
 
 - [Plano Diretor do Município de São Luís](textos/markdown/sao-luis/urbanismo/plano-diretor-sao-luis.md): Lei municipal nº 7.122/2023
 - [Plano Diretor de São Luís: partes vetadas e depois promulgadas](textos/markdown/sao-luis/urbanismo/plano-diretor-sao-luis-partes-promulgadas.md): Lei municipal nº 7.122/2023 (publicação de 27/04/2023)
+- [Zoneamento, Parcelamento, Uso e Ocupação do Solo de São Luís (2026, eficácia suspensa)](textos/markdown/sao-luis/urbanismo/sao-luis-lei-8142-2026.md): Lei municipal nº 8.142/2026. Atenção: Eficácia suspensa por decisão liminar da Vara de Interesses Difusos e Coletivos de São Luís desde 16/11/2026, prorrogada por prazo indeterminado em dezembro de 2026. Enquanto durar a suspensão, aplica-se a Lei nº 3.253/1992. Situação verificada na imprensa em 01/01/2027; confira antes de usar.
+- [Zoneamento, Parcelamento, Uso e Ocupação do Solo de São Luís (1992)](https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/9122/VGZ7P7PqDAdihdF5x0EAGKU97t9aY6n4.pdf): Lei municipal nº 3.253/1992 (só na fonte oficial). Atenção: Voltou a ser aplicada com a suspensão da Lei nº 8.142/2026. Situação verificada na imprensa em 01/01/2027; confira antes de usar.

@@ -7,16 +7,19 @@ ente: "sao-luis"
 tema: "servidores"
 data_ato: "2011-09-01"
 versao_texto: "original"
+aviso_vigencia: "Texto de 2011. A Lei nº 8.129/2026, neste acervo, revogou os arts. 23 e 24 e o Anexo II e criou o subsídio da carreira."
 lido_por_ocr: true
 fonte: "https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/4125/jb626TkmhrKlrK8yfjoAMoL1LSH1Azrx.pdf"
 coletado_em: "2027-01-01"
 trechos_jsonl: 104
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "1ca09d3e503b62eef94787f15cb4e0ad910b35e4e5e2f25983490e93ef088ae7"
+sha256_conteudo: "63fd7a2c6b004216eff66756106957a629d8c28b91fdc8edfbdfd35ee31fcd04"
 ---
 
 # Plano de Cargos, Carreiras e Vencimentos da Guarda Municipal de São Luís
 
+> **Atenção:** Texto de 2011. A Lei nº 8.129/2026, neste acervo, revogou os arts. 23 e 24 e o Anexo II e criou o subsídio da carreira.
+>
 > Cópia para consulta e leitura por IAs. Não substitui a publicação oficial.
 >
 > **Texto lido por OCR de um documento digitalizado.** Pode haver erros de leitura, inclusive em números e valores; confira no [documento original](https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/4125/jb626TkmhrKlrK8yfjoAMoL1LSH1Azrx.pdf) antes de usar. Os trechos `[nota da transcrição: ...]` não fazem parte da norma.

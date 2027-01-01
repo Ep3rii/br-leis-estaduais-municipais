@@ -11,7 +11,7 @@ fonte: "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_12286"
 coletado_em: "2027-01-01"
 trechos_jsonl: 13
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "749e59920461ff982be6632a1b8af6ae5ff8f382854e011dbb039eaa8edfa83d"
+sha256_conteudo: "8b1fc4139b7fd96abb27c10c0e49d9accc6f3a8594888b5a08243ccff5b8e7ea"
 ---
 
 # Restabelece o art. 88 do Estatuto dos Servidores do Maranhão
@@ -32,9 +32,7 @@ Fica repristinado, a partir da publicação desta Lei, na sua redação original
 
 ###### Art. 2º
 
-Fica acrescentada a Seção V, “Da Gratificação de Aumento de Produtividade” ao
-
-##### Capítulo VI, da Lei no 10.765, de 29 de dezembro de 2017: “CAPÍTULO VI (...) “Seção V” Da Gratificação de Aumento de Produtividade
+Fica acrescentada a Seção V, “Da Gratificação de Aumento de Produtividade” ao Capítulo VI, da Lei no 10.765, de 29 de dezembro de 2017: “CAPÍTULO VI (...) “Seção V” Da Gratificação de Aumento de Produtividade
 
 ###### Art. 25-B
 

@@ -78,6 +78,7 @@ A leitura é automática, pela frase do texto. Confira a frase em `ligacoes.json
 | maranhao-lei-11894-2023 | Preâmbulo | altera | estatuto-servidores-maranhao | - |
 | maranhao-lei-11894-2023 | Art. 1º | altera | estatuto-servidores-maranhao | art. 39 |
 | maranhao-lei-12286-2024 | Preâmbulo | altera | Lei nº 10.765/2017 (fora do acervo) | - |
+| maranhao-lei-12286-2024 | Art. 2º | altera | Lei nº 10.765/2017 (fora do acervo) | - |
 | maranhao-lei-10854-2018 | Preâmbulo | altera | maranhao-lei-9664-2012 | - |
 | maranhao-lei-10854-2018 | Preâmbulo | revoga | Lei nº 9.299/2010 (fora do acervo) | - |
 | maranhao-lei-10854-2018 | Art. 1º | altera | maranhao-lei-9664-2012 | - |
@@ -304,6 +305,10 @@ A leitura é automática, pela frase do texto. Confira a frase em `ligacoes.json
 | sao-luis-lei-4931-2008 | Art. 77 | revoga | sao-luis-lei-4749-2007 | art. 7º |
 | sao-luis-lei-4932-2008 | Preâmbulo | altera | sao-luis-lei-4616-2006 | art. 72 |
 | sao-luis-lei-4932-2008 | Art. 1º | altera | sao-luis-lei-4616-2006 | art. 72 |
+| sao-luis-lei-7553-2024 | Preâmbulo | alterada por | Lei nº 7.113/2023 (fora do acervo) | - |
+| sao-luis-lei-7553-2024 | Art. 1º | alterada por | Lei nº 7.113/2023 (fora do acervo) | - |
+| sao-luis-lei-7553-2024 | Art. 2º | alterada por | Lei nº 7.113/2023 (fora do acervo) | - |
+| sao-luis-lei-8129-2026 | Art. 8º | altera | sao-luis-lei-4615-2006 | art. 119 |
 | sao-luis-lei-6289-2017 | Art. 570 | revoga | Lei nº 3.758/1998 (fora do acervo) | - |
 | sao-luis-lei-6289-2017 | Art. 570 | revoga | Lei nº 3.833/1999 (fora do acervo) | - |
 | sao-luis-lei-6289-2017 | Art. 570 | revoga | Lei nº 3.860/1999 (fora do acervo) | - |
@@ -406,6 +411,7 @@ A leitura é automática, pela frase do texto. Confira a frase em `ligacoes.json
 | plano-diretor-sao-luis | Art. 34 | altera | Lei nº 10.257/2001 (fora do acervo) | art. 40 |
 | plano-diretor-sao-luis | Art. 117 | alterada por | Lei nº 6.141/2016 (fora do acervo) | - |
 | plano-diretor-sao-luis-partes-promulgadas | Preâmbulo | altera | Lei nº 4.669/2006 (fora do acervo) | - |
+| sao-luis-lei-8142-2026 | Art. 223 | revoga | Decreto nº 48.215/2016 (fora do acervo) | - |
 
 ## Normas citadas
 
@@ -413,7 +419,7 @@ A leitura é automática, pela frase do texto. Confira a frase em `ligacoes.json
 | --- | --- |
 | estatuto-servidores-maranhao | 17 |
 | Lei Complementar nº 123/2006 | 16 |
-| Lei nº 10.257/2001 | 12 |
+| Lei nº 10.257/2001 | 14 |
 | sao-luis-lei-4615-2006 | 11 |
 | Lei nº 8.137/1990 | 10 |
 | Lei Complementar nº 116/2003 | 9 |
@@ -430,6 +436,7 @@ A leitura é automática, pela frase do texto. Confira a frase em `ligacoes.json
 | Lei nº 5.172/1966 | 4 |
 | Lei Complementar nº 157/2016 | 4 |
 | Lei nº 13.105/2015 | 4 |
+| Lei nº 12.651/2012 | 4 |
 | Lei nº 11.387/2020 | 3 |
 | Lei nº 6.830/1980 | 3 |
 | Lei nº 10.406/2002 | 3 |
@@ -453,6 +460,7 @@ A leitura é automática, pela frase do texto. Confira a frase em `ligacoes.json
 | Lei nº 10.388/2015 | 2 |
 | Lei nº 9.394/1996 | 2 |
 | Lei nº 2.728/1985 | 2 |
+| sao-luis-lei-4931-2008 | 2 |
 | Decreto-lei nº 406/1968 | 2 |
 | Lei nº 8.397/1992 | 2 |
 | Lei nº 1.844/1969 | 2 |
@@ -480,6 +488,8 @@ A leitura é automática, pela frase do texto. Confira a frase em `ligacoes.json
 | Lei Delegada nº 21/1975 | 2 |
 | Lei nº 12.587/2012 | 2 |
 | Lei nº 4.516/2005 | 2 |
+| Lei nº 7.759/2025 | 2 |
+| Lei nº 6.766/1979 | 2 |
 | Lei Complementar nº 100/2006 | 1 |
 | Lei nº 9.051/1995 | 1 |
 | Lei nº 7.115/1983 | 1 |
@@ -555,6 +565,8 @@ A leitura é automática, pela frase do texto. Confira a frase em `ligacoes.json
 | Lei nº 8.429/1992 | 1 |
 | Lei nº 11.301/2006 | 1 |
 | Lei nº 4.474/2005 | 1 |
+| Lei nº 4.931/2005 | 1 |
+| sao-luis-lei-5509-2011 | 1 |
 | Lei Complementar nº 123/2003 | 1 |
 | Lei nº 3.758/1998 | 1 |
 | Decreto nº 55.115/2020 | 1 |
@@ -570,3 +582,11 @@ A leitura é automática, pela frase do texto. Confira a frase em `ligacoes.json
 | Lei nº 4.611/2006 | 1 |
 | Lei nº 4.851/2007 | 1 |
 | Lei nº 10.257/2021 | 1 |
+| Lei nº 9.985/2000 | 1 |
+| Decreto nº 62.504/1968 | 1 |
+| Lei Complementar nº 140/2011 | 1 |
+| Lei nº 4.590/2006 | 1 |
+| Lei nº 10.257 | 1 |
+| Decreto nº 44.619/2013 | 1 |
+| Decreto nº 28.486 | 1 |
+| Lei nº 6.985/2022 | 1 |

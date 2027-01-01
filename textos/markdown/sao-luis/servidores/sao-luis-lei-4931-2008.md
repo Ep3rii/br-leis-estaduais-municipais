@@ -7,16 +7,19 @@ ente: "sao-luis"
 tema: "servidores"
 data_ato: "2008-04-07"
 versao_texto: "original"
+aviso_vigencia: "Texto de 2008. A tabela de vencimentos do Anexo II foi substituída; a versão de 2024 está na Lei nº 7.553/2024, neste acervo."
 lido_por_ocr: true
 fonte: "https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/5702/2_zd4vQbRBRML97JI0uuyXphRp0YDH3b.pdf"
 coletado_em: "2027-01-01"
 trechos_jsonl: 81
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "498ba6fdf4299b32df658335605712e3a697593316eb8db25682ea93f4fc8170"
+sha256_conteudo: "5eefe5f593aa6ad7a7d985420e5674273ab8db7c92445b262ab723b004ec2d47"
 ---
 
 # Plano de Cargos, Carreiras e Vencimento do Magistério de São Luís
 
+> **Atenção:** Texto de 2008. A tabela de vencimentos do Anexo II foi substituída; a versão de 2024 está na Lei nº 7.553/2024, neste acervo.
+>
 > Cópia para consulta e leitura por IAs. Não substitui a publicação oficial.
 >
 > **Texto lido por OCR de um documento digitalizado.** Pode haver erros de leitura, inclusive em números e valores; confira no [documento original](https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/5702/2_zd4vQbRBRML97JI0uuyXphRp0YDH3b.pdf) antes de usar. Os trechos `[nota da transcrição: ...]` não fazem parte da norma.

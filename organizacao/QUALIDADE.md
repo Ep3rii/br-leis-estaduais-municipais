@@ -49,6 +49,8 @@ Diz de onde veio cada texto, como foi lido e quanto foi conferido. Gerada pela c
 | Plano de Cargos, Carreiras e Vencimento do Magistério de São Luís (Lei municipal nº 4.931/2008) | media | OCR de documento digitalizado | amostra | 79 | 0 | 0 | - |
 | Altera o Plano de Cargos da Prefeitura de São Luís: parágrafo único do art. 72 (Lei municipal nº 4.932/2008) | alta | OCR de documento digitalizado | integral | 3 | 0 | 0 | - |
 | Plano de Cargos, Carreiras e Vencimentos da Guarda Municipal de São Luís (Lei municipal nº 5.509/2011) | media | OCR de documento digitalizado | amostra | 98 | 0 | 2 | - |
+| Reajuste e tabela de vencimentos do Magistério de São Luís (2024) (Lei municipal nº 7.553/2024) | alta | texto digital | automatica | 5 | 0 | 0 | - |
+| Subsídio da Guarda Municipal de São Luís (Lei municipal nº 8.129/2026) | alta | texto digital | automatica | 13 | 0 | 0 | - |
 | Código Tributário do Município de São Luís (texto de 2017) (Lei municipal nº 6.289/2017) | media | OCR de documento digitalizado | amostra | 570 | 17 | 32 | - |
 | Código Tributário do Município de São Luís, com as alterações até 2025 (Lei municipal nº 6.289/2017 (com as alterações até a Lei nº 7.793/2025)) | media | OCR de documento digitalizado | amostra | 571 | 17 | 32 | - |
 | Altera o Código Tributário de São Luís: documento de arrecadação e pagamento por cartão (Lei municipal nº 6.406/2018) | media | OCR de documento digitalizado | amostra | 19 | 0 | 0 | - |
@@ -63,3 +65,5 @@ Diz de onde veio cada texto, como foi lido e quanto foi conferido. Gerada pela c
 | Lei Orgânica do Município de São Luís (Lei Orgânica de São Luís (até a Emenda nº 006/2023)) | alta | texto digital | automatica | 355 | 0 | 0 | - |
 | Plano Diretor do Município de São Luís (Lei municipal nº 7.122/2023) | alta | texto digital | automatica | 215 | 0 | 0 | - |
 | Plano Diretor de São Luís: partes vetadas e depois promulgadas (Lei municipal nº 7.122/2023 (publicação de 27/04/2023)) | alta | texto digital | automatica | 11 | 0 | 0 | - |
+| Zoneamento, Parcelamento, Uso e Ocupação do Solo de São Luís (2026, eficácia suspensa) (Lei municipal nº 8.142/2026) | alta | texto digital | automatica | 223 | 0 | 0 | - |
+| Zoneamento, Parcelamento, Uso e Ocupação do Solo de São Luís (1992) (Lei municipal nº 3.253/1992) | - | só link | - | 0 | 0 | 0 | - |
