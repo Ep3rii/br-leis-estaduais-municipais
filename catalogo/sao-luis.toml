@@ -61,7 +61,64 @@ identificador = "Lei municipal nº 3.253/1992"
 tema = "urbanismo"
 url_oficial = "https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/9122/VGZ7P7PqDAdihdF5x0EAGKU97t9aY6n4.pdf"
 trecho_identificador = "3.253"
-formato = "somente_link"
-aviso_vigencia = "Voltou a ser aplicada com a suspensão da Lei nº 8.142/2026. Situação verificada na imprensa em 01/01/2027; confira antes de usar."
-pendencias = ["A edição oficial, de 15/04/1993, é uma digitalização antiga; falta ler por OCR e conferir. A lei teve alterações posteriores."]
+formato = "transcricao"
+versao_texto = "original"
 ente = "sao-luis"
+conferencia = "amostra"
+aviso_vigencia = "Voltou a ser aplicada com a suspensão da Lei nº 8.142/2026. Situação verificada na imprensa em 01/01/2027; confira antes de usar."
+pendencias = ["Texto original, sem as alterações das Leis nº 4.548/2005, 5.389/2010 e 5.391/2010, que têm arquivo próprio. Outra lei alteradora pode não ter sido encontrada.", "Os desenhos do Anexo I e os mapas do Anexo IV não cabem em texto; veja a edição oficial."]
+
+[[norma]]
+id = "sao-luis-lei-4548-2005"
+titulo = "Altera o Zoneamento de São Luís: Zona Residencial 10 e Zona Industrial 3 (Itaqui)"
+especie = "lei"
+identificador = "Lei municipal nº 4.548/2005"
+tema = "urbanismo"
+url_oficial = "https://leismunicipais.com.br/a/ma/s/sao-luis/lei-ordinaria/2005/455/4548/lei-ordinaria-n-4548-2005-altera-a-lei-n-3253-de-29-de-dezembro-de-1992-que-dispoe-sobre-o-zoneamento-uso-e-ocupacao-do-solo-urbano-e-da-outras-providencias"
+trecho_identificador = "4.548"
+formato = "transcricao"
+versao_texto = "original"
+ente = "sao-luis"
+conferencia = "amostra"
+pendencias = ["Texto lido da edição oficial nº 232, de 09/12/2005. O link é de outro site porque essa edição também traz dados pessoais de servidores."]
+
+[[norma]]
+id = "sao-luis-lei-5389-2010"
+titulo = "Altera o Zoneamento de São Luís: empreendimentos de impacto e contrapartida"
+especie = "lei"
+identificador = "Lei municipal nº 5.389/2010"
+tema = "urbanismo"
+url_oficial = "https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/4348/UTg8m5Wsvw1EYRl0OeW_5lBs1TiFMROh.pdf"
+trecho_identificador = "5.389"
+formato = "transcricao"
+versao_texto = "original"
+ente = "sao-luis"
+conferencia = "amostra"
+pendencias = ["O Ministério Público pediu a nulidade desta lei em ação civil pública de 2011 (processo 48062-35.2011.8.10.0001); o resultado não foi encontrado."]
+
+[[norma]]
+id = "sao-luis-lei-5390-2010"
+titulo = "Revoga a Lei nº 5.214/2009, que alterava o Zoneamento de São Luís"
+especie = "lei"
+identificador = "Lei municipal nº 5.390/2010"
+tema = "urbanismo"
+url_oficial = "https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/4348/UTg8m5Wsvw1EYRl0OeW_5lBs1TiFMROh.pdf"
+trecho_identificador = "5.390"
+formato = "transcricao"
+versao_texto = "original"
+ente = "sao-luis"
+conferencia = "amostra"
+
+[[norma]]
+id = "sao-luis-lei-5391-2010"
+titulo = "Altera o Zoneamento de São Luís: pilotis, garagens, afastamentos e vãos de iluminação"
+especie = "lei"
+identificador = "Lei municipal nº 5.391/2010"
+tema = "urbanismo"
+url_oficial = "https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/4348/UTg8m5Wsvw1EYRl0OeW_5lBs1TiFMROh.pdf"
+trecho_identificador = "5.391"
+formato = "transcricao"
+versao_texto = "original"
+ente = "sao-luis"
+conferencia = "amostra"
+pendencias = ["O Ministério Público pediu a nulidade desta lei em ação civil pública de 2011 (processo 48062-35.2011.8.10.0001); o resultado não foi encontrado."]
