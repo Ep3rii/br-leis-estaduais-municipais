@@ -37,6 +37,7 @@ tema = "maranhao-tributario"
 url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_7799"
 trecho_identificador = "7.799"
 formato = "pdf"
+versao_texto = "original"
 
 [[norma]]
 id = "estatuto-servidores-maranhao"

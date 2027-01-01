@@ -1,17 +1,18 @@
-name: Atualizar textos
+name: Validar catálogo
 
 on:
   push:
     branches: [main]
     paths: ["catalogo/**", "requirements.txt", ".github/workflows/**"]
   pull_request:
-  schedule:
-    - cron: "52 7 * * 1"
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: write # exigido pelo fluxo reutilizável
 
 jobs:
   atualizar:
     uses: Ep3rii/br-legislacao-nucleo/.github/workflows/atualizar-textos.yml@main
+    with:
+      # O site da Assembleia Legislativa não responde ao GitHub.
+      coletar: false
