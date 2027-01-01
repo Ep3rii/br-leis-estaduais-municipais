@@ -48,6 +48,7 @@ br-legislacao coletar --entrada PASTA --exigir-todas
 - **Sistema Tributário do Maranhão (Lei nº 7.799/2002):** consolidado pela Secretaria da Fazenda em 20/11/2026. As redações revogadas, riscadas no original, foram omitidas.
 - **Plano Diretor de São Luís (Lei nº 7.122/2023):** a lei saiu com trechos marcados `[VETADO]`. Parte deles foi promulgada depois e está no arquivo `plano-diretor-sao-luis-partes-promulgadas`. Leia os dois juntos. Os anexos, com mapas e coordenadas, só estão na edição do Diário Oficial.
 - **Código Tributário de São Luís (Lei nº 6.289/2017) e leis que o alteram:** só há links. Os arquivos oficiais são digitalizações, com erros de leitura que poderiam trocar alíquotas e números de artigos.
+- **Diário Oficial do Município:** as edições não são copiadas para cá; cada norma traz o link da edição oficial.
 
 A conversão é automática e pode conter erros. Estes textos não substituem a publicação oficial.
 

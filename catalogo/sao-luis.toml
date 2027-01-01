@@ -47,7 +47,7 @@ formato = "somente_link"
 
 [[norma]]
 id = "sao-luis-lei-6406-2018"
-titulo = "Altera o Código Tributário de São Luís"
+titulo = "Altera o Código Tributário de São Luís: documento de arrecadação e pagamento por cartão"
 especie = "lei"
 identificador = "Lei municipal nº 6.406/2018"
 tema = "sao-luis-tributario"
@@ -57,7 +57,7 @@ formato = "somente_link"
 
 [[norma]]
 id = "sao-luis-lei-6864-2020"
-titulo = "Altera o Código Tributário de São Luís"
+titulo = "Altera o Código Tributário de São Luís: composição do Tribunal Administrativo de Recursos Fiscais"
 especie = "lei"
 identificador = "Lei municipal nº 6.864/2020"
 tema = "sao-luis-tributario"
@@ -67,7 +67,7 @@ formato = "somente_link"
 
 [[norma]]
 id = "sao-luis-lei-6876-2020"
-titulo = "Altera o Código Tributário de São Luís"
+titulo = "Altera o Código Tributário de São Luís: local de incidência e partilha do ISSQN"
 especie = "lei"
 identificador = "Lei municipal nº 6.876/2020"
 tema = "sao-luis-tributario"
@@ -77,7 +77,7 @@ formato = "somente_link"
 
 [[norma]]
 id = "sao-luis-lei-6940-2021"
-titulo = "Altera o Código Tributário de São Luís"
+titulo = "Altera o Código Tributário de São Luís e recepciona a Lei Complementar nº 183/2021"
 especie = "lei"
 identificador = "Lei municipal nº 6.940/2021"
 tema = "sao-luis-tributario"
@@ -87,7 +87,7 @@ formato = "somente_link"
 
 [[norma]]
 id = "sao-luis-lei-6946-2021"
-titulo = "Altera o Código Tributário de São Luís"
+titulo = "Altera o Código Tributário de São Luís: membros do Tribunal Administrativo de Recursos Fiscais"
 especie = "lei"
 identificador = "Lei municipal nº 6.946/2021"
 tema = "sao-luis-tributario"
@@ -97,7 +97,7 @@ formato = "somente_link"
 
 [[norma]]
 id = "sao-luis-lei-6948-2021"
-titulo = "Suspende prazo do art. 357 do Código Tributário de São Luís"
+titulo = "Suspende o prazo do art. 357 do Código Tributário de São Luís em razão da pandemia"
 especie = "lei"
 identificador = "Lei municipal nº 6.948/2021"
 tema = "sao-luis-tributario"
@@ -107,7 +107,7 @@ formato = "somente_link"
 
 [[norma]]
 id = "sao-luis-lei-7793-2025"
-titulo = "Altera o art. 408 do Código Tributário de São Luís"
+titulo = "Altera o art. 408 do Código Tributário de São Luís: deduções do ISSQN na empreitada"
 especie = "lei"
 identificador = "Lei municipal nº 7.793/2025"
 tema = "sao-luis-tributario"
@@ -117,7 +117,7 @@ formato = "somente_link"
 
 [[norma]]
 id = "sao-luis-lei-7699-2024"
-titulo = "IPTU de São Luís"
+titulo = "Regras de lançamento do IPTU de São Luís"
 especie = "lei"
 identificador = "Lei municipal nº 7.699/2024"
 tema = "sao-luis-tributario"
@@ -127,7 +127,7 @@ formato = "somente_link"
 
 [[norma]]
 id = "sao-luis-lei-7808-2025"
-titulo = "ITBI de São Luís"
+titulo = "Isenção de ITBI para imóveis de programas habitacionais de baixa renda em São Luís"
 especie = "lei"
 identificador = "Lei municipal nº 7.808/2025"
 tema = "sao-luis-tributario"
