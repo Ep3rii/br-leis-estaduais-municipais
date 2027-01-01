@@ -1,6 +1,6 @@
 # Legislação do Maranhão e de São Luís
 
-Constituição e leis do Estado do Maranhão, com as fontes oficiais do Município de São Luís.
+Constituição e leis do Estado do Maranhão, e Lei Orgânica, Plano Diretor e fontes tributárias do Município de São Luís.
 
 ## Onde está cada coisa
 
@@ -29,21 +29,25 @@ A coleta é manual; veja os limites abaixo. Um arquivo só muda quando o texto d
 | Arquivo | Normas |
 |---|---|
 | `catalogo/maranhao.toml` | 5 |
+| `catalogo/sao-luis.toml` | 13 |
 
 Para incluir uma norma, acrescente uma ficha em `catalogo/` e envie. Os campos estão descritos no [br-legislacao-nucleo](https://github.com/Ep3rii/br-legislacao-nucleo).
 
 ## Limites
 
-**Coleta manual.** O site da Assembleia Legislativa do Maranhão não responde ao GitHub, então os textos são atualizados por quem rodar o coletor em um computador no Brasil:
+**Coleta manual.** A Assembleia Legislativa do Maranhão não responde ao GitHub. A Câmara de São Luís e a Secretaria da Fazenda do Estado não aceitam programas: os PDFs da Lei Orgânica e da Lei nº 7.799/2002 são baixados por uma pessoa, no navegador. Os textos são atualizados por quem rodar o coletor em um computador no Brasil, com os dois PDFs salvos em uma pasta:
 
 ```bash
 pip install -r requirements.txt
-br-legislacao coletar
+br-legislacao coletar --entrada PASTA --exigir-todas
 ```
 
-**Atenção às versões.** A Constituição está consolidada até a Emenda nº 101/2024, e as Emendas nº 102 e 103/2025 estão em arquivos separados. O Sistema Tributário (Lei nº 7.799/2002) é o texto original, sem as alterações posteriores. O Estatuto dos Servidores traz as alterações que a Assembleia incluiu no arquivo.
+**Atenção às versões.**
 
-**São Luís só tem links por enquanto.** Falta localizar, em site oficial, arquivo estável da Lei Orgânica, do Código Tributário (Lei nº 6.289/2017) e do Plano Diretor (Lei nº 7.122/2023). Com o endereço oficial de cada texto, basta acrescentar a ficha em `catalogo/`.
+- **Constituição do Maranhão:** consolidada até a Emenda nº 101/2024. As Emendas nº 102 e 103/2025 estão em arquivos separados.
+- **Sistema Tributário do Maranhão (Lei nº 7.799/2002):** consolidado pela Secretaria da Fazenda em 20/11/2026. As redações revogadas, riscadas no original, foram omitidas.
+- **Plano Diretor de São Luís (Lei nº 7.122/2023):** a lei saiu com trechos marcados `[VETADO]`. Parte deles foi promulgada depois e está no arquivo `plano-diretor-sao-luis-partes-promulgadas`. Leia os dois juntos. Os anexos, com mapas e coordenadas, só estão na edição do Diário Oficial.
+- **Código Tributário de São Luís (Lei nº 6.289/2017) e leis que o alteram:** só há links. Os arquivos oficiais são digitalizações, com erros de leitura que poderiam trocar alíquotas e números de artigos.
 
 A conversão é automática e pode conter erros. Estes textos não substituem a publicação oficial.
 
@@ -51,8 +55,9 @@ A conversão é automática e pode conter erros. Estes textos não substituem a 
 
 - [LexML Brasil (filtro estadual e municipal)](https://www.lexml.gov.br/)
 - [Assembleia Legislativa do Maranhão](https://www.al.ma.leg.br/)
-- [Secretaria da Fazenda do Maranhão](https://www.sefaz.ma.gov.br/)
+- [Secretaria da Fazenda do Maranhão](https://portal-sgc.sefaz.ma.gov.br/portal/legislacao)
 - [Prefeitura de São Luís](https://www.saoluis.ma.gov.br/)
+- [Câmara Municipal de São Luís](https://www.cmsaoluis.ma.gov.br/legislacao)
 - [Diário Oficial de São Luís](https://diariooficial.saoluis.ma.gov.br/)
 - [Secretaria da Fazenda de São Luís](https://www.semfaz.saoluis.ma.gov.br/)
 
