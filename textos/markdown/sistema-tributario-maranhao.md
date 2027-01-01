@@ -8,9 +8,9 @@ data_ato: "2002-12-19"
 versao_texto: "original"
 fonte: "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_7799"
 coletado_em: "2026-12-31"
-artigos: 253
+trechos_jsonl: 1066
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "ad93cd4dacf1f090ab3afe41aa0cda3deab9fb7b8b34995c80d23f4550915acb"
+sha256_conteudo: "78d99f3c9dbd5ac25ea549b8b8fbd67797856b54ecb2a29612155853e3c34419"
 ---
 
 # Sistema Tributário do Estado do Maranhão (ICMS, IPVA e ITCD)

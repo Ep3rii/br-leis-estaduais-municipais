@@ -8,9 +8,9 @@ data_ato: null
 versao_texto: "publicada_pelo_orgao"
 fonte: "https://arquivos.al.ma.leg.br:8443/ged/legislacao/EC_102"
 coletado_em: "2026-12-31"
-artigos: 6
+trechos_jsonl: 7
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "cfa0a78d9ca9e8c730394bab4d7904eafce93afd535db574cc22120a290a7dbd"
+sha256_conteudo: "e5206fff705bb0c1ae3eadb480aebdb60af9cc4c65f48fe70ad9f5bf5e504b0b"
 ---
 
 # Emenda Constitucional nº 102 do Maranhão

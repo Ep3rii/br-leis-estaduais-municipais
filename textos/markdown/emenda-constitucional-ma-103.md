@@ -8,9 +8,9 @@ data_ato: null
 versao_texto: "publicada_pelo_orgao"
 fonte: "https://arquivos.al.ma.leg.br:8443/ged/legislacao/EC_103"
 coletado_em: "2026-12-31"
-artigos: 3
+trechos_jsonl: 4
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "a2fe5a3a63e3d978fea097241d6a877e243e4453527ead3aed15ce8350a620f6"
+sha256_conteudo: "b39d805109009e0028f43684ea058455a71f8fa0bc48a2e7b80d0ccc1d1795aa"
 ---
 
 # Emenda Constitucional nº 103 do Maranhão

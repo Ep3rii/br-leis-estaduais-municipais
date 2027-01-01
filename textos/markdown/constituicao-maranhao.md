@@ -8,9 +8,9 @@ data_ato: null
 versao_texto: "publicada_pelo_orgao"
 fonte: "https://www.al.ma.leg.br/sitealema/wp-content/uploads/2025/11/Constituicao-MA-nov25.pdf"
 coletado_em: "2026-12-31"
-artigos: 367
+trechos_jsonl: 372
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "09fc6ec364033d1ac97539d8b6920988b4a6504e4bdee053fcb5e3f584601433"
+sha256_conteudo: "f6b1c6600b65af6db8d75d00aedc3eb04f8c055f40ec0e055b0fa1c7980f76e9"
 ---
 
 # Constituição do Estado do Maranhão

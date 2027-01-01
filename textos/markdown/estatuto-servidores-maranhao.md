@@ -8,9 +8,9 @@ data_ato: "1994-07-27"
 versao_texto: "publicada_pelo_orgao"
 fonte: "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_6107"
 coletado_em: "2026-12-31"
-artigos: 313
+trechos_jsonl: 315
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "db598d57582864be1a35d9e06c1e9c1e30a28e9db66368cda5057f2d66be23d1"
+sha256_conteudo: "e1f44ced42156e1027841b26926eb39a5c06c34a516e3b011e4a9d138a4c955c"
 ---
 
 # Estatuto dos Servidores Públicos Civis do Maranhão
