@@ -43,7 +43,7 @@ br-legislacao coletar
 
 **Atenção às versões.** A Constituição está consolidada até a Emenda nº 101/2024, e as Emendas nº 102 e 103/2025 estão em arquivos separados. O Sistema Tributário (Lei nº 7.799/2002) é o texto original, sem as alterações posteriores. O Estatuto dos Servidores traz as alterações que a Assembleia incluiu no arquivo.
 
-**São Luís só tem links por enquanto.** Falta localizar, em site oficial, arquivo estável da Lei Orgânica, do Código Tributário (Lei nº 6.289/2017) nem do Plano Diretor (Lei nº 7.122/2023). Com o endereço oficial de cada texto, basta acrescentar a ficha em `catalogo/`.
+**São Luís só tem links por enquanto.** Falta localizar, em site oficial, arquivo estável da Lei Orgânica, do Código Tributário (Lei nº 6.289/2017) e do Plano Diretor (Lei nº 7.122/2023). Com o endereço oficial de cada texto, basta acrescentar a ficha em `catalogo/`.
 
 A conversão é automática e pode conter erros. Estes textos não substituem a publicação oficial.
 
