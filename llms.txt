@@ -1,0 +1,17 @@
+# Legislação do Maranhão e de São Luís
+
+> Constituição e leis do Estado do Maranhão, com as fontes oficiais do Município de São Luís.
+
+## maranhao-administrativo
+
+- [Estatuto dos Servidores Públicos Civis do Maranhão](https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_6107): Lei estadual nº 6.107/1994 (só na fonte oficial)
+
+## maranhao-constituicao
+
+- [Constituição do Estado do Maranhão](https://www.al.ma.leg.br/sitealema/wp-content/uploads/2025/11/Constituicao-MA-nov25.pdf): Constituição do Maranhão de 1989 (até a EC nº 101/2024) (só na fonte oficial)
+- [Emenda Constitucional nº 102 do Maranhão](https://arquivos.al.ma.leg.br:8443/ged/legislacao/EC_102): EC nº 102 do Maranhão (só na fonte oficial)
+- [Emenda Constitucional nº 103 do Maranhão](https://arquivos.al.ma.leg.br:8443/ged/legislacao/EC_103): EC nº 103/2025 do Maranhão (só na fonte oficial)
+
+## maranhao-tributario
+
+- [Sistema Tributário do Estado do Maranhão (ICMS, IPVA e ITCD)](https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_7799): Lei estadual nº 7.799/2002 (só na fonte oficial)
