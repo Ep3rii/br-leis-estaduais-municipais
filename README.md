@@ -2,6 +2,14 @@
 
 Constituição e leis do Estado do Maranhão e leis do Município de São Luís: tributos, servidores, administração e urbanismo.
 
+## Situação do acervo
+
+Por categoria, o que está feito e o que ainda falta. Os detalhes estão em [PENDENCIAS.md](organizacao/PENDENCIAS.md), e os gráficos são refeitos a cada coleta.
+
+![Estado do Maranhão: normas feitas e pendentes por categoria](organizacao/grafico-maranhao.svg)
+
+![Município de São Luís: normas feitas e pendentes por categoria](organizacao/grafico-sao-luis.svg)
+
 ## Onde está cada coisa
 
 | Caminho | Conteúdo |

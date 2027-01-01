@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 282" width="760" height="282" role="img" aria-label="Estado do Maranhão: 20 feitas, 13 pendentes">
+<style>
+svg { --fundo: #ffffff; --texto: #191919; --apoio: #666666; --feita: #257de0; --pendente: #f47230 }
+@media (prefers-color-scheme: dark) {
+svg { --fundo: #191919; --texto: #efefef; --apoio: #9c9c9c; --feita: #338ced; --pendente: #e76624 }
+}
+text { font: 14px system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--texto) }
+.fundo { fill: var(--fundo) } .feita { fill: var(--feita) } .pendente { fill: var(--pendente) }
+.titulo { font-size: 17px; font-weight: 600 } .apoio { fill: var(--apoio) }
+.numero { font-size: 13px; font-weight: 600; text-anchor: middle; fill: #191919 }
+.sobre-feita { fill: #ffffff } .categoria { text-anchor: end }
+</style>
+<rect class="fundo" width="760" height="282" rx="6"/>
+<text class="titulo" x="20" y="30">Estado do Maranhão</text>
+<text class="apoio" x="20" y="52">Normas por categoria: 20 feitas, 13 pendentes</text>
+<rect class="feita" x="210" y="66" width="12" height="12" rx="2"/>
+<text x="228" y="77">Feitas</text>
+<rect class="pendente" x="294" y="66" width="12" height="12" rx="2"/>
+<text x="312" y="77">Pendentes</text>
+<text class="categoria" x="198" y="108">Servidores</text>
+<path class="feita" d="M210.0 92H440.1Q440.1 92 440.1 92V114Q440.1 114 440.1 114H210.0Z"/>
+<text class="numero sobre-feita" x="325.1" y="108">9</text>
+<path class="pendente" d="M442.1 92H696.0Q700.0 92 700.0 96V110Q700.0 114 696.0 114H442.1Z"/>
+<text class="numero sobre-pendente" x="571.1" y="108">10</text>
+<text class="apoio" x="708.0" y="108">19</text>
+<text class="categoria" x="198" y="146">Organização administrativa</text>
+<path class="feita" d="M210.0 130H362.7Q362.7 130 362.7 130V152Q362.7 152 362.7 152H210.0Z"/>
+<text class="numero sobre-feita" x="286.4" y="146">6</text>
+<path class="pendente" d="M364.7 130H412.3Q416.3 130 416.3 134V148Q416.3 152 412.3 152H364.7Z"/>
+<text class="numero sobre-pendente" x="390.5" y="146">2</text>
+<text class="apoio" x="424.3" y="146">8</text>
+<text class="categoria" x="198" y="184">Constituição</text>
+<path class="feita" d="M210.0 168H259.6Q259.6 168 259.6 168V190Q259.6 190 259.6 190H210.0Z"/>
+<text class="numero sobre-feita" x="234.8" y="184">2</text>
+<path class="pendente" d="M261.6 168H283.4Q287.4 168 287.4 172V186Q287.4 190 283.4 190H261.6Z"/>
+<text class="numero sobre-pendente" x="274.5" y="184">1</text>
+<text class="apoio" x="295.4" y="184">3</text>
+<text class="categoria" x="198" y="222">Direito administrativo</text>
+<path class="feita" d="M210.0 206H257.6Q261.6 206 261.6 210V224Q261.6 228 257.6 228H210.0Z"/>
+<text class="numero sobre-feita" x="235.8" y="222">2</text>
+<text class="apoio" x="269.6" y="222">2</text>
+<text class="categoria" x="198" y="260">Tributos</text>
+<path class="feita" d="M210.0 244H231.8Q235.8 244 235.8 248V262Q235.8 266 231.8 266H210.0Z"/>
+<text class="numero sobre-feita" x="222.9" y="260">1</text>
+<text class="apoio" x="243.8" y="260">1</text>
+</svg>

@@ -7,8 +7,8 @@ tema = "servidores"
 url_oficial = "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_6107"
 trecho_identificador = "6.107"
 formato = "pdf"
-pendencias = ["As Leis nº 11.894/2023 e 12.286/2024 alteram o Estatuto e não estão incorporadas a este texto; cada uma tem arquivo próprio."]
 ente = "maranhao"
+pendencias = ["As Leis nº 11.894/2023 e 12.286/2024 alteram o Estatuto e não estão incorporadas a este texto; cada uma tem arquivo próprio."]
 
 [[norma]]
 id = "maranhao-lei-11894-2023"
@@ -83,8 +83,9 @@ trecho_identificador = "6.513"
 formato = "pdf"
 versao_texto = "compilada"
 ente = "maranhao"
-pendencias = ["A última alteração incorporada que o texto cita é a Lei nº 11.223/2020; confira as posteriores na Assembleia.", "O art. 24 está no texto com o rótulo \"Ar. 24\", erro da publicação oficial."]
 artigos_ausentes_no_original = ["24"]
+pendencias = ["A última alteração incorporada que o texto cita é a Lei nº 11.223/2020; confira as posteriores na Assembleia."]
+observacoes = ["O art. 24 está no texto com o rótulo \"Ar. 24\", erro da publicação oficial."]
 
 [[norma]]
 id = "maranhao-lc-224-2020"

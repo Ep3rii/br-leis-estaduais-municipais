@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 282" width="760" height="282" role="img" aria-label="Município de São Luís: 20 feitas, 12 pendentes">
+<style>
+svg { --fundo: #ffffff; --texto: #191919; --apoio: #666666; --feita: #257de0; --pendente: #f47230 }
+@media (prefers-color-scheme: dark) {
+svg { --fundo: #191919; --texto: #efefef; --apoio: #9c9c9c; --feita: #338ced; --pendente: #e76624 }
+}
+text { font: 14px system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--texto) }
+.fundo { fill: var(--fundo) } .feita { fill: var(--feita) } .pendente { fill: var(--pendente) }
+.titulo { font-size: 17px; font-weight: 600 } .apoio { fill: var(--apoio) }
+.numero { font-size: 13px; font-weight: 600; text-anchor: middle; fill: #191919 }
+.sobre-feita { fill: #ffffff } .categoria { text-anchor: end }
+</style>
+<rect class="fundo" width="760" height="282" rx="6"/>
+<text class="titulo" x="20" y="30">Município de São Luís</text>
+<text class="apoio" x="20" y="52">Normas por categoria: 20 feitas, 12 pendentes</text>
+<rect class="feita" x="210" y="66" width="12" height="12" rx="2"/>
+<text x="228" y="77">Feitas</text>
+<rect class="pendente" x="294" y="66" width="12" height="12" rx="2"/>
+<text x="312" y="77">Pendentes</text>
+<text class="categoria" x="198" y="108">Tributos</text>
+<path class="feita" d="M210.0 92H489.7Q493.7 92 493.7 96V110Q493.7 114 489.7 114H210.0Z"/>
+<text class="numero sobre-feita" x="351.8" y="108">11</text>
+<text class="apoio" x="501.7" y="108">11</text>
+<text class="categoria" x="198" y="146">Servidores</text>
+<path class="feita" d="M210.0 130H285.4Q285.4 130 285.4 130V152Q285.4 152 285.4 152H210.0Z"/>
+<text class="numero sobre-feita" x="247.7" y="146">3</text>
+<path class="pendente" d="M287.4 130H463.9Q467.9 130 467.9 134V148Q467.9 152 463.9 152H287.4Z"/>
+<text class="numero sobre-pendente" x="377.6" y="146">7</text>
+<text class="apoio" x="475.9" y="146">10</text>
+<text class="categoria" x="198" y="184">Urbanismo</text>
+<path class="feita" d="M210.0 168H336.9Q336.9 168 336.9 168V190Q336.9 190 336.9 190H210.0Z"/>
+<text class="numero sobre-feita" x="273.5" y="184">5</text>
+<path class="pendente" d="M338.9 168H438.1Q442.1 168 442.1 172V186Q442.1 190 438.1 190H338.9Z"/>
+<text class="numero sobre-pendente" x="390.5" y="184">4</text>
+<text class="apoio" x="450.1" y="184">9</text>
+<text class="categoria" x="198" y="222">A classificar</text>
+<path class="pendente" d="M210.0 206H231.8Q235.8 206 235.8 210V224Q235.8 228 231.8 228H210.0Z"/>
+<text class="numero sobre-pendente" x="222.9" y="222">1</text>
+<text class="apoio" x="243.8" y="222">1</text>
+<text class="categoria" x="198" y="260">Organização administrativa</text>
+<path class="feita" d="M210.0 244H231.8Q235.8 244 235.8 248V262Q235.8 266 231.8 266H210.0Z"/>
+<text class="numero sobre-feita" x="222.9" y="260">1</text>
+<text class="apoio" x="243.8" y="260">1</text>
+</svg>

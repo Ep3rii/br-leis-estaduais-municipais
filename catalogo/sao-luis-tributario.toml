@@ -10,7 +10,7 @@ formato = "transcricao"
 versao_texto = "original"
 ente = "sao-luis"
 conferencia = "amostra"
-pendencias = ["Alterações posteriores não estão neste texto; veja o arquivo codigo-tributario-sao-luis-atualizado."]
+observacoes = ["Alterações posteriores não estão neste texto; veja o arquivo codigo-tributario-sao-luis-atualizado."]
 
 [[norma]]
 id = "codigo-tributario-sao-luis-atualizado"
@@ -23,8 +23,8 @@ trecho_identificador = "6.289"
 formato = "consolidacao"
 versao_texto = "compilada"
 conferencia = "amostra"
-pendencias = ["Consolidação deste projeto, sem valor oficial. A Lei nº 6.946/2021, art. 6º, mandou publicar um texto consolidado, que não foi encontrado.", "Inclui as sete leis alteradoras encontradas no site da Secretaria da Fazenda. Outra lei que altere o Código e não esteja lá ficou de fora."]
 ente = "sao-luis"
+observacoes = ["Consolidação deste projeto, sem valor oficial. A Lei nº 6.946/2021, art. 6º, mandou publicar um texto consolidado, que não foi encontrado.", "Inclui as sete leis alteradoras encontradas no site da Secretaria da Fazenda. Outra lei que altere o Código e não esteja lá ficou de fora."]
 
 [[norma]]
 id = "sao-luis-lei-6406-2018"

@@ -7,8 +7,8 @@ tema = "constituicao"
 url_oficial = "https://www.al.ma.leg.br/sitealema/wp-content/uploads/2025/11/Constituicao-MA-nov25.pdf"
 trecho_identificador = "Maranhão"
 formato = "pdf"
-pendencias = ["As Emendas nº 102 e 103 não estão incorporadas; cada uma tem arquivo próprio."]
 ente = "maranhao"
+pendencias = ["As Emendas nº 102 e 103 não estão incorporadas; cada uma tem arquivo próprio."]
 
 [[norma]]
 id = "emenda-constitucional-ma-102"

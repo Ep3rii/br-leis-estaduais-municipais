@@ -1,3 +1,31 @@
 titulo = "Legislação do Maranhão e de São Luís"
 resumo = "Constituição e leis do Estado do Maranhão e leis do Município de São Luís: tributos, servidores, administração e urbanismo."
 organizar = true
+
+[nomes]
+maranhao = "Estado do Maranhão"
+sao-luis = "Município de São Luís"
+administrativo = "Direito administrativo"
+constituicao = "Constituição"
+organizacao = "Organização administrativa"
+tributario = "Tributos"
+urbanismo = "Urbanismo"
+servidores = "Servidores"
+
+[[a_incluir]]
+norma = "Lei nº 7.002/2022"
+ente = "sao-luis"
+tema = "servidores"
+motivo = "Alterou a tabela de vencimentos do magistério (Anexo II da Lei nº 4.931/2008)."
+
+[[a_incluir]]
+norma = "Lei nº 7.113/2023"
+ente = "sao-luis"
+tema = "servidores"
+motivo = "Alterou a tabela de vencimentos do magistério (Anexo II da Lei nº 4.931/2008)."
+
+[[a_incluir]]
+norma = "Lei nº 8.151/2026"
+ente = "sao-luis"
+tema = "a-classificar"
+motivo = "Assunto ainda não conferido."

@@ -81,8 +81,8 @@ formato = "transcricao"
 versao_texto = "original"
 ente = "sao-luis"
 conferencia = "amostra"
-pendencias = ["O Anexo III, com as atribuições de cada cargo, só está na edição do Diário Oficial; as tabelas dos Anexos I e II estão no texto.", "Texto de 2011, sem as alterações posteriores. Pode haver outras além da Lei nº 8.129/2026."]
 aviso_vigencia = "Texto de 2011. A Lei nº 8.129/2026, neste acervo, revogou os arts. 23 e 24 e o Anexo II e criou o subsídio da carreira."
+pendencias = ["O Anexo III, com as atribuições de cada cargo, só está na edição do Diário Oficial; as tabelas dos Anexos I e II estão no texto.", "Texto de 2011, sem as alterações posteriores. Pode haver outras além da Lei nº 8.129/2026."]
 
 [[norma]]
 id = "sao-luis-lei-7553-2024"
@@ -98,8 +98,8 @@ paginas = "5-5"
 paginas_com_tabelas = "1-1"
 recorte_inicio = "LEI Nº 7.553, DE 09 DE FEVEREIRO DE 2024"
 recorte_fim = "Publicado por:"
-pendencias = ["O art. 1º cita a Lei nº 4.931 com a data de 2005; a lei é de 2008. O erro é da publicação oficial."]
 ente = "sao-luis"
+observacoes = ["O art. 1º cita a Lei nº 4.931 com a data de 2005; a lei é de 2008. O erro é da publicação oficial."]
 
 [[norma]]
 id = "sao-luis-lei-8129-2026"
@@ -113,5 +113,5 @@ formato = "pdf"
 versao_texto = "original"
 paginas = "1-6"
 paginas_com_tabelas = "6-6"
-pendencias = ["O demonstrativo de impacto orçamentário, na última página do PDF, não foi incluído."]
 ente = "sao-luis"
+observacoes = ["O demonstrativo de impacto orçamentário, na última página do PDF, não foi incluído."]
