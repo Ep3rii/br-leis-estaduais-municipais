@@ -1,6 +1,6 @@
 # Legislação do Maranhão e de São Luís
 
-> Constituição e leis do Estado do Maranhão, com as fontes oficiais do Município de São Luís.
+> Constituição e leis do Estado do Maranhão, e Lei Orgânica, Plano Diretor e fontes tributárias do Município de São Luís.
 
 ## maranhao-administrativo
 
@@ -14,4 +14,26 @@
 
 ## maranhao-tributario
 
-- [Sistema Tributário do Estado do Maranhão (ICMS, IPVA e ITCD)](textos/markdown/sistema-tributario-maranhao.md): Lei estadual nº 7.799/2002
+- [Sistema Tributário do Estado do Maranhão (ICMS, IPVA e ITCD)](textos/markdown/sistema-tributario-maranhao.md): Lei estadual nº 7.799/2002 (atualizada até a Lei nº 12.863/2026)
+
+## sao-luis-organizacao
+
+- [Lei Orgânica do Município de São Luís](textos/markdown/lei-organica-sao-luis.md): Lei Orgânica de São Luís (até a Emenda nº 006/2023)
+
+## sao-luis-tributario
+
+- [Código Tributário do Município de São Luís](https://www.semfaz.saoluis.ma.gov.br/arquivos/1560868523.pdf): Lei municipal nº 6.289/2017 (só na fonte oficial)
+- [Altera o Código Tributário de São Luís](https://www.semfaz.saoluis.ma.gov.br/arquivos/1547987699.pdf): Lei municipal nº 6.406/2018 (só na fonte oficial)
+- [Altera o Código Tributário de São Luís](https://www.semfaz.saoluis.ma.gov.br/arquivos/1609417976.pdf): Lei municipal nº 6.864/2020 (só na fonte oficial)
+- [Altera o Código Tributário de São Luís](https://www.semfaz.saoluis.ma.gov.br/arquivos/1609858233.pdf): Lei municipal nº 6.876/2020 (só na fonte oficial)
+- [Altera o Código Tributário de São Luís](https://www.semfaz.saoluis.ma.gov.br/arquivos/1641222058.pdf): Lei municipal nº 6.940/2021 (só na fonte oficial)
+- [Altera o Código Tributário de São Luís](https://www.semfaz.saoluis.ma.gov.br/arquivos/1641222749.pdf): Lei municipal nº 6.946/2021 (só na fonte oficial)
+- [Suspende prazo do art. 357 do Código Tributário de São Luís](https://www.semfaz.saoluis.ma.gov.br/arquivos/1641815367.pdf): Lei municipal nº 6.948/2021 (só na fonte oficial)
+- [Altera o art. 408 do Código Tributário de São Luís](https://www.semfaz.saoluis.ma.gov.br/arquivos/1759851482.pdf): Lei municipal nº 7.793/2025 (só na fonte oficial)
+- [IPTU de São Luís](https://www.semfaz.saoluis.ma.gov.br/arquivos/1735304358.pdf): Lei municipal nº 7.699/2024 (só na fonte oficial)
+- [ITBI de São Luís](https://www.semfaz.saoluis.ma.gov.br/arquivos/1767885532.pdf): Lei municipal nº 7.808/2025 (só na fonte oficial)
+
+## sao-luis-urbanismo
+
+- [Plano Diretor do Município de São Luís](textos/markdown/plano-diretor-sao-luis.md): Lei municipal nº 7.122/2023
+- [Plano Diretor de São Luís: partes vetadas e depois promulgadas](textos/markdown/plano-diretor-sao-luis-partes-promulgadas.md): Lei municipal nº 7.122/2023 (publicação de 27/04/2023)

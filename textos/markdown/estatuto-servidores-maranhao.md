@@ -7,10 +7,10 @@ tema: "maranhao-administrativo"
 data_ato: "1994-07-27"
 versao_texto: "publicada_pelo_orgao"
 fonte: "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_6107"
-coletado_em: "2026-12-31"
-trechos_jsonl: 315
-redacoes_revogadas_omitidas: 0
-sha256_conteudo: "e1f44ced42156e1027841b26926eb39a5c06c34a516e3b011e4a9d138a4c955c"
+coletado_em: "2027-01-01"
+trechos_jsonl: 300
+redacoes_revogadas_omitidas: 54
+sha256_conteudo: "075d7b06a96b6bd7fd4580a532e603de941098d9b8508eaf9c21beb1f3a47eed"
 ---
 
 # Estatuto dos Servidores Públicos Civis do Maranhão
@@ -101,9 +101,9 @@ São formas de provimento de cargo público:
 
 - II - promoção;
 
-- III - acesso; (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
+- III - [redação revogada omitida] (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
 
-- IV - transferência; (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
+- IV - [redação revogada omitida] (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
 
 - V - readaptação;
 
@@ -217,7 +217,7 @@ Parágrafo único - Ao entrar em exercício, o servidor apresentará ao órgão 
 
 O ocupante de cargo de provimento efetivo fica sujeito a trinta horas semanais de trabalho, salvo quando a lei estabelecer duração diversa.
 
-Parágrafo único - O exercício de cargo em comissão e de função gratificada implicará obrigatoriedade de 08 (oito) horas diárias de trabalho. (Revogado pela Lei nº 11.131, de 15 de outubro de 2019).
+[redação revogada omitida: Parágrafo único] (Revogado pela Lei nº 11.131, de 15 de outubro de 2019).
 
 § 1º - O exercício de cargo em comissão e de função gratificada implicará, obrigatoriamente, o cumprimento de 08 (oito) horas diárias de trabalho. (Acrescido pela Lei nº 11.131, de 15 de outubro de 2019).
 
@@ -263,15 +263,11 @@ Parágrafo único - Não poderá ser promovido servidor em estágio probatório,
 
 ###### SEÇÃO VIII - DO ACESSO
 
-###### Art. 27
-
-Acesso é a elevação do servidor da classe final de uma carreira para classe inicial de outra carreira afim, de acordo com o estabelecido no Plano de Cargos, Carreiras e Salários do Estado e legislação específica. (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
+[redação revogada omitida: Art. 27] (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
 
 ###### SEÇÃO IX - DA TRANSFERÊNCIA
 
-###### Art. 28
-
-Transferência é a passagem do servidor estável de cargo efetivo para outro de igual denominação, classe e vencimento, pertencente a quadro de pessoal diverso, de órgão ou instituição do mesmo Poder. (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
+[redação revogada omitida: Art. 28] (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
 
 Parágrafo único - A transferência ocorrerá de ofício ou a pedido do servidor, atendido o interesse do serviço, mediante a existência de vaga.
 
@@ -375,15 +371,15 @@ A vacância do cargo público decorrerá de:
 
 - III - promoção;
 
-- IV - acesso; (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
+- IV - [redação revogada omitida] (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
 
-- V - transferência; (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
+- V - [redação revogada omitida] (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
 
 - VI - readaptação;
 
 - VII - aposentadoria;
 
-- VIII - posse em outro cargo inacumulável; (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
+- VIII - [redação revogada omitida] (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
 
 - IX - perda de cargo por decisão judicial;
 
@@ -453,7 +449,7 @@ Parágrafo único - Quando a substituição for por período igual ou superior a
 
 #### TÍTULO III - DOS DIREITOS E VANTAGENS
 
-##### CAPÍTULO I - DO VENCIMENTO E DA REMUNERAÇÃO DO VENCIMENTO, DA REMUNERAÇÃO E DO SUBSÍDIO (Alterado pela Lei nº 8.592 de 27 de abril de 2007)
+##### CAPÍTULO I - [redação revogada omitida] DO VENCIMENTO, DA REMUNERAÇÃO E DO SUBSÍDIO (Alterado pela Lei nº 8.592 de 27 de abril de 2007)
 
 ###### Art. 47
 
@@ -539,7 +535,7 @@ Constituem indenizações ao servidor:
 
 - III - vale-transporte;
 
-- IV - tíquete-refeição. (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
+- IV - [redação revogada omitida] (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
 
 Parágrafo único - Os valores das indenizações, assim como as condições para a sua concessão, serão estabelecidos em regulamento.
 
@@ -639,11 +635,9 @@ Decreto governamental disporá sobre normas complementares necessárias à opera
 
 ###### SUBSEÇÃO IV - DO TÍQUETE-REFEIÇÃO
 
-###### Art. 73
+[redação revogada omitida: Art. 73] (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
 
-Ao servidor que cumprir jornada de trabalho de 8 (oito) oras diárias poderá ser concedido o tíquete-refeição, a título de indenização de despesas com alimentação, podendo ser descontado até 20% (vinte por cento) do valor mensal do tíquete na sua remuneração. (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
-
-Parágrafo único - A concessão da indenização de que trata este artigo será regulamentada por decreto. (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
+[redação revogada omitida: Parágrafo único] (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
 
 ###### SEÇÃO II - DAS GRATIFICAÇÕES E ADICIONAIS
 
@@ -657,7 +651,7 @@ Além do vencimento e das vantagens previstas nesta Lei, serão deferidas aos se
 
 - III - gratificação natalina;
 
-- IV - gratificação pela execução de trabalho técnico-científico;
+[redação revogada omitida: IV]
 
 - IV - gratificação técnica; (Alterado pela Lei nº 10.206, de 24 de fevereiro de 2015);
 
@@ -693,19 +687,19 @@ Além do vencimento e das vantagens previstas nesta Lei, serão deferidas aos se
 
 Pelo exercício de cargo em comisso que o servidor tenha exercido ou venha a exercer, é devida uma gratificação de representação em valores fixados em lei.
 
-§ 1º - A gratificação prevista neste artigo incorpora-se à remuneração do servidor na proporção de 1/5 (um quinto) por ano de exercício de cargo em comissão até o limite de 5 (cinco) quintos.
+[redação revogada omitida: § 1º]
 
-§ 2º - O acréscimo a que se refere este artigo ocorrerá a partir do 6º ano completo, consecutivo ou não, de exercício de cargo em comissão até completar o décimo ano considerada, como vantagem pessoal, a importância equivalente à fração de 1/5 (um quinto).
+[redação revogada omitida: § 2º]
 
-§ 3º - Quando mais de um cargo em comissão tenha sido exercido, a importância a ser incorporada terá como base o valor do cargo comissionado de maior símbolo, desde que lhe corresponda o exercício mínimo de 2 (dois) anos.
+[redação revogada omitida: § 3º]
 
-§ 4º - Ocorrendo o exercício de cargo em comissão de símbolo mais elevado, por período de 02 (dois) anos, após a incorporação da fração de 5/5 (cinco quintos), haverá a atualização progressiva das parcelas já incorporadas, observado o disposto no parágrafo anterior.
+[redação revogada omitida: § 4º]
 
-§ 5º - Enquanto exercer cargo em comissão, o servidor não perceberá a parcela cuja adição fez jús, salvo no caso de optar pelos vencimentos do cargo efetivo.
+[redação revogada omitida: § 5º]
 
-§ 6º - A importância referida neste artigo não será considerada para efeito de cálculo de vantagens ou gratificações incidentes sobre o vencimento do cargo efetivo.
+[redação revogada omitida: § 6º]
 
-§ 7º - O servidor, após a incorporação da fração de 5/5 (cinco quintos) deverá cumprir a jornada de trabalho de 08 (oito) horas diárias. (Revogados pela Lei nº 6.524, de 21 de dezembro de 1995).
+[redação revogada omitida: § 7º] (Revogados pela Lei nº 6.524, de 21 de dezembro de 1995).
 
 ###### SUBSEÇÃO II - DA GRATIFICAÇÃO PELO EXERCÍCIO DE FUNÇÃO DE CHEFIA E ASSISTÊNCIA INTERMEDIÁRIA
 
@@ -741,17 +735,15 @@ A gratificação natalina não será considerada para cálculo de qualquer vanta
 
 ###### SUBSEÇÃO IV - DA GRATIFICAÇÃO PELA EXECUÇÃO DE TRABALHO TÉCNICO-CIENTÍFICO
 
-###### Art. 82
+[redação revogada omitida: Art. 82]
 
-A gratificação pela elaboração ou execução de trabalho técnico-científico útil ao serviço público será arbitrada pelo Governador do Estado e dependerá dos seguintes requisitos:
+[redação revogada omitida: I]
 
-- I - execução de atividade diferenciada das funções exercidas pelo servidor;
+[redação revogada omitida: II]
 
-- II - incumbência de tarefas por prazo determinado;
+[redação revogada omitida: III]
 
-- III - que o servidor seja detentor de curso de nível superior.
-
-Parágrafo único - A gratificação de que trata este artigo será regulamentada por decreto.
+[redação revogada omitida: Parágrafo único]
 
 ###### Art. 82
 
@@ -787,15 +779,13 @@ A gratificação por condições especiais de trabalho tem por finalidade:
 
 A gratificação a que se refere o artigo anterior será calculada com base no valor do vencimento do cargo efetivo, até o limite de 100% (cem por cento).
 
-§ 1º - Quando se tratar de professor de educação básica, em atividade de regência de sala de aula, fora do turno normal de trabalho a que estiver sujeito, o limite estabelecido no caput deste artigo, poderá ser ampliado em vinte por cento. (Acrescido pela Lei nº 8.312, de 24 de novembro de 2005).
+[redação revogada omitida: § 1º]
 
 § 1º - Quando se tratar de professor de educação básica, em atividade de regência de sala de aula, fora do turno normal de trabalho a que estiver sujeito, o limite estabelecido no caput deste artigo poderá ser ampliado em até cinquenta por cento. (Alterado pela Lei nº 9.631, de 19 de junho de 2012).
 
 § 2º - A concessão da gratificação por condições especiais de trabalho será autorizada pelos Chefes dos Poderes. (Acrescentado pela Lei nº 8.312, de 24 de novembro de 2005).
 
-###### Art. 85
-
-A gratificação de que trata o artigo 83, incisos I e II, é inacumulável com o recebimento do adicional por serviço extraordinário e a remuneração do cargo em comissão.
+[redação revogada omitida: Art. 85]
 
 ###### Art. 85
 
@@ -827,13 +817,11 @@ Parágrafo único - Integrará os proventos da inatividade a vantagem de que tra
 
 ###### SUBSEÇÃO VIII - DA GRATIFICAÇÃO DE RECUPERAÇÃO TRIBUTÁRIA
 
-###### Art. 89
+[redação revogada omitida: Art. 89]
 
-A gratificação de recuperação tributária será concedida exclusivamente aos servidores integrantes do Grupo Ocupacional Tributação, Arrecadação e Fiscalização que, no exercício das tarefas de fiscalização, efetuem a lavratura de Auto de Infração e/ou Termo de Apreensão que venham a resultar em recuperação de receita de tributos, com a entrada, nos cofres do Tesouro Estadual, dos recursos financeiros, em conseqüência da ação praticada na forma determinada em legislação ou regulamentação específica. (Revogado pela Lei nº 7.583, de 29 de dezembro de 2000).
+[redação revogada omitida] (Revogado pela Lei nº 7.583, de 29 de dezembro de 2000).
 
-###### Art. 90
-
-A gratificação de que trata o artigo anterior em hipótese alguma poderá ser incorporada aos vencimentos e nem servirá de base para cálculo dos proventos de aposentadoria. (Revogado pela Lei nº 7.583, de 29 de dezembro de 2000).
+[redação revogada omitida: Art. 90] (Revogado pela Lei nº 7.583, de 29 de dezembro de 2000).
 
 ###### SUBSEÇÃO IX - DA GRATIFICAÇÃO DE RISCO DE VIDA
 
@@ -869,11 +857,9 @@ Parágrafo único - A gratificação prevista neste artigo, incorpora-se aos pro
 
 ###### SUBSEÇÃO XI - DO ADICIONAL POR TEMPO DE SERVIÇO
 
-###### Art. 94
+[redação revogada omitida: Art. 94]
 
-O adicional por tempo de serviço é devido à razão de 1% (um por cento) por ano de serviço público estadual, contínuo ou não, incidente sobre o vencimento do cargo efetivo, até o limite de 35% ( trinta e cinco por cento ).
-
-Parágrafo único - O servidor fará jus ao adicional a partir do mês imediato aquele em que completar o anuênio, independentemente de requerimento.
+[redação revogada omitida: Parágrafo único]
 
 ###### Art. 94
 
@@ -1011,9 +997,9 @@ O pagamento da remuneração das férias será efetuado no mês antecedente ao g
 
 § 2º - A indenização será calculada com base na remuneração do mês em que for publicado o ato exoneratório.
 
-§ 3º - É facultado ao servidor converter 1/3 (um terço) das férias em abono pecuniário, desde que o requeira com antecedência mínima de 60(sessenta) dias. (Revogado pela Lei nº 6.524, de 21 de dezembro de 1995).
+[redação revogada omitida: § 3º] (Revogado pela Lei nº 6.524, de 21 de dezembro de 1995).
 
-§ 4º - No cálculo do abono pecuniário será considerado o valor do adicional de férias. (Revogado pela Lei nº 6.524, de 21 de dezembro de 1995).
+[redação revogada omitida: § 4º] (Revogado pela Lei nº 6.524, de 21 de dezembro de 1995).
 
 ###### Art. 115
 
@@ -1187,13 +1173,9 @@ Será facultada a licença por motivo de doença do cônjuge ou companheiro, de 
 
 ###### SEÇÃO V - DA LICENÇA GESTANTE OU ADOTANTE
 
-###### Art. 138
+[redação revogada omitida: Art. 138]
 
-A servidora gestante fará jus à licença de 120 (cento e vinte) dias consecutivos, sem prejuízo da remuneração.
-
-###### Art. 138
-
-A servidora gestante fará jus à licença de cento e oitenta dias consecutivos, sem prejuízo da remuneração. (Alterado pela Lei nº 8.886, de 7 de novembro de 2008).
+[redação revogada omitida: Art. 138]
 
 ###### Art. 138
 
@@ -1209,23 +1191,17 @@ A servidora gestante fará jus à licença-maternidade pelo prazo de 180 (cento 
 
 § 5º - Durante a licença, cometerá falta grave a servidora que exercer qualquer atividade remunerada ou mantiver a criança em creche ou organização similar. (Acrescentado pela Lei nº 8.886, de 7 de novembro de 2008).
 
-###### Art. 139
+[redação revogada omitida: Art. 139] (Revogado pela Lei nº 8.886, de 7 de novembro de 2008).
 
-A servidora lactante terá direito, durante a jornada de trabalho, a dois descansos de meia hora cada, para amamentar o próprio filho, até a idade de seis meses. (Revogado pela Lei nº 8.886, de 7 de novembro de 2008).
+[redação revogada omitida: Art. 140]
 
-###### Art. 140
-
-A servidora que adotar ou obtiver guarda judicial de criança até 01 (um) ano de idade, serão concedidos 90 (noventa) dias de licença remunerada, a partir da data de adoção ou concessão de guarda da criança.
-
-###### Art. 140
-
-À servidora que adotar ou obtiver guarda judicial para fins de adoção de criança até um ano de idade, serão concedidos cento e oitenta dias de licença remunerada, a partir da data de adoção ou concessão da guarda da criança. (Alterado pela Lei nº 8.886, de 7 de novembro de 2008).
+[redação revogada omitida: Art. 140]
 
 ###### Art. 140
 
 À servidora que adotar ou obtiver guarda judicial para fins de adoção serão concedidos cento 180 (cento e oitenta) dias de licença remunerada, a partir da adoção ou concessão da guarda, independentemente da idade da criança. (Alterado pela Lei nº 10.464, de 7 de junho de 2016).
 
-Parágrafo único - No caso de adoção ou guarda judicial de criança com mais de 01(um) ano de idade, o prazo de que trata este artigo será de 30(trinta) dias.
+[redação revogada omitida: Parágrafo único]
 
 § 1º - No caso de adoção ou guarda judicial para fins de adoção de criança com mais de um ano de idade, o prazo de que trata este artigo será de sessenta dias. (Alterado pela Lei nº 8.886, de 7 de novembro de 2008).
 
@@ -1287,11 +1263,9 @@ Parágrafo único - No caso do inciso I do referido artigo, somente não se cons
 
 A requerimento do interessado, a licença-prêmio poderá ser concedida em dois períodos não inferiores a 30(trinta) dias.
 
-###### Art. 148
+[redação revogada omitida: Art. 148] (Revogado pela Lei nº 6.524, de 21 de dezembro de 1995).
 
-O servidor com mais de 10(dez) anos de exercício e com direito a licençaprêmio, poderá optar pelo gozo da metade do período, recebendo em dinheiro a importância equivalente aos vencimentos correspondentes à outra metade. (Revogado pela Lei nº 6.524, de 21 de dezembro de 1995).
-
-Parágrafo único - A opção prevista neste artigo só alcança os qüinqüênios posteriores ao décimo ano de serviço. (Revogado pela Lei nº 6.524, de 21 de dezembro de 1995).
+[redação revogada omitida: Parágrafo único] (Revogado pela Lei nº 6.524, de 21 de dezembro de 1995).
 
 ###### Art. 149
 
@@ -1305,9 +1279,7 @@ Parágrafo único - O direito à licença-prêmio não está sujeito a caducidad
 
 ###### SEÇÃO X - DA LICENÇA PARA TRATAR DE INTERESSES PARTICULARES
 
-###### Art. 151
-
-Depois de 02(dois) anos de efetivo exercício poderá ser concedida ao servidor estável licença para o trato de interesses particulares, pelo prazo de até 02(dois) anos, sem remuneração.
+[redação revogada omitida: Art. 151]
 
 ###### Art. 151
 
@@ -1319,23 +1291,21 @@ A critério da Administração, poderá ser concedida ao servidor ocupante de ca
 
 § 3º - A licença poderá ser interrompida, a qualquer tempo, a pedido do servidor.
 
-§ 4º - Somente poderá ser concedida nova licença após decorridos 2(dois) anos de efetivo exercício, contados da data em que o servidor reassumiu em decorrência do término do prazo autorizado. (Revogado pela Lei nº 7.683, de 28 de setembro de 2001).
+[redação revogada omitida: § 4º] (Revogado pela Lei nº 7.683, de 28 de setembro de 2001).
 
 ###### SEÇÃO XI - DA LICENÇA PARA O DESEMPENHO DE MANDATO CLASSISTA
 
-###### Art. 152
-
-É assegurado ao servidor o direito a licença para o desempenho de mandato eletivo em confederação, federação, associação de classe ou sindicato representativo da categoria, com a remuneração do cargo efetivo.
+[redação revogada omitida: Art. 152]
 
 ###### Art. 152
 
 É assegurado ao servidor o direito à licença sem remuneração para o desempenho de mandato em confederação, federação, associação de classe ou sindicato representavo da categoria. (Alterado pela Lei nº 7.487, de 16 de dezembro de 1999).
 
-§ 1º - Somente poderão ser licenciados servidores eleitos para cargos de direção ou representação nas referidas entidades, até o máximo de 03 (três), por entidade.
+[redação revogada omitida: § 1º]
 
 § 1º - A licença terá duração igual à do mandato, devendo ser prorrogado no caso de reeleição, observado o limite de 01 (um) servidor por entidade com até 500 (quinhentos) associados, 02 (dois) servidores por entidade com até 1.000 (mil) associados e 03 (três) servidores por entidade com mais de 1.000 (mil) associados. (Alterado pela Lei nº 7.487, de 16 de dezembro de 1999).
 
-§ 2º - A licença terá duração igual à do mandato, devendo ser prorrogada no caso de reeleição.
+[redação revogada omitida: § 2º]
 
 § 2º - Quando mais de um cargo ou função tenha sido exercido, será atribuída a vantagem do cargo em comissão ou função gratificada de maior símbolo, desde que lhe corresponda um exercício mínimo de 1 (um) ano ininterrupto, vedada a inclusão na percepção dos proventos da vantagem mencionada no "caput" deste artigo que o servidor venha a receber a partir de 31 de dezembro de 1998. (Alterado pela Lei nº 7.487, de 16 de dezembro de 1999).
 
@@ -1353,7 +1323,7 @@ O servidor poderá se afastar do exercício funcional desde que devidamente auto
 
   - c) para participar de curso de doutorado, mestrado, especialização ou aperfeiçoamento no Estado;
 
-  - d) quando mãe de excepcional;
+[redação revogada omitida: d)]
 
   - d) quando possuir filho ou curatelado com deficiência; (Alterado pela Lei nº 11.720, de 12 de maio de 2022).
 
@@ -1459,11 +1429,9 @@ Na hipótese de as aulas e atividades relativas a curso de doutorado, mestrado o
 
 ###### SEÇÃO IV
 
-DO AFASTAMENTO DE SERVIDORA MÃE DE EXCEPCIONAL DOS SERVIDORES PÚBLICOS QUE POSSUEM FILHOS OU CURATELADOS COM DEFICIÊNCIA (Alterado pela Lei nº 11.720, de 12 de maio de 2022).
+[redação revogada omitida] DOS SERVIDORES PÚBLICOS QUE POSSUEM FILHOS OU CURATELADOS COM DEFICIÊNCIA (Alterado pela Lei nº 11.720, de 12 de maio de 2022).
 
-###### Art. 164
-
-Poderá ser autorizado o afastamento, de até 2 (duas) horas diárias, à servidora mãe de excepcional, desde que devidamente comprovada esta condição.
+[redação revogada omitida: Art. 164]
 
 ###### Art. 164
 
@@ -1537,7 +1505,7 @@ Ao servidor investido em mandato eletivo aplicam-se as seguintes disposições:
 
 § 1º - A apuração do tempo de serviço será feita em dias, que serão convertidos em anos, considerado o ano como de 365 (trezentos e sessenta e cinco) dias.
 
-§ 2º - Feita a conversão, as frações inferiores a 180 (cento e oitenta) dias não serão computadas, arredondando-se para um ano quando excederem esse número, para efeito de aposentadoria. (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
+[redação revogada omitida: § 2º] (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
 
 ###### Art. 170
 
@@ -1599,9 +1567,7 @@ Contar-se-á apenas para efeito de aposentadoria e disponibilidade:
 
 § 3º - (Vetado).
 
-###### Art. 172
-
-Para efeito de aposentadoria será considerado em dobro o período de licença-prêmio que o servidor não houver gozado. (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
+[redação revogada omitida: Art. 172] (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
 
 ##### CAPÍTULO VII - DO DIREITO DE PETIÇÃO
 
@@ -1727,25 +1693,21 @@ A aposentadoria por invalidez será precedida de licença para tratamento de sa�
 
 Os proventos proporcionais não poderão ser inferiores ao salário mínimo nem a um terço da remuneração da atividade.
 
-###### Art. 191
+[redação revogada omitida: Art. 191] (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
 
-Na fixação dos proventos proporcionais ou integrais serão acrescidas a gratificação adicional por tempo de serviço e demais vantagens que o servidor haja percebido por mais de cinco anos consecutivos ou dez anos com interrupção. (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
+[redação revogada omitida: § 1º]
 
-§ 1º - O disposto neste artigo se aplica, inclusive, às vantagens do cargo em comissão e da função gratificada que o servidor haja exercido por cinco anos consecutivos ou dez com interrupção.
+[redação revogada omitida: § 2º]
 
-§ 2º - Igual vantagem será concedida ao servidor se o somatório do exercício do cargo em comissão ou de função gratificada tenha atingido um período de cinco anos consecutivos ou dez com interrupção.
+[redação revogada omitida: § 3º]
 
-§ 3º - No caso do parágrafo anterior, quando mais de um cargo ou função tenha sido exercido, serão atribuídas as vantagens do cargo ou função de maior símbolo, desde que lhe corresponda um exercício mínimo de um ano ininterrupto; fora dessa hipótese, atribuir-se-ão as vantagens do cargo ou função de símbolo imediatamente inferior.
+[redação revogada omitida: § 4º]
 
-§ 4º - Para efeito de aplicação deste artigo e seus parágrafos será contado o tempo de mandato eletivo de Governador, Vice-Governador, Senador, Deputado Federal, Deputado Estadual e Prefeito, exercido pelo servidor.
+[redação revogada omitida: § 5º]
 
-§ 5º - Na fixação dos proventos é vedada a percepção cumulativa dos quintos incorporados com a representação de cargo em comissão. (Acrescido pela Lei nº 6.301 de 22 de maio de 1995).
+[redação revogada omitida: § 6º] (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
 
-§ 6º - No caso do parágrafo anterior, após a incorporação dos quintos, o servidor que vier a ocupar cargo em comissão de símbolo mais elevado, por período de 01 (um) ano ininterrupto, quando de sua aposentadoria, fará opção pelos quintos já incorporados ou pela representação do cargo em comissão”. (Acrescido pela Lei nº 6.301 de 22 de maio de 1995). (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
-
-###### Art. 192
-
-O servidor em exercício de cargo em comissão, se não for titular de cargo efetivo ou detentor de proventos de aposentadoria de qualquer natureza, bem como o servidor durante o estágio probatório, somente terão direito a aposentadoria nos casos de invalidez. (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
+[redação revogada omitida: Art. 192] (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
 
 ###### Art. 193
 
@@ -1907,7 +1869,7 @@ São deveres do servidor:
 
 - XV - sugerir providências tendentes à melhoria dos serviços;
 
-- XVI - levar ao conhecimento da autoridade superior as irregularidades de que tiver ciência em razão do cargo que ocupa ou da função que exerça.
+[redação revogada omitida: XVI]
 
 - XVI - levar as irregularidades de que tiver ciência em razão do cargo ao conhecimento da autoridade superior ou, quando houver suspeita de envolvimento desta, ao conhecimento de outra autoridade competente para apuração. (Alterado pela Lei nº 10.217, de 23 de março de 2015).
 
@@ -1973,25 +1935,25 @@ Ressalvados os casos previstos na Constituição Federal, é vedada a acumulaç�
 
 § 1º - A proibição de acumular estende-se a cargos, empregos e funções em autarquias, empresas públicas, sociedades de economia mista e fundações públicas mantidas pelo Poder Público da União, do Distrito Federal, dos Estados, dos Territórios e Municípios.
 
-§ 2º - A acumulação, ainda que lícita, fica condicionada à comprovação da compatibilidade de horários.
+[redação revogada omitida: § 2º]
 
 § 2º - O disposto neste artigo não se aplica à remuneração devida pela participação em Conselhos de Administração e Fiscal das Empresas Públicas e Sociedades de Economia Mista Estaduais, bem como no Conselho de Recursos Fiscais, vinculado à Gerência da Receita Estadual, observado o que dispuser legislação específica. (Alterado pela Lei nº 7.564, de 7 de dezembro de 2000).
 
-###### Art. 213
-
-O servidor não poderá exercer mais de um cargo em comissão, nem ser remunerado pela participação em órgão de deliberação coletiva.
+[redação revogada omitida: Art. 213]
 
 ###### Art. 213
 
 O servidor não poderá exercer mais de um cargo em comissão, nem ser remunerado pela participação em mais de dois órgãos de deliberação coletiva. (Alterado pela Lei nº 8.201, de 21 de dezembro de 2004).
 
-Parágrafo único - Investido em cargo de provimento em comissão, o servidor que acumular licitamente dois cargos de provimento efetivo destes ficará afastado.
+[redação revogada omitida: Parágrafo único]
 
-§ 1º - Investido em cargo de provimento em comissão, o servidor que acumular licitamente dois cargos de provimento efetivo destes ficará afastado. (Alterado pela Lei nº 7.564, de 7 de dezembro de 2000).
+[redação revogada omitida: § 1º]
+
+[redação revogada omitida: 7.564]
 
 § 1º - O servidor que ocupa dois cargos em regime de acumulação legal poderá ser investido em cargo em comissão, desde que, com relação a um deles, continue no exercício de suas atribuições. (Alterado pela Lei nº 8.201, de 21 de dezembro de 2004).
 
-§ 2º - O disposto neste artigo não se aplica à remuneração devida pela participação em Conselhos de Administração e Fiscal das Empresas Públicas e Sociedades de Economia Mista Estaduais, bem como no Conselho de Recursos Fiscais, vinculado à Gerência da Receita Estadual, observado o que dispuser legislação específica. (Acrescido pela Lei nº 7.564, de 7 de dezembro de 2000).
+[redação revogada omitida: § 2º]
 
 § 2º - Ocorrendo a hipótese, o ato de provimento do servidor mencionará em qual das duas condições funcionais está sendo nomeado, para que, em relação ao outro cargo, seja observado o disposto neste artigo. (Alterado pela Lei nº 8.201, de 21 de dezembro de 2004).
 
@@ -2185,9 +2147,7 @@ São competentes para determinar a instauração do processo administrativo:
 
 - IV - o Secretário de Transparência e Controle, quando decidir pela instauração direta ou pela avocação de sindicância e de processo disciplinar de competência de qualquer órgão ou entidade da administração pública direta ou indireta. (Acrescido pela Lei nº 10.204, de 23 de fevereiro de 2015).
 
-###### Art. 236
-
-Como medida preparatória, a autoridade poderá constituir comissão de sindicância para apuração sumária de irregularidade.
+[redação revogada omitida: Art. 236]
 
 ###### Art. 236
 
@@ -2203,7 +2163,7 @@ Da sindicância poderá resultar:
 
 - III - instauração de processo disciplinar. (Renumerado pela Lei nº 7.487, de 16 de dezembro de 1999).
 
-Parágrafo único - Não excederá de 30 (trinta) dias o prazo para conclusão da sindicância, podendo, no entanto, ser prorrogado por igual período, a critério da autoridade superior.
+[redação revogada omitida: Parágrafo único]
 
 Parágrafo único - O prazo para conclusão de sindicância não excederá 30 (trinta) dias, salvo justificado motivo, a critério da autoridade, que o prorrogará por igual período. (Alterado pela Lei nº 7.487, de 16 de dezembro de 1999).
 
@@ -2557,15 +2517,11 @@ O regime jurídico dos servidores admitidos em serviço de caráter temporário 
 
 Os adicionais por tempo de serviço, já concedidos aos servidores abrangidos por esta Lei, ficam transformados em anuênios.
 
-###### Art. 289
+[redação revogada omitida: Art. 289] (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
 
-Os efeitos do disposto no § 1º do art. 75 desta Lei retroagem a 05 de outubro de 1988. (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
+[redação revogada omitida: Art. 290]
 
-###### Art. 290
-
-Para fins do disposto no art. 191 desta Lei, o tempo de cargo comissionado ou de direção e de função gratificada que o servidor tenha exercido no âmbito das Sociedades de Economia Mista e Empresas Públicas do Estado somente será computado para efeito de contagem de tempo de exercício.
-
-Parágrafo único - Fica vedada a atribuição das vantagens inerentes aos cargos comissionados e funções gratificadas mencionados no "caput" deste artigo, devendo ser consideradas apenas as vantagens que o servidor haja percebido no exercício de cargos comissionados e funções gratificadas da Administração Direta, Autárquica e Fundacional. (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
+[redação revogada omitida: Parágrafo único] (Revogado pela Lei nº 7.356, de 29 de dezembro de 1998).
 
 ###### Art. 291
 
