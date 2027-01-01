@@ -134,8 +134,22 @@ O que falta ou ainda precisa de conferência em cada norma. Gerada pela coleta; 
 
 ## Zoneamento, Parcelamento, Uso e Ocupação do Solo de São Luís (1992)
 
-- A edição oficial, de 15/04/1993, é uma digitalização antiga; falta ler por OCR e conferir. A lei teve alterações posteriores.
-- Só o link oficial; o texto ainda não está aqui.
+- Texto original, sem as alterações das Leis nº 4.548/2005, 5.389/2010 e 5.391/2010, que têm arquivo próprio. Outra lei alteradora pode não ter sido encontrada.
+- Os desenhos do Anexo I e os mapas do Anexo IV não cabem em texto; veja a edição oficial.
+- 23 nota(s) da transcrição com possível erro ou dúvida.
+
+## Altera o Zoneamento de São Luís: Zona Residencial 10 e Zona Industrial 3 (Itaqui)
+
+- Texto lido da edição oficial nº 232, de 09/12/2005. O link é de outro site porque essa edição também traz dados pessoais de servidores.
+- 1 nota(s) da transcrição com possível erro ou dúvida.
+
+## Altera o Zoneamento de São Luís: empreendimentos de impacto e contrapartida
+
+- O Ministério Público pediu a nulidade desta lei em ação civil pública de 2011 (processo 48062-35.2011.8.10.0001); o resultado não foi encontrado.
+
+## Altera o Zoneamento de São Luís: pilotis, garagens, afastamentos e vãos de iluminação
+
+- O Ministério Público pediu a nulidade desta lei em ação civil pública de 2011 (processo 48062-35.2011.8.10.0001); o resultado não foi encontrado.
 
 ## Normas ligadas a este acervo que ainda não estão nele
 
@@ -158,6 +172,7 @@ São alteradas, revogadas ou regulamentadas por normas daqui.
 - Lei nº 11.174/2019: maranhao-lei-11629-2021 (altera)
 - Lei nº 11.206/2020: maranhao-lei-11629-2021 (altera)
 - Lei nº 11.619/2021: maranhao-lei-11629-2021 (altera)
+- Lei nº 2.527/1981: sao-luis-lei-3253-1992 (revoga)
 - Lei nº 3.758/1998: codigo-tributario-sao-luis-atualizado (revoga), sao-luis-lei-6289-2017 (revoga)
 - Lei nº 3.833/1999: codigo-tributario-sao-luis-atualizado (revoga), sao-luis-lei-6289-2017 (revoga)
 - Lei nº 3.860/1999: codigo-tributario-sao-luis-atualizado (revoga), sao-luis-lei-6289-2017 (revoga)
@@ -166,6 +181,7 @@ São alteradas, revogadas ou regulamentadas por normas daqui.
 - Lei nº 4.135/2002: codigo-tributario-sao-luis-atualizado (revoga), sao-luis-lei-6289-2017 (revoga)
 - Lei nº 4.669/2006: plano-diretor-sao-luis (altera), plano-diretor-sao-luis-partes-promulgadas (altera)
 - Lei nº 4.729/2006: codigo-tributario-sao-luis-atualizado (revoga), sao-luis-lei-6289-2017 (revoga)
+- Lei nº 5.214/2009: sao-luis-lei-5390-2010 (revoga)
 - Lei nº 5.740/1993: estatuto-servidores-maranhao (revoga)
 - Lei nº 5.931/1994: maranhao-lei-11629-2021 (altera), maranhao-lei-12121-2023 (altera)
 - Lei nº 6.915/1197: maranhao-lei-11131-2019 (revoga)
