@@ -10,6 +10,7 @@ Constituição e leis do Estado do Maranhão e leis do Município de São Luís:
 | `textos/markdown/` | Texto completo de cada norma, com metadados no cabeçalho |
 | `textos/jsonl/` | Um trecho por linha (artigo, item, súmula ou anexo), para busca semântica e RAG |
 | `catalogo/` | Fichas das normas, com o link oficial |
+| [organizacao/](organizacao/) | [Qualidade](organizacao/QUALIDADE.md) de cada texto, [pendências](organizacao/PENDENCIAS.md) e [ligações](organizacao/LIGACOES.md) entre as normas |
 | [relatorio-coleta.json](relatorio-coleta.json) | Última verificação e falhas |
 
 ## Como usar com uma IA
@@ -31,15 +32,15 @@ A coleta é manual; veja os limites abaixo. Um arquivo só muda quando o texto d
 | `catalogo/maranhao.toml` | 4 |
 | `catalogo/maranhao-administracao.toml` | 10 |
 | `catalogo/maranhao-servidores.toml` | 19 |
-| `catalogo/sao-luis.toml` | 3 |
+| `catalogo/sao-luis.toml` | 5 |
 | `catalogo/sao-luis-tributario.toml` | 11 |
-| `catalogo/sao-luis-servidores.toml` | 6 |
+| `catalogo/sao-luis-servidores.toml` | 8 |
 
 Para incluir uma norma, acrescente uma ficha em `catalogo/` e envie. Os campos estão descritos no [br-legislacao-nucleo](https://github.com/Ep3rii/br-legislacao-nucleo).
 
 ## Limites
 
-**Coleta manual.** A Assembleia Legislativa do Maranhão não responde ao GitHub. A Câmara de São Luís e a Secretaria da Fazenda do Estado não aceitam programas: os PDFs da Lei Orgânica e da Lei nº 7.799/2002 são baixados por uma pessoa, no navegador. Os textos são atualizados por quem rodar o coletor em um computador no Brasil, com os dois PDFs salvos em uma pasta:
+**Coleta manual.** A Assembleia Legislativa do Maranhão não responde ao GitHub. A Câmara de São Luís e a Secretaria da Fazenda do Estado não aceitam programas: os PDFs da Lei Orgânica, das Leis municipais nº 8.129 e 8.142/2026 e da Lei estadual nº 7.799/2002 são baixados por uma pessoa, no navegador. Os textos são atualizados por quem rodar o coletor em um computador no Brasil, com esses PDFs salvos em uma pasta:
 
 ```bash
 pip install -r requirements.txt
@@ -51,6 +52,7 @@ br-legislacao coletar --entrada PASTA --exigir-todas
 - **Constituição do Maranhão:** consolidada até a Emenda nº 101/2024. As Emendas nº 102 e 103/2025 estão em arquivos separados.
 - **Sistema Tributário do Maranhão (Lei nº 7.799/2002):** consolidado pela Secretaria da Fazenda em 20/11/2026. As redações revogadas, riscadas no original, foram omitidas.
 - **Plano Diretor de São Luís (Lei nº 7.122/2023):** a lei saiu com trechos marcados `[VETADO]`. Parte deles foi promulgada depois e está no arquivo `plano-diretor-sao-luis-partes-promulgadas`. Leia os dois juntos. Os anexos, com mapas e coordenadas, só estão na edição do Diário Oficial.
+- **Zoneamento de São Luís:** a Lei nº 8.142/2026 está com a eficácia suspensa pela Justiça, e a Lei nº 3.253/1992 voltou a ser aplicada. O aviso aparece no início do texto, em cada linha do JSONL e no índice.
 - **Leis digitalizadas de São Luís:** os arquivos oficiais das leis tributárias e de servidores são imagens. Os textos foram lidos por OCR, com conferência das divergências na imagem, e ficam em `transcricoes/`. Cada um avisa que pode ter erros de leitura e traz o link do original.
 - **Código Tributário de São Luís:** há dois arquivos. `sao-luis-lei-6289-2017` é o texto de 2017. `codigo-tributario-sao-luis-atualizado` é uma consolidação deste projeto, sem valor oficial: incorpora as alterações encontradas até a Lei nº 7.793/2025 e indica a lei em cada trecho alterado. O roteiro está em `consolidacoes/`.
 - **Leis de servidores e de administração:** quase todas estão na redação original. Cada ficha declara as alterações conhecidas que não foram incorporadas; veja [PENDENCIAS.md](organizacao/PENDENCIAS.md).

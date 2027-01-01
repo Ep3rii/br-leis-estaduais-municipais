@@ -10,7 +10,8 @@ formato = "transcricao"
 versao_texto = "original"
 ente = "sao-luis"
 conferencia = "amostra"
-pendencias = ["Texto de 2006, sem as alterações posteriores. A Lei nº 8.129/2026, por exemplo, altera o Estatuto e ainda não está neste acervo."]
+aviso_vigencia = "Texto de 2006. Os arts. 119 e 121 têm nova redação, dada pela Lei nº 8.129/2026, que está neste acervo."
+pendencias = ["Texto de 2006, sem as alterações posteriores. Pode haver outras além da Lei nº 8.129/2026."]
 
 [[norma]]
 id = "sao-luis-lei-4616-2006"
@@ -52,7 +53,8 @@ formato = "transcricao"
 versao_texto = "original"
 ente = "sao-luis"
 conferencia = "amostra"
-pendencias = ["Os Anexos I e III só estão na edição do Diário Oficial; a tabela de vencimentos do Anexo II está no texto.", "Texto de 2008, sem as alterações posteriores. A Lei nº 7.553/2024, por exemplo, altera este Plano e ainda não está neste acervo."]
+aviso_vigencia = "Texto de 2008. A tabela de vencimentos do Anexo II foi substituída; a versão de 2024 está na Lei nº 7.553/2024, neste acervo."
+pendencias = ["Os Anexos I e III só estão na edição do Diário Oficial; a tabela de vencimentos do Anexo II está no texto.", "Texto de 2008, sem as alterações posteriores. A Lei nº 7.113/2023 também mudou a tabela e não está neste acervo; pode haver reajuste depois de 2024."]
 
 [[norma]]
 id = "sao-luis-lei-4932-2008"
@@ -79,4 +81,37 @@ formato = "transcricao"
 versao_texto = "original"
 ente = "sao-luis"
 conferencia = "amostra"
-pendencias = ["O Anexo III, com as atribuições de cada cargo, só está na edição do Diário Oficial; as tabelas dos Anexos I e II estão no texto.", "Texto de 2011, sem as alterações posteriores. A Lei nº 8.129/2026, por exemplo, altera este Plano e ainda não está neste acervo."]
+pendencias = ["O Anexo III, com as atribuições de cada cargo, só está na edição do Diário Oficial; as tabelas dos Anexos I e II estão no texto.", "Texto de 2011, sem as alterações posteriores. Pode haver outras além da Lei nº 8.129/2026."]
+aviso_vigencia = "Texto de 2011. A Lei nº 8.129/2026, neste acervo, revogou os arts. 23 e 24 e o Anexo II e criou o subsídio da carreira."
+
+[[norma]]
+id = "sao-luis-lei-7553-2024"
+titulo = "Reajuste e tabela de vencimentos do Magistério de São Luís (2024)"
+especie = "lei"
+identificador = "Lei municipal nº 7.553/2024"
+tema = "servidores"
+url_oficial = "https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/9174/RYPhuryHp0sgsgY65zMk435edt6oL5UK.pdf"
+trecho_identificador = "7.553"
+formato = "pdf"
+versao_texto = "original"
+paginas = "5-5"
+paginas_com_tabelas = "1-1"
+recorte_inicio = "LEI Nº 7.553, DE 09 DE FEVEREIRO DE 2024"
+recorte_fim = "Publicado por:"
+pendencias = ["O art. 1º cita a Lei nº 4.931 com a data de 2005; a lei é de 2008. O erro é da publicação oficial."]
+ente = "sao-luis"
+
+[[norma]]
+id = "sao-luis-lei-8129-2026"
+titulo = "Subsídio da Guarda Municipal de São Luís"
+especie = "lei"
+identificador = "Lei municipal nº 8.129/2026"
+tema = "servidores"
+url_oficial = "https://www.cmsaoluis.ma.gov.br/docs/legislacao/LEI_8129.pdf"
+trecho_identificador = "8.129"
+formato = "pdf"
+versao_texto = "original"
+paginas = "1-6"
+paginas_com_tabelas = "6-6"
+pendencias = ["O demonstrativo de impacto orçamentário, na última página do PDF, não foi incluído."]
+ente = "sao-luis"

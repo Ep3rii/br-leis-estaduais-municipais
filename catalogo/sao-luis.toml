@@ -38,3 +38,30 @@ versao_texto = "original"
 recorte_inicio = "LEI Nº 7.122 DE 12 DE ABRIL DE 2023"
 recorte_fim = "LEI Nº 7.430 DE 27 DE ABRIL DE 2023"
 ente = "sao-luis"
+
+[[norma]]
+id = "sao-luis-lei-8142-2026"
+titulo = "Zoneamento, Parcelamento, Uso e Ocupação do Solo de São Luís (2026, eficácia suspensa)"
+especie = "lei"
+identificador = "Lei municipal nº 8.142/2026"
+tema = "urbanismo"
+url_oficial = "https://www.cmsaoluis.ma.gov.br/docs/legislacao/LEI_8142.pdf"
+trecho_identificador = "8.142"
+formato = "pdf"
+versao_texto = "original"
+aviso_vigencia = "Eficácia suspensa por decisão liminar da Vara de Interesses Difusos e Coletivos de São Luís desde 16/11/2026, prorrogada por prazo indeterminado em dezembro de 2026. Enquanto durar a suspensão, aplica-se a Lei nº 3.253/1992. Situação verificada na imprensa em 01/01/2027; confira antes de usar."
+pendencias = ["Os dez anexos, com mapas, índices urbanísticos e memorial das zonas, estão em caderno separado no site da Câmara e não estão no texto."]
+ente = "sao-luis"
+
+[[norma]]
+id = "sao-luis-lei-3253-1992"
+titulo = "Zoneamento, Parcelamento, Uso e Ocupação do Solo de São Luís (1992)"
+especie = "lei"
+identificador = "Lei municipal nº 3.253/1992"
+tema = "urbanismo"
+url_oficial = "https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/9122/VGZ7P7PqDAdihdF5x0EAGKU97t9aY6n4.pdf"
+trecho_identificador = "3.253"
+formato = "somente_link"
+aviso_vigencia = "Voltou a ser aplicada com a suspensão da Lei nº 8.142/2026. Situação verificada na imprensa em 01/01/2027; confira antes de usar."
+pendencias = ["A edição oficial, de 15/04/1993, é uma digitalização antiga; falta ler por OCR e conferir. A lei teve alterações posteriores."]
+ente = "sao-luis"
