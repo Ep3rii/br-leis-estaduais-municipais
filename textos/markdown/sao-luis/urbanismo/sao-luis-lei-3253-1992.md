@@ -11,9 +11,9 @@ aviso_vigencia: "Voltou a ser aplicada com a suspensão da Lei nº 8.142/2026. S
 lido_por_ocr: true
 fonte: "https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/9122/VGZ7P7PqDAdihdF5x0EAGKU97t9aY6n4.pdf"
 coletado_em: "2027-01-01"
-trechos_jsonl: 267
+trechos_jsonl: 272
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "9ff0b504c8891de2a13e955c89ba3450beb8417024c61f3927bd2f609c0f3620"
+sha256_conteudo: "dfb83e9de1e6b429e37ea13d302735765a66c07ec9be627d6ca12a0d2eca4815"
 ---
 
 # Zoneamento, Parcelamento, Uso e Ocupação do Solo de São Luís (1992)
@@ -2898,7 +2898,9 @@ ANEXOS
 
 [nota da transcrição: o Anexo I traz só desenhos (concordância de alinhamentos, largura de vias e acesso para pólos geradores de tráfego), que não cabem em texto. Veja a página 23 da edição oficial.]
 
-## ANEXO II - TABELA 1 - PARCELAMENTO DO SOLO
+## ANEXO II
+
+### TABELA 1 - PARCELAMENTO DO SOLO
 
 | Uso \ Porte | Até 3,0 ha / 100 UH | Até 15 ha / 400 UH | Até 100 ha / 2000 UH | Maior que 100 ha até 10.000 UH |
 | --- | --- | --- | --- | --- |
@@ -2909,7 +2911,7 @@ ANEXOS
 
 [nota da transcrição: a impressão da Tabela 1 está borrada; "2000 UH" e as siglas "UH" são a leitura mais provável.]
 
-TABELA 2 - VÃOS DE ILUMINAÇÃO
+### TABELA 2 - VÃOS DE ILUMINAÇÃO
 
 | Denominação | 1 pavimento | 2-3 | 4-5 * | 6-8 ** | 9-12 ** | 13-15 ** |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2920,7 +2922,7 @@ TABELA 2 - VÃOS DE ILUMINAÇÃO
 
 [nota da transcrição: na linha dos poços de exaustão e na largura mínima de 2-3 pavimentos, a impressão de 1993 está borrada. Os valores 2,85, 8,75, 30,00 e 1,80 foram confirmados na Tabela 2 republicada pela Lei nº 5.391/2010, que é legível.]
 
-TABELA 3 - TABELA DE AFASTAMENTOS
+### TABELA 3 - TABELA DE AFASTAMENTOS
 
 | Afastamento | 1 pavimento | 2-3 | 4-5 * | 6-8 ** | 9-12 ** | 13-15 ** |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2932,7 +2934,7 @@ TABELA 3 - TABELA DE AFASTAMENTOS
 
 \*\* Com até mais dois pavimentos de garagem.
 
-TABELA 4 - AFASTAMENTOS PARA ZONAS INDUSTRIAIS
+### TABELA 4 - AFASTAMENTOS PARA ZONAS INDUSTRIAIS
 
 | Zona | Laterais (m) | Fundos (m) |
 | --- | --- | --- |
@@ -2940,7 +2942,7 @@ TABELA 4 - AFASTAMENTOS PARA ZONAS INDUSTRIAIS
 | ZI2 | 5,00 | 5,00 |
 | ZI3 | 10,00 | 10,00 |
 
-TABELA 5 - DE USO DAS ZONAS
+### TABELA 5 - DE USO DAS ZONAS
 
 | Zonas | Usos permitidos |
 | --- | --- |
@@ -2974,7 +2976,7 @@ Usos proibidos: Todos os usos não relacionados para a Zona.
 
 [nota da transcrição: a tabela escreve "ZS1" e "ZS2"; no texto da lei as zonas de interesse social são ZIS1 e ZIS2. A linha "ZPA2" está impressa como "ZPAZ".]
 
-TABELA 06 - USOS DOS CORREDORES
+### TABELA 06 - USOS DOS CORREDORES
 
 | Corredor | Usos permitidos |
 | --- | --- |

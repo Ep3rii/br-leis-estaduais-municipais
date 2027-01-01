@@ -10,9 +10,9 @@ versao_texto: "original"
 lido_por_ocr: true
 fonte: "https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/4348/UTg8m5Wsvw1EYRl0OeW_5lBs1TiFMROh.pdf"
 coletado_em: "2027-01-01"
-trechos_jsonl: 5
+trechos_jsonl: 6
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "ff3c671427087ab782080fbbe2924a3a23141f60c0d02eee2b145010c04e1fec"
+sha256_conteudo: "240513914b426cba21a944c5a4f0765150b0fc0be17ec333cf6232cbe42a1f54"
 ---
 
 # Altera o Zoneamento de São Luís: pilotis, garagens, afastamentos e vãos de iluminação
@@ -65,7 +65,9 @@ III - 3,00m (três metros) de afastamento lateral e fundo, nos pavimentos subsol
 
 O ANEXO II, TABELA 2 – VÃOS DE ILUMINAÇÃO e ANEXO II, TABELA 3 – TABELA DE AFASTAMENTOS, passa a vigorar da seguinte forma:
 
-## ANEXO II - TABELA 2 - VÃOS DE ILUMINAÇÃO
+## ANEXO II
+
+### TABELA 2 - VÃOS DE ILUMINAÇÃO
 
 | Denominação | 1 pavimento | 2-3 | 4-5 | 6-8 | 9-12 | 13-15 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -74,7 +76,7 @@ O ANEXO II, TABELA 2 – VÃOS DE ILUMINAÇÃO e ANEXO II, TABELA 3 – TABELA D
 | Poços de exaustão (m²) | 2,25 | 2,85 | 8,75 | 12,25 | 25,00 | 30,00 |
 | Largura mínima (m) | 1,50 | 1,80 | 2,50 | 3,50 | 5,00 | 6,00 |
 
-TABELA 3 - TABELA DE AFASTAMENTOS
+### TABELA 3 - TABELA DE AFASTAMENTOS
 
 | Afastamento | 1 pavimento | 2-3 | 4-5 | 6-8 | 9-12 | 13-15 |
 | --- | --- | --- | --- | --- | --- | --- |
